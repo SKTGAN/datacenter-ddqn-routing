@@ -1,0 +1,80 @@
+[
+  {
+    "reward_variant": "old_reward",
+    "training_seed": 29,
+    "checkpoint": "old_reward_seed29\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 443,
+    "initial_parameter_sha256": "b87cdc216c45b1ed32368ce47e372f2e49243adbef62c6b918377124e20804c6",
+    "final_parameter_sha256": "aabed43712c157027a678d5e5b49b81b2b19851695e70dcbc02c5cc8885ff84d",
+    "initial_file_sha256": "9aa6b05fb5e2152ce887e0d8864b8efdb9225defd0912535a96f64823bc66cb5",
+    "final_file_sha256": "4ceed82ebee2320d792966985acddefc39a03a3f2e4100afd0cb4d73e56562a5",
+    "elapsed_seconds": 199.18061689999922
+  },
+  {
+    "reward_variant": "old_reward",
+    "training_seed": 13,
+    "checkpoint": "old_reward_seed13\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 398,
+    "initial_parameter_sha256": "7350380d7672857c62e3c0f9212ff2c1488c5e0f44bb661d6bde79a37d98d9af",
+    "final_parameter_sha256": "80874da66957dd0907f93173a6b82c98e398f869e04a4ed9216f16817924cfd9",
+    "initial_file_sha256": "e1098206e47ae1f9a93b9765f2e95415f69e820c7cf79704b166dca7a480234f",
+    "final_file_sha256": "4e1e054ec9fa5e49f57f31c42841b5289ea7940c1b90c93e5f8fcd3c980d968f",
+    "elapsed_seconds": 199.19020450000062
+  },
+  {
+    "reward_variant": "old_reward",
+    "training_seed": 7,
+    "checkpoint": "old_reward_seed7\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 401,
+    "initial_parameter_sha256": "40a04198e5015cc628bb44415f615e623e207559697ca0312d010cd24b6889fd",
+    "final_parameter_sha256": "bb1e6b4169e31be8ef230e2470569c195c2d9e8744c8bffa0f2536f2bfae54ac",
+    "initial_file_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "final_file_sha256": "8ae47d4c14c0b18f72e27c7211689c0515f62b3e4e1ce415142deafd5b10024a",
+    "elapsed_seconds": 199.24100369999906
+  },
+  {
+    "reward_variant": "aligned_reward",
+    "training_seed": 13,
+    "checkpoint": "aligned_reward_seed13\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 364,
+    "initial_parameter_sha256": "7350380d7672857c62e3c0f9212ff2c1488c5e0f44bb661d6bde79a37d98d9af",
+    "final_parameter_sha256": "eb1ab82e1446757b8d7753e929b25586b3e4138e44c1ebb99f2ba99971454fce",
+    "initial_file_sha256": "e1098206e47ae1f9a93b9765f2e95415f69e820c7cf79704b166dca7a480234f",
+    "final_file_sha256": "8cb48f3d1dd2182905bbccecc0872ddc126a1c14345ce239c9c2f63d010a3a0e",
+    "elapsed_seconds": 202.72392910000053
+  },
+  {
+    "reward_variant": "aligned_reward",
+    "training_seed": 7,
+    "checkpoint": "aligned_reward_seed7\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 388,
+    "initial_parameter_sha256": "40a04198e5015cc628bb44415f615e623e207559697ca0312d010cd24b6889fd",
+    "final_parameter_sha256": "21a324d514f59cc315654c6b1a9a9893dd216196583d7918ba76d6884b61334f",
+    "initial_file_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "final_file_sha256": "762f58e8487686b5728348debb2f818989f06ca13a06511bf1f8b948d7fe7c70",
+    "elapsed_seconds": 202.78018279999924
+  },
+  {
+    "reward_variant": "aligned_reward",
+    "training_seed": 29,
+    "checkpoint": "aligned_reward_seed29\\final_model.json",
+    "episodes": 60,
+    "updates": 480,
+    "collected_transitions": 334,
+    "initial_parameter_sha256": "b87cdc216c45b1ed32368ce47e372f2e49243adbef62c6b918377124e20804c6",
+    "final_parameter_sha256": "62938919305bfc785506d088327aaef3b4a451151d7d5b51bccb71b734956c03",
+    "initial_file_sha256": "9aa6b05fb5e2152ce887e0d8864b8efdb9225defd0912535a96f64823bc66cb5",
+    "final_file_sha256": "0e7f6a68968d482a2df84d8255d9f107ab33e8fdf857e21b4b8e5d95aa2d1911",
+    "elapsed_seconds": 202.8613437999993
+  }
+]

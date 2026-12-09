@@ -1,0 +1,6 @@
+# Preserve frozen source and result hashes across Windows and Linux checkouts.
+* -text
+*.pptx binary
+*.png binary
+*.pdf binary
+*.gz binary

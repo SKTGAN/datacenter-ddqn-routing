@@ -1,0 +1,68 @@
+{
+  "paired": [
+    {
+      "seed": 8500,
+      "same_trace_sha": true,
+      "default_cct_ms": 38.10305175,
+      "tuned_cct_ms": 29.09112575
+    },
+    {
+      "seed": 8501,
+      "same_trace_sha": true,
+      "default_cct_ms": 36.490846250000004,
+      "tuned_cct_ms": 33.4400675
+    },
+    {
+      "seed": 8502,
+      "same_trace_sha": true,
+      "default_cct_ms": 27.23743925,
+      "tuned_cct_ms": 18.569736499999998
+    },
+    {
+      "seed": 8503,
+      "same_trace_sha": true,
+      "default_cct_ms": 36.92831225,
+      "tuned_cct_ms": 32.5694915
+    },
+    {
+      "seed": 8504,
+      "same_trace_sha": true,
+      "default_cct_ms": 37.276782,
+      "tuned_cct_ms": 33.791120500000005
+    },
+    {
+      "seed": 8505,
+      "same_trace_sha": true,
+      "default_cct_ms": 33.07424175,
+      "tuned_cct_ms": 38.21062075
+    },
+    {
+      "seed": 8506,
+      "same_trace_sha": true,
+      "default_cct_ms": 42.258231,
+      "tuned_cct_ms": 25.88491025
+    },
+    {
+      "seed": 8507,
+      "same_trace_sha": true,
+      "default_cct_ms": 43.29448725,
+      "tuned_cct_ms": 24.10215
+    },
+    {
+      "seed": 8508,
+      "same_trace_sha": true,
+      "default_cct_ms": 26.805635,
+      "tuned_cct_ms": 21.6900595
+    },
+    {
+      "seed": 8509,
+      "same_trace_sha": true,
+      "default_cct_ms": 25.642237,
+      "tuned_cct_ms": 22.77484525
+    }
+  ],
+  "mean_default_cct_ms": 34.71112635,
+  "mean_tuned_cct_ms": 28.01241275,
+  "mean_delta_tuned_minus_default_ms": -6.6987136000000005,
+  "improved_trace_count": 9
+}

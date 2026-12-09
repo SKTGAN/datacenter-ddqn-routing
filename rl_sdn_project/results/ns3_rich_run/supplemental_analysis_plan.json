@@ -1,0 +1,8 @@
+{
+  "created_unix": 1793790937.6553488,
+  "main_analysis": "all ID and OOD conditions, completion counts first and capped CCT; validation-only reference",
+  "supplemental_analysis": "also show OOD excluding incast_50G_lag2ms, alongside rather than replacing main results",
+  "reason": "32 grouped elephant flows share two 50G receivers; offered grouped bytes can exceed 200ms physical reception capacity",
+  "stage_at_declaration": "RL training in progress; neither test nor OOD started",
+  "selection_policy": "No checkpoint or training seed selection; all final240 models retained"
+}

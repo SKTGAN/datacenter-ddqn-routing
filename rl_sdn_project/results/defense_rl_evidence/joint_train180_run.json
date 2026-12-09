@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\python\\python.exe",
+    "rl_sdn_project/coflow_joint.py",
+    "--train",
+    "180",
+    "--test",
+    "10",
+    "--train-seeds",
+    "7",
+    "13",
+    "29",
+    "--output",
+    "rl_sdn_project\\results\\defense_rl_evidence\\joint_train180.json"
+  ],
+  "elapsed_seconds": 113.9138608000003,
+  "returncode": 0,
+  "scope": "training budget diagnostic on previously inspected test trajectories"
+}

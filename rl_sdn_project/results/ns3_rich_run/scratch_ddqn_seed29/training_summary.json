@@ -1,0 +1,13 @@
+{
+  "variant": "scratch_ddqn",
+  "training_seed": 29,
+  "episodes": 240,
+  "updates": 1920,
+  "collected_transitions": 5949,
+  "checkpoint": "scratch_ddqn_seed29/final_model.json",
+  "initial_checkpoint_sha256": "18362eeebb2cf6149b697395092fb7949eb88b9e6984508e5837d46d38a68953",
+  "initial_parameter_sha256": "a4861b198a4ac81c88a9456c56c4bfb45cfddb11bca740465ee86b5b0ddf9417",
+  "final_parameter_sha256": "7418bc7e4907e271b6e645db9d92c446bd2dfddcfa07ac5b7ee493f9238d71e2",
+  "final_file_sha256": "8327182ebd6112c524b930cfbcaac1162d68845cfa76d2bc548155c18e7a31df",
+  "elapsed_seconds": 3790.66479773
+}

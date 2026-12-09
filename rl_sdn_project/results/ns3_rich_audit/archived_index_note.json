@@ -1,0 +1,6 @@
+{
+  "scope": "Archive-index clarification only; no result/model edits",
+  "local_index_self_reference_removed": true,
+  "native_archive_exception": "The archived earlier closeout_audit_index.json contains a stale self-SHA entry. Ignore only its own-name entry; all core report hashes remain valid. The archive outer full_evidence_manifest hashes the actual archived bytes and is authoritative.",
+  "native_archive_not_modified": true
+}

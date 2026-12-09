@@ -1,0 +1,39 @@
+{
+  "status": "Independent numerical fixtures, written before rich controller implementation/evaluation. Function bindings remain to be checked against the final interface.",
+  "measured_rate": [
+    {"name": "actual_port_wire_counter", "key": "tx_bytes", "current": 120000000, "previous": 100000000, "dt_ns": 5000000, "expected_bps": 32000000000},
+    {"name": "unique_acked_bytes_rate", "key": "acked", "current": 9000000, "previous": 5000000, "dt_ns": 2000000, "expected_bps": 16000000000},
+    {"name": "valid_unchanged_counter", "key": "acked", "current": 9000000, "previous": 9000000, "dt_ns": 2000000, "expected_bps": 0}
+  ],
+  "project_remaining": [
+    {"name": "observation_age_plus_actuation_delay", "remaining": 30000000, "ack_rate_bps": 16000000000, "sample_time_ns": 10000000, "decision_time_ns": 12000000, "control_delay_ns": 6000000, "expected_bytes": 14000000},
+    {"name": "fresh_observation_actuation_only", "remaining": 30000000, "ack_rate_bps": 16000000000, "sample_time_ns": 10000000, "decision_time_ns": 10000000, "control_delay_ns": 6000000, "expected_bytes": 18000000},
+    {"name": "drained_flow_clamps_at_zero", "remaining": 3000000, "ack_rate_bps": 16000000000, "sample_time_ns": 10000000, "decision_time_ns": 12000000, "control_delay_ns": 6000000, "expected_bytes": 0},
+    {"name": "zero_observed_delivery_rate", "remaining": 30000000, "ack_rate_bps": 0, "sample_time_ns": 10000000, "decision_time_ns": 12000000, "control_delay_ns": 6000000, "expected_bytes": 30000000}
+  ],
+  "group_externality": {
+    "description": "Zero queues. Each abstract path has a distinct bottleneck edge; all application bytes are still outstanding. A move improves its own ETA while increasing total coflow completion ETA.",
+    "capacity_MB_per_ms": {"p1": 5, "p2": 10, "p3": 5, "p4": 5},
+    "flows": [
+      {"fid": 0, "name": "A", "group": 0, "remaining_MB": 20, "path": "p1"},
+      {"fid": 1, "name": "B", "group": 1, "remaining_MB": 30, "path": "p1"},
+      {"fid": 2, "name": "C", "group": 2, "remaining_MB": 60, "path": "p2"},
+      {"fid": 3, "name": "A_slow_peer", "group": 0, "remaining_MB": 100, "path": "p3"},
+      {"fid": 4, "name": "B_slow_peer", "group": 1, "remaining_MB": 500, "path": "p4"}
+    ],
+    "move": {"fid": 0, "target_path": "p2"},
+    "before_flow_eta_ms": [10, 10, 6, 20, 100],
+    "after_flow_eta_ms": [8, 6, 8, 20, 100],
+    "before_group_eta_ms": [20, 100, 6],
+    "after_group_eta_ms": [20, 100, 8],
+    "expected_actor_eta_gain_ms": 2,
+    "expected_sum_group_eta_gain_ms": -2
+  },
+  "causality_boundary": {
+    "sample_time_ms": 10,
+    "decision_time_ms": 12,
+    "unannounced_fault_time_ms": 15,
+    "scheduled_apply_time_ms": 18,
+    "requirement": "A path that is live in the available observation may be chosen at decision time. Its future failure must not be used by the current predictor/mask. Application rejection at 18 ms is recorded separately from a decision choosing a path already known to be unavailable."
+  }
+}

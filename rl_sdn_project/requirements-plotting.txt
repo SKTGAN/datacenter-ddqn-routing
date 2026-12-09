@@ -1,0 +1,2 @@
+# Optional plotting; numerical experiment results are already exported.
+matplotlib==3.11.2

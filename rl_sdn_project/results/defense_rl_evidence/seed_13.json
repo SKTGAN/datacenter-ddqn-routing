@@ -1,0 +1,5676 @@
+{
+  "training_seed": 13,
+  "training_episodes": 180,
+  "steps_per_episode": 60,
+  "validation_seeds": [
+    80000001,
+    80000003,
+    80000005,
+    80000007,
+    80000009,
+    80000011,
+    80000013,
+    80000015,
+    80000017,
+    80000019
+  ],
+  "test_seeds": [
+    90000001,
+    90000003,
+    90000005,
+    90000007,
+    90000009,
+    90000011,
+    90000013,
+    90000015,
+    90000017,
+    90000019,
+    90000021,
+    90000023,
+    90000025,
+    90000027,
+    90000029,
+    90000031,
+    90000033,
+    90000035,
+    90000037,
+    90000039,
+    90000041,
+    90000043,
+    90000045,
+    90000047,
+    90000049,
+    90000051,
+    90000053,
+    90000055,
+    90000057,
+    90000059,
+    90000061,
+    90000063,
+    90000065,
+    90000067,
+    90000069,
+    90000071,
+    90000073,
+    90000075,
+    90000077,
+    90000079
+  ],
+  "environment_source_sha256": "b1d66aac8d9c7e2567dfa5c9ae7bd81b892844475961760d59b7ae7fabdb8476",
+  "scenarios": {
+    "DDQN": {
+      "bursts": {
+        "mean": {
+          "goodput_mbit_s": 7.376497491942005,
+          "loss_pct": 7.793781350724941,
+          "switches": 9.3,
+          "invalid_actions": 0,
+          "utility_per_step": 0.8131243729855012
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.4737149290187865,
+            "loss_pct": 6.578563387265173,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8417620655880299
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.497811320193006,
+            "loss_pct": 6.2773584975874295,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8544528300482515
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.344001093562891,
+            "loss_pct": 8.199986330463863,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8026669400573894
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.339789359842302,
+            "loss_pct": 8.25263300197122,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7816140066272422
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.351437905673006,
+            "loss_pct": 8.107026179087427,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8111928097515848
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.335131542750507,
+            "loss_pct": 8.310855715618658,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7971162190209602
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.3260384806667656,
+            "loss_pct": 8.42451899166543,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8015096201666915
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.488910320021112,
+            "loss_pct": 6.388620999736101,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8388942466719447
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.446786611751295,
+            "loss_pct": 6.915167353108806,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8250299862711572
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.110976143348,
+            "loss_pct": 11.112798208149993,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7377440358370001
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.087382896927163,
+            "loss_pct": 11.407713788410472,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7151790575651239
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.359187263925089,
+            "loss_pct": 8.01015920093639,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8031301493146056
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.419030210261286,
+            "loss_pct": 7.26212237173393,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.801424219231988
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.2268610368380095,
+            "loss_pct": 9.664237039524885,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.763381925876169
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.359293648601455,
+            "loss_pct": 8.008829392481811,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8064900788170305
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.387889530649111,
+            "loss_pct": 7.651380866886118,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.810305715995611
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.452838445962641,
+            "loss_pct": 6.839519425466991,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8198762781573269
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.353652955441959,
+            "loss_pct": 8.079338056975518,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8050799055271564
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.360400815850602,
+            "loss_pct": 7.994989801867478,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8067668706293171
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.537454207855268,
+            "loss_pct": 5.781822401809145,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8610302186304838
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.4561338881782575,
+            "loss_pct": 6.7983263977717785,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8473668053778978
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.388526894336714,
+            "loss_pct": 7.64341382079108,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8037983902508451
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.45784977927638,
+            "loss_pct": 6.7768777590452505,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8477957781524283
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.536932328070195,
+            "loss_pct": 5.788345899122558,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8675664153508822
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.096636867101992,
+            "loss_pct": 11.292039161225098,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.754159216775498
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.52706300290089,
+            "loss_pct": 5.91171246373887,
+            "switches": 4,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8684324173918893
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.400301824588538,
+            "loss_pct": 7.496227192643285,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.826742122813801
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.453975463863026,
+            "loss_pct": 6.825306701712173,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8368271992990899
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.33235652367902,
+            "loss_pct": 8.34554345401225,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7897557975864217
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.220507444389768,
+            "loss_pct": 9.743656945127897,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7717935277641087
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.45371046534063,
+            "loss_pct": 6.828619183242127,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8400942830018241
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.403562925428121,
+            "loss_pct": 7.455463432148485,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8108907313570303
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.387374845760606,
+            "loss_pct": 7.657814427992432,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8068437114401513
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.495963216707749,
+            "loss_pct": 6.300459791153131,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8573241375102707
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.265138007536914,
+            "loss_pct": 9.185774905788575,
+            "switches": 4,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8029511685508951
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.411950350127557,
+            "loss_pct": 7.3506206234055345,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.819654254198556
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.211446539396268,
+            "loss_pct": 9.856918257546655,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7861949681824003
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.369437202679202,
+            "loss_pct": 7.882034966509975,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8190259673364672
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.3626233186391,
+            "loss_pct": 7.96720851701125,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8139891629931083
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.569820070539009,
+            "loss_pct": 5.377249118262386,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.869121684301419
+          }
+        ]
+      },
+      "bursts_and_faults": {
+        "mean": {
+          "goodput_mbit_s": 7.131224404695591,
+          "loss_pct": 10.859694941305106,
+          "switches": 9.2,
+          "invalid_actions": 1.25,
+          "utility_per_step": 0.7521394345072312
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.4737149290187865,
+            "loss_pct": 6.578563387265173,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8417620655880299
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.173277759194448,
+            "loss_pct": 10.334028010069392,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7733194397986122
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.344001093562891,
+            "loss_pct": 8.199986330463863,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8026669400573894
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.0750479944647005,
+            "loss_pct": 11.561900069191239,
+            "switches": 12,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7287619986161752
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.089289277119297,
+            "loss_pct": 11.38388403600878,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7456556526131577
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.335131542750507,
+            "loss_pct": 8.310855715618658,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7971162190209602
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 6.94928550003734,
+            "loss_pct": 13.133931249533248,
+            "switches": 9,
+            "invalid_actions": 3,
+            "utility_per_step": 0.707321375009335
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.472838613211807,
+            "loss_pct": 6.589517334852413,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8348763199696184
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.076599203446797,
+            "loss_pct": 11.54250995691504,
+            "switches": 11,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7324831341950325
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.110976143348,
+            "loss_pct": 11.112798208149993,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7377440358370001
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.055329940221272,
+            "loss_pct": 11.808375747234107,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7138324850553178
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.359187263925089,
+            "loss_pct": 8.01015920093639,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8031301493146056
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.011028332906989,
+            "loss_pct": 12.362145838662643,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6994237498934138
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.045341678772147,
+            "loss_pct": 11.933229015348171,
+            "switches": 13,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7180020863597033
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 6.736872764519851,
+            "loss_pct": 15.78909044350186,
+            "switches": 8,
+            "invalid_actions": 3,
+            "utility_per_step": 0.6575515244632961
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.059035283568071,
+            "loss_pct": 11.762058955399116,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.728092154225351
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 6.70554125992462,
+            "loss_pct": 16.180734250942255,
+            "switches": 13,
+            "invalid_actions": 6,
+            "utility_per_step": 0.6330519816478216
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.2799924031601435,
+            "loss_pct": 9.000094960498204,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7933314341233693
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.360400815850602,
+            "loss_pct": 7.994989801867478,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8067668706293171
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.2834048353387475,
+            "loss_pct": 8.957439558265655,
+            "switches": 7,
+            "invalid_actions": 2,
+            "utility_per_step": 0.7975178755013536
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.070972253603755,
+            "loss_pct": 11.612846829953059,
+            "switches": 7,
+            "invalid_actions": 3,
+            "utility_per_step": 0.7444097300676055
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.388526894336714,
+            "loss_pct": 7.64341382079108,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8037983902508451
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.405296798471652,
+            "loss_pct": 7.4337900191043484,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8279908662845797
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.1868288393674575,
+            "loss_pct": 10.164639507906777,
+            "switches": 5,
+            "invalid_actions": 3,
+            "utility_per_step": 0.7800405431751978
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.096636867101992,
+            "loss_pct": 11.292039161225098,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.754159216775498
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.41072537805518,
+            "loss_pct": 7.365932774310248,
+            "switches": 4,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8393480111804617
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.312380889730111,
+            "loss_pct": 8.595238878373612,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8114285557658611
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.180379993937883,
+            "loss_pct": 10.24525007577646,
+            "switches": 10,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7617616651511375
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.33235652367902,
+            "loss_pct": 8.34554345401225,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7897557975864217
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 6.97735255329833,
+            "loss_pct": 12.783093083770874,
+            "switches": 12,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7043381383245825
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 6.96497563111179,
+            "loss_pct": 12.937804611102624,
+            "switches": 7,
+            "invalid_actions": 4,
+            "utility_per_step": 0.7179105744446141
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.148405990863892,
+            "loss_pct": 10.644925114201358,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7471014977159728
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 6.5984202598937545,
+            "loss_pct": 17.519746751328064,
+            "switches": 12,
+            "invalid_actions": 6,
+            "utility_per_step": 0.6096050649734387
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.105792890615724,
+            "loss_pct": 11.177588867303449,
+            "switches": 5,
+            "invalid_actions": 1,
+            "utility_per_step": 0.7597815559872644
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 6.647812366396428,
+            "loss_pct": 16.902345420044657,
+            "switches": 4,
+            "invalid_actions": 5,
+            "utility_per_step": 0.6486197582657736
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 6.636021861201721,
+            "loss_pct": 17.04972673497848,
+            "switches": 10,
+            "invalid_actions": 4,
+            "utility_per_step": 0.625672131967097
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.123202493139388,
+            "loss_pct": 10.959968835757646,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7641339566181804
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.108456719344102,
+            "loss_pct": 11.14429100819873,
+            "switches": 7,
+            "invalid_actions": 2,
+            "utility_per_step": 0.7537808465026921
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 6.988314278793654,
+            "loss_pct": 12.64607151507933,
+            "switches": 8,
+            "invalid_actions": 3,
+            "utility_per_step": 0.7204119030317467
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.569820070539009,
+            "loss_pct": 5.377249118262386,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.869121684301419
+          }
+        ]
+      }
+    },
+    "Masked-DDQN": {
+      "bursts": {
+        "mean": {
+          "goodput_mbit_s": 7.33891667439747,
+          "loss_pct": 8.263541570031627,
+          "switches": 19.425,
+          "invalid_actions": 0,
+          "utility_per_step": 0.7699791685993674
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.433279394876538,
+            "loss_pct": 7.08400756404327,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8016531820524679
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.471927182431082,
+            "loss_pct": 6.600910219611478,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8079817956077704
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.293873247504212,
+            "loss_pct": 8.826584406197345,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7768016452093864
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.31939650640128,
+            "loss_pct": 8.507543669983995,
+            "switches": 22,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7565157932669867
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.35153150756883,
+            "loss_pct": 8.10585615538963,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7612162102255408
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.328961886054545,
+            "loss_pct": 8.387976424318188,
+            "switches": 25,
+            "invalid_actions": 0,
+            "utility_per_step": 0.748907138180303
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.178603079071884,
+            "loss_pct": 10.267461511601454,
+            "switches": 29,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6979841031013043
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.4719192016694125,
+            "loss_pct": 6.601009979132343,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8279798004173532
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.438356521683008,
+            "loss_pct": 7.020543478962408,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8029224637540852
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.1172202259511055,
+            "loss_pct": 11.034747175611178,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7193050564877764
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 6.979853833755206,
+            "loss_pct": 12.751827078059932,
+            "switches": 33,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6349634584388014
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.3609248146426935,
+            "loss_pct": 7.988439816966329,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7835645369940067
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.371054612890397,
+            "loss_pct": 7.861817338870038,
+            "switches": 22,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7694303198892659
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.207406544603305,
+            "loss_pct": 9.90741819245868,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7251849694841598
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.315410922158138,
+            "loss_pct": 8.557363473023276,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7621860638728678
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.349550289263257,
+            "loss_pct": 8.130621384209286,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7673875723158142
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.39694924415634,
+            "loss_pct": 7.5381344480457555,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7792373110390849
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.259750463949088,
+            "loss_pct": 9.253119200636393,
+            "switches": 22,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7416042826539387
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.31522820040699,
+            "loss_pct": 8.559647494912621,
+            "switches": 24,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7488070501017475
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.522343582190783,
+            "loss_pct": 5.970705222615211,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8572525622143624
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.441693894833356,
+            "loss_pct": 6.978826314583053,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.790423473708339
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.341885858503065,
+            "loss_pct": 8.22642676871169,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7654714646257662
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.412713503169764,
+            "loss_pct": 7.341081210377949,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7898450424591077
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.51035646785516,
+            "loss_pct": 6.120544151810502,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8342557836304566
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.05118186395113,
+            "loss_pct": 11.86022670061088,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6961287993211157
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.485580846290132,
+            "loss_pct": 6.430239421373349,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.831395211572533
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.332569843499964,
+            "loss_pct": 8.342876956250443,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7631424608749912
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.348808794650887,
+            "loss_pct": 8.139890066863902,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7772021986627219
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.3390376668656305,
+            "loss_pct": 8.262029164179618,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.758092750049741
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.227992888420864,
+            "loss_pct": 9.6500888947392,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.746998222105216
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.4581828644212536,
+            "loss_pct": 6.772714194734333,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8078790494386466
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.355898561509427,
+            "loss_pct": 8.051267981132161,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7789746403773568
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.334311004035502,
+            "loss_pct": 8.32111244955622,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7735777510088756
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.508473663960991,
+            "loss_pct": 6.144079200487622,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8404517493235809
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.1828635562350875,
+            "loss_pct": 10.214205547061402,
+            "switches": 29,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6990492223921053
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.36482008197325,
+            "loss_pct": 7.939748975334375,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7812050204933125
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.192694387829131,
+            "loss_pct": 10.091320152135868,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7481735969572827
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.2940437679500825,
+            "loss_pct": 8.824452900623966,
+            "switches": 25,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7401776086541874
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.3313729877502825,
+            "loss_pct": 8.357837653121464,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7728432469375707
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.558643210965736,
+            "loss_pct": 5.516959862928292,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8329941360747675
+          }
+        ]
+      },
+      "bursts_and_faults": {
+        "mean": {
+          "goodput_mbit_s": 7.215844787689907,
+          "loss_pct": 9.801940153876167,
+          "switches": 18.475,
+          "invalid_actions": 0,
+          "utility_per_step": 0.7423778635891434
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.433279394876538,
+            "loss_pct": 7.08400756404327,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8016531820524679
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.147393621432524,
+            "loss_pct": 10.657579732093442,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7268484053581312
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.293873247504212,
+            "loss_pct": 8.826584406197345,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7768016452093864
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.138792393511064,
+            "loss_pct": 10.765095081111692,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7246980983777661
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.087287373569664,
+            "loss_pct": 11.408907830379205,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7018218433924159
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.331936731784552,
+            "loss_pct": 8.350790852693107,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7563175162794712
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.078817142098289,
+            "loss_pct": 11.514785723771396,
+            "switches": 31,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6663709521912388
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.4719192016694125,
+            "loss_pct": 6.601009979132343,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8279798004173532
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.1334603900945375,
+            "loss_pct": 10.831745123818282,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7333650975236343
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.110466781100973,
+            "loss_pct": 11.119165236237839,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7242833619419099
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 6.947800877049315,
+            "loss_pct": 13.152489036883566,
+            "switches": 31,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6336168859289953
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.3609248146426935,
+            "loss_pct": 7.988439816966329,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7835645369940067
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 6.975414683229895,
+            "loss_pct": 12.807316459626323,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6771870041408069
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.124023780230375,
+            "loss_pct": 10.94970274712032,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7043392783909269
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.021353567622,
+            "loss_pct": 12.23308040472501,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7020050585721664
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.020696042182217,
+            "loss_pct": 12.241299472722284,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6851740105455543
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.192865822976482,
+            "loss_pct": 10.089177212793976,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7215497890774538
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.183965937323863,
+            "loss_pct": 10.200425783451719,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7293248176642989
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.31522820040699,
+            "loss_pct": 8.559647494912621,
+            "switches": 24,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7488070501017475
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.477131363670923,
+            "loss_pct": 6.535857954113471,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8459495075843972
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.336269353143327,
+            "loss_pct": 8.296633085708418,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7640673382858316
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.368330600601857,
+            "loss_pct": 7.895867492476781,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7854159834837977
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.356678886527173,
+            "loss_pct": 8.041513918410335,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.77583638829846
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.435788312430329,
+            "loss_pct": 7.052646094620883,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.815613744774249
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.033413255464198,
+            "loss_pct": 12.082334306697524,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6916866471993829
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.379252155952814,
+            "loss_pct": 7.759348050589822,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8114797056548703
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.244648908641539,
+            "loss_pct": 9.441888641980771,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7478288938270513
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.182408236893664,
+            "loss_pct": 10.219897038829195,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7489353925567495
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.33480200220085,
+            "loss_pct": 8.314974972489374,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7703671672168791
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.080791773229919,
+            "loss_pct": 11.490102834626017,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.703531276640813
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.368833429856294,
+            "loss_pct": 7.889582126796325,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7855416907974069
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.117638444316365,
+            "loss_pct": 11.029519446045436,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.726076277745758
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.130261509723887,
+            "loss_pct": 10.871731128451414,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7225653774309717
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.217066125232385,
+            "loss_pct": 9.786673434595182,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7675998646414297
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.081268298377893,
+            "loss_pct": 11.48414627027634,
+            "switches": 29,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6736504079278065
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 6.955152095872282,
+            "loss_pct": 13.060598801596477,
+            "switches": 20,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6721213573014039
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.1250484125782805,
+            "loss_pct": 10.936894842771498,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7379287698112367
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.212960990116848,
+            "loss_pct": 9.837987623539405,
+            "switches": 23,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7265735808625452
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.247846443636363,
+            "loss_pct": 9.401919454545459,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7519616109090909
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.5787009058234815,
+            "loss_pct": 5.266238677206484,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8446752264558703
+          }
+        ]
+      }
+    },
+    "Masked-DDQN+Switch": {
+      "bursts": {
+        "mean": {
+          "goodput_mbit_s": 7.325642627999087,
+          "loss_pct": 8.429467150011412,
+          "switches": 7.025,
+          "invalid_actions": 0,
+          "utility_per_step": 0.807993990333105
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.285886134828741,
+            "loss_pct": 8.926423314640742,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7948048670405186
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.4658166411258495,
+            "loss_pct": 6.6772919859268836,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8464541602814624
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.2463744652452435,
+            "loss_pct": 9.420319184434453,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7849269496446443
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.342740973443275,
+            "loss_pct": 8.215737831959055,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8156852433608189
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.22460690537787,
+            "loss_pct": 9.692413682776625,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7761517263444675
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.273627301888226,
+            "loss_pct": 9.079658726397179,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7950734921387231
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.322996536437453,
+            "loss_pct": 8.46254329453183,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.80741580077603
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.3037347211509855,
+            "loss_pct": 8.703315985612683,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7992670136210797
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.289707070282744,
+            "loss_pct": 8.878661621465698,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8057601009040194
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 6.993615413402074,
+            "loss_pct": 12.579807332474077,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7284038533505185
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 6.980172632864447,
+            "loss_pct": 12.747842089194418,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7150431582161116
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.396536869953302,
+            "loss_pct": 7.54328912558373,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8124675508216588
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.294646426813636,
+            "loss_pct": 8.816919664829548,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7969949400367424
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.238659037883073,
+            "loss_pct": 9.51676202646159,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7729980928041015
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.333449336708613,
+            "loss_pct": 8.33188329114234,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8166956675104865
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.375543058638485,
+            "loss_pct": 7.805711767018944,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8205524313262877
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.318473507198595,
+            "loss_pct": 8.519081160017564,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8062850434663154
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.297457472188256,
+            "loss_pct": 8.781781597646795,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7976977013803974
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.306095495249038,
+            "loss_pct": 8.673806309387016,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.799857207145593
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.536631021443406,
+            "loss_pct": 5.79211223195743,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8674910886941848
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.510979786516564,
+            "loss_pct": 6.112752668542952,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8344116132958076
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.364539649925516,
+            "loss_pct": 7.9432543759310565,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8178015791480455
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.435438351046465,
+            "loss_pct": 7.057020611919183,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8421929210949497
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.55843431844465,
+            "loss_pct": 5.519571019441874,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8729419129444959
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 6.995646892374568,
+            "loss_pct": 12.554413845317908,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7289117230936418
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.473066835777997,
+            "loss_pct": 6.586664552775039,
+            "switches": 2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8616000422778326
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.336951686561371,
+            "loss_pct": 8.28810391798286,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8175712549736761
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.413600358439664,
+            "loss_pct": 7.329995519504191,
+            "switches": 4,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8400667562765829
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.2952296436420365,
+            "loss_pct": 8.809629454474539,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7904740775771759
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.129133258212075,
+            "loss_pct": 10.885834272349056,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7589499812196855
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.454118203121461,
+            "loss_pct": 6.823522460981739,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8268628841136986
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.3877012981710335,
+            "loss_pct": 7.653733772862085,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8269253245427582
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.277851088295696,
+            "loss_pct": 9.026861396303797,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7861294387405907
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.494477555149721,
+            "loss_pct": 6.319030560628491,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8569527221207635
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.254719752093297,
+            "loss_pct": 9.31600309883379,
+            "switches": 4,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8003466046899909
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.358099453105671,
+            "loss_pct": 8.023756836179105,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8161915299430845
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.228946868687116,
+            "loss_pct": 9.638164141411057,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7905700505051122
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.36120392242001,
+            "loss_pct": 7.9849509697498755,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8103009806050026
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.341831589182064,
+            "loss_pct": 8.2271051352242,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.815457897295516
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.526963586673192,
+            "loss_pct": 5.912955166585101,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8650742300016313
+          }
+        ]
+      },
+      "bursts_and_faults": {
+        "mean": {
+          "goodput_mbit_s": 7.195645282561305,
+          "loss_pct": 10.054433967983686,
+          "switches": 7.325,
+          "invalid_actions": 0,
+          "utility_per_step": 0.7744946539736596
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.285886134828741,
+            "loss_pct": 8.926423314640742,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7948048670405186
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.141283080127292,
+            "loss_pct": 10.733961498408847,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7653207700318231
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.2463744652452435,
+            "loss_pct": 9.420319184434453,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7849269496446443
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.164459240561878,
+            "loss_pct": 10.444259492976526,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7711148101404695
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 6.962458276824162,
+            "loss_pct": 12.969271539697976,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7106145692060405
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.273627301888226,
+            "loss_pct": 9.079658726397179,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7950734921387231
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.161156995313476,
+            "loss_pct": 10.485537558581548,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.760289248828369
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.28766301434168,
+            "loss_pct": 8.904212320728993,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7952490869187535
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 6.919630781425611,
+            "loss_pct": 13.504615232179864,
+            "switches": 3,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7199076953564026
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 6.993615413402074,
+            "loss_pct": 12.579807332474077,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7284038533505185
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.0502201541718685,
+            "loss_pct": 11.872248072851647,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7325550385429671
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.396536869953302,
+            "loss_pct": 7.54328912558373,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8124675508216588
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 6.9439400736607775,
+            "loss_pct": 13.200749079240282,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7093183517485278
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.155276273510141,
+            "loss_pct": 10.559046581123232,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7521524017108687
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.011831068951186,
+            "loss_pct": 12.35211163811017,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7362911005711299
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.046688811557445,
+            "loss_pct": 11.916389855531943,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7383388695560278
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.114390086018737,
+            "loss_pct": 11.070123924765785,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7485975215046843
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.223796919906442,
+            "loss_pct": 9.702538501169482,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7859492299766103
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.306095495249038,
+            "loss_pct": 8.673806309387016,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.799857207145593
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.476308177259059,
+            "loss_pct": 6.546147784261755,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8524103776480982
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.405555244826535,
+            "loss_pct": 7.430559439668317,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8080554778733003
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.364539649925516,
+            "loss_pct": 7.9432543759310565,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8178015791480455
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.323569972671012,
+            "loss_pct": 8.455375341612344,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8075591598344198
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.483259861272374,
+            "loss_pct": 6.459251734095324,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8541482986514268
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.100361686790068,
+            "loss_pct": 11.245478915124153,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.755090421697517
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.385646308248612,
+            "loss_pct": 7.679421146892347,
+            "switches": 2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8397449103954864
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.251455138995049,
+            "loss_pct": 9.35681076256188,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7961971180820957
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.1603095466088185,
+            "loss_pct": 10.49613066738977,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7700773866522046
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.2952296436420365,
+            "loss_pct": 8.809629454474539,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7904740775771759
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 6.9819321430211305,
+            "loss_pct": 12.725848212235874,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7154830357552825
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.3197310670329045,
+            "loss_pct": 8.503361662088693,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7865994334248928
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.1325443636068036,
+            "loss_pct": 10.843195454914959,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7631360909017009
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.072911733595018,
+            "loss_pct": 11.588603330062273,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7348946000654212
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.231799213496363,
+            "loss_pct": 9.602509831295457,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7912831367074242
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.117633555908888,
+            "loss_pct": 11.029580551138892,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7594083889772222
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 6.948431467004704,
+            "loss_pct": 13.144606662441205,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7071078667511759
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.018636186215508,
+            "loss_pct": 12.267047672306152,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7379923798872103
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.276802747844227,
+            "loss_pct": 9.039965651947156,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7892006869610568
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.267259550877062,
+            "loss_pct": 9.159255614036718,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7968148877192657
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.526963586673192,
+            "loss_pct": 5.912955166585101,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8650742300016313
+          }
+        ]
+      }
+    },
+    "Masked-DQN+Switch": {
+      "bursts": {
+        "mean": {
+          "goodput_mbit_s": 7.366320139129922,
+          "loss_pct": 7.92099826087598,
+          "switches": 8.7,
+          "invalid_actions": 0,
+          "utility_per_step": 0.8125800347824804
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.438881783649246,
+            "loss_pct": 7.013977704384421,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8330537792456449
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.504056060231397,
+            "loss_pct": 6.1992992471075326,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8493473483911826
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.320649707423361,
+            "loss_pct": 8.491878657207982,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8034957601891737
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.3520139453255124,
+            "loss_pct": 8.099825683431092,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8180034863313781
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.392030875362396,
+            "loss_pct": 7.599614057970047,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8080077188405991
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.273627301888226,
+            "loss_pct": 9.079658726397179,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7950734921387231
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.332263573862899,
+            "loss_pct": 8.346705326713769,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8030658934657247
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.44354572505495,
+            "loss_pct": 6.955678436813129,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8342197645970708
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.327960514424266,
+            "loss_pct": 8.40049356969668,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8019901286060663
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.104223396813347,
+            "loss_pct": 11.19720753983316,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7427225158700035
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 6.978879191871087,
+            "loss_pct": 12.764010101611415,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.708053131301105
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.396536869953302,
+            "loss_pct": 7.54328912558373,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8124675508216588
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.363156629743723,
+            "loss_pct": 7.96054212820346,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8074558241025975
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.2424542152714455,
+            "loss_pct": 9.469322309106925,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7672802204845282
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.367132272162567,
+            "loss_pct": 7.910846597967912,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8184497347073084
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.375543058638485,
+            "loss_pct": 7.805711767018944,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8205524313262877
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.454092980859219,
+            "loss_pct": 6.823837739259762,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8268565785481381
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.297457472188256,
+            "loss_pct": 8.781781597646795,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7976977013803974
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.374206887999278,
+            "loss_pct": 7.822413900009032,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.810218388666486
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.536631021443406,
+            "loss_pct": 5.79211223195743,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8674910886941848
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.510979786516564,
+            "loss_pct": 6.112752668542952,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8344116132958076
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.409693784465285,
+            "loss_pct": 7.378827694183943,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8157567794496545
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.442029239515716,
+            "loss_pct": 6.974634506053548,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8371739765455957
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.55843431844465,
+            "loss_pct": 5.519571019441874,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8729419129444959
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.118175734077191,
+            "loss_pct": 11.022803324035111,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7528772668526311
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.512120109242582,
+            "loss_pct": 6.098498634467734,
+            "switches": 2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8713633606439787
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.397877437296432,
+            "loss_pct": 7.526532033794592,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8328026926574414
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.440464362543775,
+            "loss_pct": 6.994195468202815,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8401160906359437
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.342587981779457,
+            "loss_pct": 8.217650227756785,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7856469954448643
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.222548108601631,
+            "loss_pct": 9.718148642479605,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7689703604837412
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.454118203121461,
+            "loss_pct": 6.823522460981739,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8268628841136986
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.399458429404593,
+            "loss_pct": 7.506769632442587,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8231979406844816
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.381591907661231,
+            "loss_pct": 7.730101154234618,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8120646435819743
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.500298187086246,
+            "loss_pct": 6.2462726614219255,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8584078801048949
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.267795230088864,
+            "loss_pct": 9.152559623889196,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7869488075222161
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.384631943819038,
+            "loss_pct": 7.692100702262031,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8194913192880927
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.248350366637521,
+            "loss_pct": 9.395620417030994,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7920875916593801
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.398621129237614,
+            "loss_pct": 7.51723588452983,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8063219489760701
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.3499571812044335,
+            "loss_pct": 8.125535234944584,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8108226286344417
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.437728640286212,
+            "loss_pct": 7.028391996422344,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8294321600715532
+          }
+        ]
+      },
+      "bursts_and_faults": {
+        "mean": {
+          "goodput_mbit_s": 7.238525752680215,
+          "loss_pct": 9.518428091497317,
+          "switches": 8.9,
+          "invalid_actions": 0,
+          "utility_per_step": 0.779964771503387
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.438881783649246,
+            "loss_pct": 7.013977704384421,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8330537792456449
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.17952249923284,
+            "loss_pct": 10.255968759589496,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7682139581415434
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.320649707423361,
+            "loss_pct": 8.491878657207982,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8034957601891737
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.173732212444115,
+            "loss_pct": 10.328347344448565,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7734330531110287
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.1298822468086875,
+            "loss_pct": 10.8764719148914,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.742470561702172
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.273627301888226,
+            "loss_pct": 9.079658726397179,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7950734921387231
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.232477636889303,
+            "loss_pct": 9.594029538883712,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7714527425556591
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.427474018245645,
+            "loss_pct": 7.156574771929439,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8302018378947446
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 6.957884225567132,
+            "loss_pct": 13.02644718041085,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7161377230584497
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.104350487241918,
+            "loss_pct": 11.19561890947602,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7427542884771463
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.048926713178508,
+            "loss_pct": 11.888416085268645,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7255650116279604
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.396536869953302,
+            "loss_pct": 7.54328912558373,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8124675508216588
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 6.955154752389427,
+            "loss_pct": 13.060565595132173,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7054553547640232
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.159071450898515,
+            "loss_pct": 10.511606863768566,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7464345293912953
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.045514004405141,
+            "loss_pct": 11.931074944935743,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7380451677679518
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.046688811557445,
+            "loss_pct": 11.916389855531943,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7383388695560278
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.250009559679361,
+            "loss_pct": 9.374880504007983,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.769169056586507
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.223796919906442,
+            "loss_pct": 9.702538501169482,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7859492299766103
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.374206887999278,
+            "loss_pct": 7.822413900009032,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.810218388666486
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.476308177259059,
+            "loss_pct": 6.546147784261755,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8524103776480982
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.405555244826535,
+            "loss_pct": 7.430559439668317,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8080554778733003
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.409693784465285,
+            "loss_pct": 7.378827694183943,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8157567794496545
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.389476258710989,
+            "loss_pct": 7.6315467661126455,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8173690646777471
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.483259861272374,
+            "loss_pct": 6.459251734095324,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8541482986514268
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.100361686790068,
+            "loss_pct": 11.245478915124153,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.755090421697517
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.395782484396871,
+            "loss_pct": 7.552718945039111,
+            "switches": 2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8422789544325511
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.312380889730111,
+            "loss_pct": 8.595238878373612,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8114285557658611
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.253826802599615,
+            "loss_pct": 9.327164967504812,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7867900339832371
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.332387120110238,
+            "loss_pct": 8.345160998622028,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7897634466942262
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.075346993410686,
+            "loss_pct": 11.558162582366421,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7255034150193382
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.354526501688708,
+            "loss_pct": 8.06841872889115,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7952982920888437
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.144301494840363,
+            "loss_pct": 10.69623131449546,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7594087070434241
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.176652552960553,
+            "loss_pct": 10.291843087993096,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7608298049068047
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.237619845432889,
+            "loss_pct": 9.52975193208889,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7927382946915555
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.1307090339044565,
+            "loss_pct": 10.866137076194299,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7460105918094474
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 6.974963957718069,
+            "loss_pct": 12.81295052852413,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7104076560961841
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.122155589886353,
+            "loss_pct": 10.973055126420578,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7605388974715884
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.314219954661831,
+            "loss_pct": 8.572250566727112,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7852216553321244
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.275385142899432,
+            "loss_pct": 9.057685713757103,
+            "switches": 8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7921796190581913
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.437728640286212,
+            "loss_pct": 7.028391996422344,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8294321600715532
+          }
+        ]
+      }
+    },
+    "Least-utilization": {
+      "bursts": {
+        "mean": {
+          "goodput_mbit_s": 7.404311129015419,
+          "loss_pct": 7.446110887307271,
+          "switches": 13.2,
+          "invalid_actions": 0,
+          "utility_per_step": 0.8070777822538546
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.486958792093428,
+            "loss_pct": 6.413015098832152,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.831739698023357
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.508906295378829,
+            "loss_pct": 6.138671307764641,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8372265738447072
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.3527152862090475,
+            "loss_pct": 8.091058922386905,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7948454882189285
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.3769183303089045,
+            "loss_pct": 7.788520871138692,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7842295825772262
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.409378433610013,
+            "loss_pct": 7.382769579874836,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7923446084025033
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.342983919111632,
+            "loss_pct": 8.212701011104595,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7790793131112415
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.335863349189168,
+            "loss_pct": 8.301708135135403,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.803965837297292
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.530125186279641,
+            "loss_pct": 5.873435171504489,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8491979632365769
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.461270237117812,
+            "loss_pct": 6.734122036027348,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8219842259461198
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.138062383932418,
+            "loss_pct": 10.774220200844775,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7245155959831044
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.117065600442335,
+            "loss_pct": 11.036679994470813,
+            "switches": 21,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7092664001105837
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.42756991037742,
+            "loss_pct": 7.155376120282249,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8035591442610217
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.426491261679641,
+            "loss_pct": 7.168859229004489,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7966228154199102
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.258998830664439,
+            "loss_pct": 9.262514616694514,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.758083040999443
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.396523726822286,
+            "loss_pct": 7.543453414721422,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8024642650389049
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.396236100644365,
+            "loss_pct": 7.547048741945435,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.815725691827758
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.468756566854323,
+            "loss_pct": 6.640542914320957,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8105224750469142
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.379831056196251,
+            "loss_pct": 7.75211179754687,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8016244307157293
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.389285768357697,
+            "loss_pct": 7.633927895528794,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8006547754227574
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.559033460981964,
+            "loss_pct": 5.512081737725454,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8697583652454909
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.519257994279455,
+            "loss_pct": 6.009275071506816,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8298144985698637
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.424135587758007,
+            "loss_pct": 7.198305153024913,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8060338969395018
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.470576045943826,
+            "loss_pct": 6.617799425702174,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8243106781526232
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.5651600491620705,
+            "loss_pct": 5.435499385474117,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.874623345623851
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.14512203022153,
+            "loss_pct": 10.685974622230871,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.729613840888716
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.540809652550991,
+            "loss_pct": 5.739879343112603,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8652024131377479
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.401454980711249,
+            "loss_pct": 7.481812741109385,
+            "switches": 9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8203637451778123
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.469234019940054,
+            "loss_pct": 6.6345747507493265,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8339751716516801
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.361795946059131,
+            "loss_pct": 7.977550674260862,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7837823198481161
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.268119767827438,
+            "loss_pct": 9.14850290215703,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7703632752901928
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.481477651278873,
+            "loss_pct": 6.4815293590140834,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.827036079486385
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.408501952770411,
+            "loss_pct": 7.393725590369864,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8054588215259361
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.409737206859079,
+            "loss_pct": 7.37828491426151,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8057676350481031
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.531391654305365,
+            "loss_pct": 5.857604321182941,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8461812469096746
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.311573072362561,
+            "loss_pct": 8.605336595467984,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7912266014239736
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.427618417732324,
+            "loss_pct": 7.154769778345947,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8169046044330811
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.282159599866212,
+            "loss_pct": 8.973005001672357,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7872065666332195
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.406329597166498,
+            "loss_pct": 7.420880035418779,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.808249065958291
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.3801240691165,
+            "loss_pct": 7.748449136043741,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8050310172791252
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.604891368453542,
+            "loss_pct": 4.938857894330729,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8645561754467188
+          }
+        ]
+      },
+      "bursts_and_faults": {
+        "mean": {
+          "goodput_mbit_s": 7.278060157979787,
+          "loss_pct": 9.024248025252673,
+          "switches": 13.1,
+          "invalid_actions": 0,
+          "utility_per_step": 0.7758483728282799
+        },
+        "episodes": [
+          {
+            "trace_seed": 90000001,
+            "goodput_mbit_s": 7.486958792093428,
+            "loss_pct": 6.413015098832152,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.831739698023357
+          },
+          {
+            "trace_seed": 90000003,
+            "goodput_mbit_s": 7.207772648486424,
+            "loss_pct": 9.902841893919696,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7619431621216061
+          },
+          {
+            "trace_seed": 90000005,
+            "goodput_mbit_s": 7.3527152862090475,
+            "loss_pct": 8.091058922386905,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7948454882189285
+          },
+          {
+            "trace_seed": 90000007,
+            "goodput_mbit_s": 7.196314217418689,
+            "loss_pct": 10.046072282266387,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7524118876880056
+          },
+          {
+            "trace_seed": 90000009,
+            "goodput_mbit_s": 7.145134299610847,
+            "loss_pct": 10.685821254864413,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7329502415693785
+          },
+          {
+            "trace_seed": 90000011,
+            "goodput_mbit_s": 7.342983919111632,
+            "loss_pct": 8.212701011104595,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7790793131112415
+          },
+          {
+            "trace_seed": 90000013,
+            "goodput_mbit_s": 7.236077412215573,
+            "loss_pct": 9.549032347305346,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7723526863872264
+          },
+          {
+            "trace_seed": 90000015,
+            "goodput_mbit_s": 7.514053479470336,
+            "loss_pct": 6.0743315066207995,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8451800365342507
+          },
+          {
+            "trace_seed": 90000017,
+            "goodput_mbit_s": 7.185646271192845,
+            "loss_pct": 10.179421610089435,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7464115677982114
+          },
+          {
+            "trace_seed": 90000019,
+            "goodput_mbit_s": 7.1313089390822855,
+            "loss_pct": 10.858638261471436,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7294939014372379
+          },
+          {
+            "trace_seed": 90000021,
+            "goodput_mbit_s": 7.0850126437364445,
+            "loss_pct": 11.437341953294448,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7079198276007777
+          },
+          {
+            "trace_seed": 90000023,
+            "goodput_mbit_s": 7.42756991037742,
+            "loss_pct": 7.155376120282249,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8035591442610217
+          },
+          {
+            "trace_seed": 90000025,
+            "goodput_mbit_s": 7.030851332019138,
+            "loss_pct": 12.114358349760773,
+            "switches": 18,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6977128330047845
+          },
+          {
+            "trace_seed": 90000027,
+            "goodput_mbit_s": 7.175616066291508,
+            "loss_pct": 10.304799171356155,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7372373499062103
+          },
+          {
+            "trace_seed": 90000029,
+            "goodput_mbit_s": 7.068575732519802,
+            "loss_pct": 11.642803343502473,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7271439331299505
+          },
+          {
+            "trace_seed": 90000031,
+            "goodput_mbit_s": 7.091528316239478,
+            "loss_pct": 11.355896047006516,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7395487457265364
+          },
+          {
+            "trace_seed": 90000033,
+            "goodput_mbit_s": 7.2646731456744655,
+            "loss_pct": 9.191585679069178,
+            "switches": 19,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7528349530852831
+          },
+          {
+            "trace_seed": 90000035,
+            "goodput_mbit_s": 7.304046529571024,
+            "loss_pct": 8.699418380362195,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7893449657260895
+          },
+          {
+            "trace_seed": 90000037,
+            "goodput_mbit_s": 7.3888141080963825,
+            "loss_pct": 7.639823648795222,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8072035270240956
+          },
+          {
+            "trace_seed": 90000039,
+            "goodput_mbit_s": 7.498710616797617,
+            "loss_pct": 6.266117290029779,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8546776541994044
+          },
+          {
+            "trace_seed": 90000041,
+            "goodput_mbit_s": 7.413833452589426,
+            "loss_pct": 7.3270818426321815,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8034583631473564
+          },
+          {
+            "trace_seed": 90000043,
+            "goodput_mbit_s": 7.424135587758007,
+            "loss_pct": 7.198305153024913,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8060338969395018
+          },
+          {
+            "trace_seed": 90000045,
+            "goodput_mbit_s": 7.414541429301235,
+            "loss_pct": 7.31823213373456,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8103020239919755
+          },
+          {
+            "trace_seed": 90000047,
+            "goodput_mbit_s": 7.489985591989795,
+            "loss_pct": 6.375180100127567,
+            "switches": 5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.855829731330782
+          },
+          {
+            "trace_seed": 90000049,
+            "goodput_mbit_s": 7.127330702334503,
+            "loss_pct": 10.908366220818715,
+            "switches": 17,
+            "invalid_actions": 0,
+            "utility_per_step": 0.725166008916959
+          },
+          {
+            "trace_seed": 90000051,
+            "goodput_mbit_s": 7.424472027705281,
+            "loss_pct": 7.194099653683981,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8361180069263203
+          },
+          {
+            "trace_seed": 90000053,
+            "goodput_mbit_s": 7.313534045852823,
+            "loss_pct": 8.580824426839714,
+            "switches": 7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8050501781298725
+          },
+          {
+            "trace_seed": 90000055,
+            "goodput_mbit_s": 7.297965593368768,
+            "loss_pct": 8.775430082890399,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7844913983421921
+          },
+          {
+            "trace_seed": 90000057,
+            "goodput_mbit_s": 7.351595084389912,
+            "loss_pct": 8.105061445126104,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.787898771097478
+          },
+          {
+            "trace_seed": 90000059,
+            "goodput_mbit_s": 7.120918652636492,
+            "loss_pct": 10.988516842043847,
+            "switches": 16,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7268963298257898
+          },
+          {
+            "trace_seed": 90000061,
+            "goodput_mbit_s": 7.3818859498461205,
+            "loss_pct": 7.726425626923494,
+            "switches": 15,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7954714874615302
+          },
+          {
+            "trace_seed": 90000063,
+            "goodput_mbit_s": 7.153345018206181,
+            "loss_pct": 10.583187272422737,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7416695878848786
+          },
+          {
+            "trace_seed": 90000065,
+            "goodput_mbit_s": 7.204797852158401,
+            "loss_pct": 9.940026848019984,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7545327963729336
+          },
+          {
+            "trace_seed": 90000067,
+            "goodput_mbit_s": 7.2399841155767595,
+            "loss_pct": 9.5001985552905,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7733293622275234
+          },
+          {
+            "trace_seed": 90000069,
+            "goodput_mbit_s": 7.196675419482476,
+            "loss_pct": 10.041557256469048,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7558355215372857
+          },
+          {
+            "trace_seed": 90000071,
+            "goodput_mbit_s": 7.017950431631356,
+            "loss_pct": 12.275619604608048,
+            "switches": 14,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7078209412411723
+          },
+          {
+            "trace_seed": 90000073,
+            "goodput_mbit_s": 7.191674382102684,
+            "loss_pct": 10.104070223716453,
+            "switches": 10,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7645852621923376
+          },
+          {
+            "trace_seed": 90000075,
+            "goodput_mbit_s": 7.321928422590715,
+            "loss_pct": 8.475894717616061,
+            "switches": 13,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7871487723143454
+          },
+          {
+            "trace_seed": 90000077,
+            "goodput_mbit_s": 7.296597525002581,
+            "loss_pct": 8.792530937467733,
+            "switches": 12,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7841493812506453
+          },
+          {
+            "trace_seed": 90000079,
+            "goodput_mbit_s": 7.604891368453542,
+            "loss_pct": 4.938857894330729,
+            "switches": 11,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8645561754467188
+          }
+        ]
+      }
+    }
+  },
+  "models": {
+    "DDQN": {
+      "hidden": [
+        [
+          -0.2110120703309341,
+          0.06110035460544955,
+          0.8179036051120551,
+          0.8829383449634376,
+          -0.23220975013252346,
+          -0.32014823460678893,
+          -0.16596884363472025,
+          -0.27929091534248085,
+          0.7226812237630935
+        ],
+        [
+          -0.29582958179219454,
+          0.0250518014776146,
+          -0.22887397560660744,
+          -0.16427459698931,
+          -0.054735737286229935,
+          0.27012520840263854,
+          0.0867217182994291,
+          -0.3884540856303265,
+          -0.17933051684867465
+        ],
+        [
+          -0.31038160669384485,
+          0.18405291903895435,
+          1.304580831103487,
+          1.1785200409239027,
+          0.29434653386467924,
+          0.003737418176079747,
+          0.597329342215832,
+          0.2219891691334664,
+          0.6830539793660263
+        ],
+        [
+          0.4156708335776808,
+          -0.1799747350387799,
+          0.19510468974171605,
+          0.15778160734178234,
+          -0.035321503132635455,
+          -0.15644504329538758,
+          0.03236947770330941,
+          -0.33413109277996833,
+          -0.3093846411140094
+        ],
+        [
+          0.18708720413450858,
+          0.14477412889788377,
+          1.7667107732149427,
+          1.359074842097603,
+          0.06429903220177201,
+          -0.037182998217780726,
+          0.0007706768262338304,
+          0.15254821847262054,
+          1.095612065271325
+        ],
+        [
+          -0.25869300190623057,
+          -0.23789869439952405,
+          0.01815464112906734,
+          -0.19735059516958825,
+          -0.03243278108976916,
+          0.08439902234158908,
+          -0.08339410490234239,
+          -0.2953752304482311,
+          -0.007314291298231634
+        ],
+        [
+          -0.3448155503983975,
+          -0.06489357854669753,
+          -0.1281967567646805,
+          -0.11146738900093035,
+          -0.34355871274028343,
+          0.14939987438782584,
+          0.5105549937093004,
+          -0.10632717087248386,
+          0.2889252681928663
+        ],
+        [
+          0.5730116639815829,
+          -0.5566043637166798,
+          -0.2389155168486678,
+          0.45665709471692834,
+          0.319596805552597,
+          0.007990195237548663,
+          -0.1938117985472137,
+          0.01377653710111009,
+          0.46596444140787546
+        ],
+        [
+          0.3876551365771953,
+          0.13148958109739736,
+          0.14304932121782094,
+          0.7156995386614899,
+          -0.08055557691211304,
+          0.07589523374748544,
+          -0.20588058551543612,
+          0.3626207445532613,
+          0.4142558956555862
+        ],
+        [
+          0.1400898526944242,
+          -0.2452418795790121,
+          0.027960668199137,
+          -0.005768715825184886,
+          0.06690031688781917,
+          -0.1021085479081342,
+          0.11699519819898326,
+          -0.126899433986533,
+          -0.2290848159443151
+        ],
+        [
+          -0.2684132529055986,
+          0.14722501966531754,
+          -0.31019185840715224,
+          -0.21955407162113014,
+          -0.34468486053261077,
+          0.11482144352860613,
+          0.044922392410092826,
+          0.03465247568582025,
+          -0.36893800514276825
+        ],
+        [
+          -0.045636512337398925,
+          -0.12576179115144173,
+          -0.32587045713314017,
+          -0.397620367249939,
+          0.3991834018966807,
+          -0.30431035696178055,
+          -0.15741404513447804,
+          -0.1820385663098832,
+          0.08199656836729452
+        ],
+        [
+          -0.3558877322341737,
+          -0.07290818636691335,
+          0.22301835429729275,
+          0.5577136116778035,
+          -0.3915178422582004,
+          -0.188792719109593,
+          0.06761793368207565,
+          0.3485873615512345,
+          0.2816788065557216
+        ],
+        [
+          -0.013113732167555589,
+          0.1485557305403263,
+          -0.13890527917140683,
+          -0.36902051969659494,
+          0.0005603401081882611,
+          0.3308231277714268,
+          0.21300609416070937,
+          -0.19395306858232567,
+          0.16894054715802498
+        ],
+        [
+          0.27929498681528275,
+          -0.1931619916865148,
+          0.07040951392511896,
+          -0.11554822461061826,
+          -0.20459345822280348,
+          -0.17011686308450458,
+          -0.23692208146629198,
+          -0.11934453591453809,
+          -0.36951439787784823
+        ],
+        [
+          0.012419172131756188,
+          -0.514622784500573,
+          0.7371204895117587,
+          0.6672785257062207,
+          -0.33664276398214965,
+          0.05065344515589198,
+          -0.06843540157507413,
+          -0.0008363057902610511,
+          0.5613796909750156
+        ]
+      ],
+      "output": [
+        [
+          0.6521668197116903,
+          -0.0842257603166785,
+          1.1407651670352341,
+          -0.3622390385212497,
+          1.3953976560792465,
+          -0.1552262056810915,
+          0.44793836363537964,
+          0.24362639658774626,
+          0.2976134154472091,
+          -0.04133478961771388,
+          -0.1866501201760906,
+          -0.15070235420014375,
+          0.3791288910901081,
+          0.06309598422020893,
+          0.15057707602764864,
+          0.7142367618439267,
+          0.7462177822100511
+        ],
+        [
+          0.8785639140755571,
+          -0.14825762817979551,
+          1.1989670819204417,
+          -0.057514392821325415,
+          1.5164835144855484,
+          0.018161144076758978,
+          -0.15074889650521117,
+          -0.45366672594879304,
+          0.20803258164891122,
+          0.14722301386309322,
+          -0.14010022851918935,
+          -0.008430463278656125,
+          0.3412226329834365,
+          -0.06112481741025778,
+          0.1207140649006318,
+          0.42829763787528624,
+          0.6237696332999045
+        ],
+        [
+          0.8223444342166639,
+          0.17413837086773093,
+          0.9418843699065418,
+          0.4043000239508785,
+          1.2987352314893001,
+          0.029310004094497882,
+          0.0517508439601381,
+          0.6473429271790583,
+          0.6496724916007334,
+          -0.09829972389777848,
+          -0.145135364107556,
+          0.013540237426739044,
+          0.3738022057352581,
+          -0.08269222082405912,
+          -0.08019481852947236,
+          0.8069227624111358,
+          0.621215121417565
+        ]
+      ],
+      "updates": 3579,
+      "parameter_count": 195,
+      "changed_parameters": 143,
+      "l2_weight_change": 5.051698312671696,
+      "masked": false,
+      "switch_penalty": 0
+    },
+    "Masked-DDQN": {
+      "hidden": [
+        [
+          -0.2026917814999628,
+          0.12510310271087374,
+          0.6518817131218868,
+          0.7620916000434729,
+          -0.25519522934257094,
+          -0.31325506838430417,
+          -0.1451500204443828,
+          -0.24536069781137157,
+          0.9065208827453991
+        ],
+        [
+          -0.29582958179219454,
+          0.0250518014776146,
+          -0.22887397560660744,
+          -0.16427459698931,
+          -0.054735737286229935,
+          0.27012520840263854,
+          0.0867217182994291,
+          -0.3884540856303265,
+          -0.17933051684867465
+        ],
+        [
+          -0.26493799179810074,
+          0.24707298614978046,
+          1.0427909975332685,
+          1.0032780059659614,
+          0.28445730162531346,
+          -0.024218744258479127,
+          0.6946170812164019,
+          0.29763770503281783,
+          1.0223976633761924
+        ],
+        [
+          0.4214133173469673,
+          -0.17315349328678217,
+          0.21795653887651237,
+          0.13741323575281875,
+          -0.053600698863795614,
+          -0.15631301188567814,
+          0.0006617710891307048,
+          -0.341398830926845,
+          -0.29101336262597804
+        ],
+        [
+          0.2554797842998196,
+          0.20118004536563738,
+          1.464520215196952,
+          1.1854847014050847,
+          0.043742165424849704,
+          -0.08574227615338498,
+          0.11033272173154611,
+          0.27199434936065897,
+          1.5856892844566908
+        ],
+        [
+          -0.25869300190623057,
+          -0.23789869439952405,
+          0.01815464112906734,
+          -0.19735059516958825,
+          -0.03243278108976916,
+          0.08439902234158908,
+          -0.08339410490234239,
+          -0.2953752304482311,
+          -0.007314291298231634
+        ],
+        [
+          -0.38678633881066576,
+          -0.017778660506803032,
+          -0.123508266769433,
+          -0.19572097016722456,
+          -0.33753727107688786,
+          0.14375395657749648,
+          0.5990298233783256,
+          -0.1467737232651244,
+          0.3431623377982837
+        ],
+        [
+          0.5494597622871362,
+          -0.6175526996903994,
+          -0.2108971163753732,
+          0.32262914628019246,
+          0.30043241761938777,
+          -0.0054138374048586955,
+          -0.29324673753221464,
+          -0.015681351084427038,
+          0.42705309957626764
+        ],
+        [
+          0.3680321606355513,
+          0.192212478730247,
+          0.12572295677292225,
+          0.6304333253162051,
+          -0.10220154095499195,
+          0.0852766546809324,
+          -0.18340258248751276,
+          0.36167773442574974,
+          0.5566722254883116
+        ],
+        [
+          0.13971360096633934,
+          -0.2454751657028712,
+          0.027344027966588684,
+          -0.001516075813757177,
+          0.06739366290241453,
+          -0.10115544982285722,
+          0.11536819228242406,
+          -0.126899433986533,
+          -0.2307118218608741
+        ],
+        [
+          -0.2684132529055986,
+          0.14722501966531754,
+          -0.31019185840715224,
+          -0.21955407162113014,
+          -0.34468486053261077,
+          0.11482144352860613,
+          0.044922392410092826,
+          0.03465247568582025,
+          -0.36893800514276825
+        ],
+        [
+          -0.04534750451938584,
+          -0.12553103758872222,
+          -0.32587045713314017,
+          -0.397620367249939,
+          0.39942509385122527,
+          -0.30429177282573894,
+          -0.15670149831076313,
+          -0.18227283929576768,
+          0.08247484220512497
+        ],
+        [
+          -0.3742041968124985,
+          -0.022466866380827028,
+          0.11406539333420565,
+          0.4938330243534647,
+          -0.40068796546626556,
+          -0.17780263328586218,
+          0.09268254013170302,
+          0.35431627940208815,
+          0.36504539359950694
+        ],
+        [
+          -0.012447585475580182,
+          0.15296436340811873,
+          -0.1349710978074882,
+          -0.3665561930516687,
+          0.0013974426637705364,
+          0.328607233910218,
+          0.22086595969982384,
+          -0.19204024152072446,
+          0.17871323975874065
+        ],
+        [
+          0.27929498681528275,
+          -0.1931619916865148,
+          0.07040951392511896,
+          -0.11554822461061826,
+          -0.20459345822280348,
+          -0.17011686308450458,
+          -0.23692208146629198,
+          -0.11934453591453809,
+          -0.36951439787784823
+        ],
+        [
+          0.055296593837080965,
+          -0.4961736523161953,
+          0.6599130033205349,
+          0.4993208790961559,
+          -0.35430229623340553,
+          0.02599454322675002,
+          -0.028317194339447783,
+          0.047718897735449205,
+          0.7646558394112122
+        ]
+      ],
+      "output": [
+        [
+          0.5542830960328612,
+          -0.0842257603166785,
+          1.1179203686376844,
+          -0.3601555441327819,
+          1.391231411760918,
+          -0.1552262056810915,
+          0.626939260846142,
+          0.3299573770718283,
+          0.31108340780379945,
+          -0.041022881094780625,
+          -0.1866501201760906,
+          -0.1508280963558716,
+          0.3371951532996354,
+          0.11721067530844974,
+          0.15057707602764864,
+          0.6883039851393015,
+          0.9898841777053606
+        ],
+        [
+          0.876730794793751,
+          -0.14825762817979551,
+          1.166954629247077,
+          -0.06789020282772953,
+          1.4488830496367011,
+          0.018161144076758978,
+          -0.13141921233215292,
+          -0.3564715442630978,
+          0.36445657539413767,
+          0.14722301386309322,
+          -0.14010022851918935,
+          -0.008430463278656125,
+          0.4183069343164426,
+          -0.061501533761110824,
+          0.1207140649006318,
+          0.368587705233551,
+          0.7298014290671401
+        ],
+        [
+          0.8051902588480718,
+          0.17413837086773093,
+          0.8736124164215466,
+          0.4048238214124254,
+          1.3882312386287992,
+          0.029310004094497882,
+          0.05505168088462734,
+          0.6143537070815851,
+          0.5875216195509042,
+          -0.09941360106512157,
+          -0.145135364107556,
+          0.013540237426739044,
+          0.28415057193530946,
+          0.0020860927263639016,
+          -0.08019481852947236,
+          0.8348545028767647,
+          0.7518961414632835
+        ]
+      ],
+      "updates": 3579,
+      "parameter_count": 195,
+      "changed_parameters": 143,
+      "l2_weight_change": 5.143946933167276,
+      "masked": true,
+      "switch_penalty": 0
+    },
+    "Masked-DDQN+Switch": {
+      "hidden": [
+        [
+          -0.18683871990209816,
+          0.15106769170377912,
+          0.6065596398098841,
+          0.7226947159730795,
+          -0.2598145272407675,
+          -0.3207323533186905,
+          -0.15882761572455825,
+          -0.2561444676960768,
+          0.8697597229630957
+        ],
+        [
+          -0.29582958179219454,
+          0.0250518014776146,
+          -0.22887397560660744,
+          -0.16427459698931,
+          -0.054735737286229935,
+          0.27012520840263854,
+          0.0867217182994291,
+          -0.3884540856303265,
+          -0.17933051684867465
+        ],
+        [
+          -0.25530258522307264,
+          0.2904007736419297,
+          0.9477394630435674,
+          0.918921328744406,
+          0.2795699149532746,
+          -0.02703844086533216,
+          0.6735630513958225,
+          0.2850189202186044,
+          0.9408004691667647
+        ],
+        [
+          0.4494964088404147,
+          -0.1718437033453962,
+          0.2158267069143919,
+          0.13273657992887394,
+          -0.04446441625626789,
+          -0.14404507601239774,
+          -0.02209922204269394,
+          -0.3298679891587442,
+          -0.29216091636442265
+        ],
+        [
+          0.29340958740989165,
+          0.2381564631411651,
+          1.395751966670449,
+          1.1237972562894938,
+          0.05078809677460565,
+          -0.11377939775272428,
+          0.10051087279315436,
+          0.26087051600771627,
+          1.558489994784215
+        ],
+        [
+          -0.25869300190623057,
+          -0.23789869439952405,
+          0.01815464112906734,
+          -0.19735059516958825,
+          -0.03243278108976916,
+          0.08439902234158908,
+          -0.08339410490234239,
+          -0.2953752304482311,
+          -0.007314291298231634
+        ],
+        [
+          -0.5195726408918171,
+          0.10969053299317973,
+          -0.13822109120492979,
+          -0.24182066949903083,
+          -0.3099939645613281,
+          0.15470679926624376,
+          0.6098133146715454,
+          -0.17366465269777379,
+          0.3286801439769943
+        ],
+        [
+          0.5511131252647764,
+          -0.6821433863900644,
+          -0.28896186900108095,
+          0.27238958922520534,
+          0.3002549682965589,
+          0.006827016290213053,
+          -0.4229961289044911,
+          0.042889119230892905,
+          0.37684481646438933
+        ],
+        [
+          0.3891624418210574,
+          0.19107866447625696,
+          0.08749457140629424,
+          0.5965131556901805,
+          -0.0933745634609565,
+          0.07604853010495718,
+          -0.19923684185424154,
+          0.3609862197692148,
+          0.52325133023284
+        ],
+        [
+          0.14328655425992293,
+          -0.24369520928196944,
+          0.033504936719961326,
+          0.0058600099768339195,
+          0.06911105451136877,
+          -0.10444372501307952,
+          0.12165231328379086,
+          -0.12699447175044395,
+          -0.2245249577163378
+        ],
+        [
+          -0.2684132529055986,
+          0.14722501966531754,
+          -0.31019185840715224,
+          -0.21955407162113014,
+          -0.34468486053261077,
+          0.11482144352860613,
+          0.044922392410092826,
+          0.03465247568582025,
+          -0.36893800514276825
+        ],
+        [
+          -0.0453380127598551,
+          -0.12552430041295606,
+          -0.32587045713314017,
+          -0.397620367249939,
+          0.39943211619104024,
+          -0.3042952834708956,
+          -0.15668838902801235,
+          -0.18227272504313727,
+          0.08248806574050607
+        ],
+        [
+          -0.3628937678766227,
+          -0.027078923798974593,
+          0.07248147884815778,
+          0.4629952947597058,
+          -0.40197360919386543,
+          -0.19079429044719876,
+          0.08326130714322073,
+          0.35684689359912725,
+          0.33462467723139816
+        ],
+        [
+          -0.011010041761775885,
+          0.1617793362107076,
+          -0.12193612929753582,
+          -0.3599544453181561,
+          0.003380102932528572,
+          0.3286781423250187,
+          0.23417720820028493,
+          -0.1919460663838147,
+          0.1921186633961115
+        ],
+        [
+          0.27929498681528275,
+          -0.1931619916865148,
+          0.07040951392511896,
+          -0.11554822461061826,
+          -0.20459345822280348,
+          -0.17011686308450458,
+          -0.23692208146629198,
+          -0.11934453591453809,
+          -0.36951439787784823
+        ],
+        [
+          0.08415083990400654,
+          -0.4966524393024968,
+          0.6676216740725487,
+          0.5072769129568957,
+          -0.33563587616301815,
+          0.0057610446459028216,
+          -0.026463841358422512,
+          0.05856394419091317,
+          0.809152085064388
+        ]
+      ],
+      "output": [
+        [
+          0.5053982351347612,
+          -0.0842257603166785,
+          1.0346173986869276,
+          -0.3240233195899067,
+          1.3482641233410444,
+          -0.1552262056810915,
+          0.7387875535522889,
+          0.4430035859328578,
+          0.28399620381690394,
+          -0.04325218281671591,
+          -0.1866501201760906,
+          -0.1508388404338285,
+          0.32457623437806876,
+          0.13930663222758707,
+          0.15057707602764864,
+          0.7111955304421389,
+          1.0258696123017048
+        ],
+        [
+          0.8555292069268414,
+          -0.14825762817979551,
+          1.088072907929112,
+          -0.10108030091023743,
+          1.3900516264360179,
+          0.018161144076758978,
+          -0.13573193326585728,
+          -0.39040975499380587,
+          0.3152508678024655,
+          0.1471967748868756,
+          -0.14010022851918935,
+          -0.008430463278656125,
+          0.37792268040299365,
+          -0.061261534681436684,
+          0.1207140649006318,
+          0.36838970708480234,
+          0.6914714284336033
+        ],
+        [
+          0.7577430486831672,
+          0.17413837086773093,
+          0.7653948992164983,
+          0.44037180564134376,
+          1.3509241113631507,
+          0.029310004094497882,
+          0.029462152957172527,
+          0.6430294158756156,
+          0.5712019610702854,
+          -0.09929359666623915,
+          -0.145135364107556,
+          0.013540237426739044,
+          0.24489428812476272,
+          0.0007130037822445992,
+          -0.08019481852947236,
+          0.8642290406500515,
+          0.7288915518269776
+        ]
+      ],
+      "updates": 3579,
+      "parameter_count": 195,
+      "changed_parameters": 143,
+      "l2_weight_change": 4.984488595010031,
+      "masked": true,
+      "switch_penalty": 0.2
+    },
+    "Masked-DQN+Switch": {
+      "hidden": [
+        [
+          -0.18570308192303978,
+          0.15089578843025342,
+          0.6141045583870951,
+          0.7295156849335377,
+          -0.2599910880090173,
+          -0.31985250226894585,
+          -0.16058178041316248,
+          -0.2721335250273298,
+          0.8768771466760555
+        ],
+        [
+          -0.29582958179219454,
+          0.0250518014776146,
+          -0.22887397560660744,
+          -0.16427459698931,
+          -0.054735737286229935,
+          0.27012520840263854,
+          0.0867217182994291,
+          -0.3884540856303265,
+          -0.17933051684867465
+        ],
+        [
+          -0.250603325602303,
+          0.28689257407667884,
+          0.9624893631834718,
+          0.9303360414977391,
+          0.28235849177350575,
+          -0.02620861564462488,
+          0.6724051400424682,
+          0.2638657164156829,
+          0.9516255182795513
+        ],
+        [
+          0.47115668506578345,
+          -0.20432133317780748,
+          0.21540537630290896,
+          0.14676532346414908,
+          -0.060808330414234515,
+          -0.14614908039419247,
+          0.010391078261017057,
+          -0.36612680809763853,
+          -0.2919170048625719
+        ],
+        [
+          0.29687387643251495,
+          0.2335616556019466,
+          1.406869399692332,
+          1.13266333709201,
+          0.05268593354735792,
+          -0.11239886030848767,
+          0.09461920160690984,
+          0.23632824628346163,
+          1.5651423683033758
+        ],
+        [
+          -0.25869300190623057,
+          -0.23789869439952405,
+          0.01815464112906734,
+          -0.19735059516958825,
+          -0.03243278108976916,
+          0.08439902234158908,
+          -0.08339410490234239,
+          -0.2953752304482311,
+          -0.007314291298231634
+        ],
+        [
+          -0.4969110610723527,
+          0.0857361549555573,
+          -0.13709722962034157,
+          -0.2346804738406153,
+          -0.31146116964483705,
+          0.1453642799515195,
+          0.60344520627408,
+          -0.16800324454174234,
+          0.32812848076774975
+        ],
+        [
+          0.5534416315133663,
+          -0.6813441498933877,
+          -0.28652970131953814,
+          0.2741445645067017,
+          0.2944168141236613,
+          0.0015782730576726644,
+          -0.41972550643235446,
+          0.04970230641835038,
+          0.3774148952403661
+        ],
+        [
+          0.39094148914190535,
+          0.19027656330584597,
+          0.10058365624485802,
+          0.6093582422851236,
+          -0.0943003388712897,
+          0.07161233481930451,
+          -0.19624413022006307,
+          0.3561738073759392,
+          0.5429806600864279
+        ],
+        [
+          0.1407062877987073,
+          -0.24498324843587255,
+          0.02919870440208571,
+          0.001011290302044279,
+          0.06877918236208035,
+          -0.1032112991703439,
+          0.11741602976579353,
+          -0.126940117829768,
+          -0.2287068873136595
+        ],
+        [
+          -0.2684132529055986,
+          0.14722501966531754,
+          -0.31019185840715224,
+          -0.21955407162113014,
+          -0.34468486053261077,
+          0.11482144352860613,
+          0.044922392410092826,
+          0.03465247568582025,
+          -0.36893800514276825
+        ],
+        [
+          -0.04534578335338382,
+          -0.12552981061984916,
+          -0.32587045713314017,
+          -0.397620367249939,
+          0.3994263696993195,
+          -0.30429241140031643,
+          -0.15669912109843817,
+          -0.18227281852955643,
+          0.08247724018366119
+        ],
+        [
+          -0.35818465308109826,
+          -0.02555857209586864,
+          0.09249016743133394,
+          0.47530693322093664,
+          -0.3997946906140468,
+          -0.1917319279365333,
+          0.09361447507420881,
+          0.3493947929901672,
+          0.3559303732101981
+        ],
+        [
+          -0.011491746510854038,
+          0.15757549473278215,
+          -0.1273811488014219,
+          -0.36429450007243497,
+          0.0024727208049162815,
+          0.3281999739699656,
+          0.22859055679196524,
+          -0.19192591038027032,
+          0.1865521679913362
+        ],
+        [
+          0.27929498681528275,
+          -0.1931619916865148,
+          0.07040951392511896,
+          -0.11554822461061826,
+          -0.20459345822280348,
+          -0.17011686308450458,
+          -0.23692208146629198,
+          -0.11934453591453809,
+          -0.36951439787784823
+        ],
+        [
+          0.0881045204794973,
+          -0.5027946681713631,
+          0.6668371390153839,
+          0.5064720355782377,
+          -0.3345398260955438,
+          0.0031108755490323113,
+          -0.03114057377220872,
+          0.05333626762199166,
+          0.807904607614024
+        ]
+      ],
+      "output": [
+        [
+          0.5073541716488862,
+          -0.0842257603166785,
+          1.0398732390194103,
+          -0.4352473493181969,
+          1.3557698953078585,
+          -0.1552262056810915,
+          0.7092374128998616,
+          0.4402576614588462,
+          0.3002123892339623,
+          -0.04129197208535212,
+          -0.1866501201760906,
+          -0.1508300507201409,
+          0.3349682025934741,
+          0.132443541888609,
+          0.15057707602764864,
+          0.7177091771704497,
+          1.015258977626936
+        ],
+        [
+          0.8685531626654568,
+          -0.14825762817979551,
+          1.103775594433919,
+          -0.07310100650826275,
+          1.4008976822558632,
+          0.018161144076758978,
+          -0.13635054741142133,
+          -0.40301765346715857,
+          0.3256548104481798,
+          0.14720719985195285,
+          -0.14010022851918935,
+          -0.008430463278656125,
+          0.3874311342289399,
+          -0.06137664579076824,
+          0.1207140649006318,
+          0.3647814854422956,
+          0.6952507868262474
+        ],
+        [
+          0.7676515352244262,
+          0.17413837086773093,
+          0.7709194589424646,
+          0.42045217398724893,
+          1.353408417715062,
+          0.029310004094497882,
+          0.02229773819923591,
+          0.633811932362685,
+          0.5879262677741539,
+          -0.10090847840562087,
+          -0.145135364107556,
+          0.013540237426739044,
+          0.2598677700480007,
+          0.001941309629234663,
+          -0.08019481852947236,
+          0.8611922602018267,
+          0.7336394224529929
+        ]
+      ],
+      "updates": 3579,
+      "parameter_count": 195,
+      "changed_parameters": 143,
+      "l2_weight_change": 5.022674818642315,
+      "masked": true,
+      "switch_penalty": 0.2
+    }
+  },
+  "learning_curve": [
+    {
+      "episode": 0,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 6.547059523038186,
+            "loss_pct": 18.161755962022678,
+            "switches": 59,
+            "invalid_actions": 0,
+            "utility_per_step": 0.4400982140928798
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 6.654897069237352,
+              "loss_pct": 16.813786634533095,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.46705760064267143
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.510232810296241,
+              "loss_pct": 18.62208987129699,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.43089153590739354
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.418592477178997,
+              "loss_pct": 19.767594035262537,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4079814526280826
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.580910135122979,
+              "loss_pct": 17.73862331096277,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.448560867114078
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.527300532862165,
+              "loss_pct": 18.408743339222937,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4351584665488746
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.551805583072823,
+              "loss_pct": 18.10243021158971,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.44128472910153915
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 6.563494107794831,
+              "loss_pct": 17.956323652564606,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4442068602820412
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.437243024302136,
+              "loss_pct": 19.534462196223306,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4126440894088672
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.639196746047675,
+              "loss_pct": 17.010040674404063,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.46313251984525206
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 6.586922744466659,
+              "loss_pct": 17.663465694166756,
+              "switches": 59,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4500640194499982
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 6.484494046365633,
+            "loss_pct": 18.943824420429593,
+            "switches": 54.7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.4387901782580748
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 6.564735671363918,
+              "loss_pct": 17.94080410795102,
+              "switches": 54,
+              "invalid_actions": 0,
+              "utility_per_step": 0.46118391784097956
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.445727072669685,
+              "loss_pct": 19.42841159162894,
+              "switches": 54,
+              "invalid_actions": 0,
+              "utility_per_step": 0.43143176816742124
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.535813714381303,
+              "loss_pct": 18.30232857023372,
+              "switches": 52,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4606200952619923
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.6974396973350725,
+              "loss_pct": 16.2820037833116,
+              "switches": 56,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4876932576671014
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.611822990330998,
+              "loss_pct": 17.35221262086253,
+              "switches": 56,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4662890809160827
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.263403714971366,
+              "loss_pct": 21.70745356285793,
+              "switches": 54,
+              "invalid_actions": 0,
+              "utility_per_step": 0.38585092874284144
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 6.311881810423805,
+              "loss_pct": 21.10147736970244,
+              "switches": 55,
+              "invalid_actions": 0,
+              "utility_per_step": 0.39463711927261785
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.412309007474641,
+              "loss_pct": 19.846137406566992,
+              "switches": 55,
+              "invalid_actions": 0,
+              "utility_per_step": 0.41974391853532683
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.633501873373964,
+              "loss_pct": 17.081226582825447,
+              "switches": 54,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4783754683434911
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 6.368304911331575,
+              "loss_pct": 20.396188608355317,
+              "switches": 57,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4020762278328937
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 30,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 6.408142193637733,
+            "loss_pct": 19.89822257952833,
+            "switches": 0,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6020355484094334
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 6.820463777022494,
+              "loss_pct": 14.744202787218827,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7051159442556234
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.258983415003302,
+              "loss_pct": 21.76270731245873,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5647458537508254
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.6945501221875645,
+              "loss_pct": 16.31812347265544,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6736375305468911
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.328249151896767,
+              "loss_pct": 20.896885601290414,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5820622879741918
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.359273705425746,
+              "loss_pct": 20.50907868217817,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5898184263564367
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.241739285037612,
+              "loss_pct": 21.978258937029842,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5604348212594031
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 6.281188598830228,
+              "loss_pct": 21.485142514622147,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5702971497075571
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.512302228080851,
+              "loss_pct": 18.59622214898936,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6280755570202128
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.4236672006629805,
+              "loss_pct": 19.70415999171275,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.605916800165745
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 6.1610044522297915,
+              "loss_pct": 22.987444347127603,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.540251113057448
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 6.35322549907817,
+            "loss_pct": 20.584681261522874,
+            "switches": 1.2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.5843063747695425
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 6.721746865242806,
+              "loss_pct": 15.978164184464921,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6737700496440349
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.119519270651562,
+              "loss_pct": 23.506009116855473,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5232131509962238
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.7262215867693325,
+              "loss_pct": 15.922230165383347,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6748887300256664
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.458901250430043,
+              "loss_pct": 19.263734369624466,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.608058645940844
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.4511835730283495,
+              "loss_pct": 19.360205337145636,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6061292265904207
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.056364185720418,
+              "loss_pct": 24.295447678494778,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5140910464301045
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 6.093843534318514,
+              "loss_pct": 23.82695582101857,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5234608835796286
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.514942832110635,
+              "loss_pct": 18.56321459861706,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6220690413609922
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.4236672006629805,
+              "loss_pct": 19.70415999171275,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.605916800165745
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 5.965864691847061,
+              "loss_pct": 25.426691351911735,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.4914661729617653
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 60,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 6.9845689903217565,
+            "loss_pct": 12.692887620978043,
+            "switches": 2.2,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7388089142471058
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.180467128356335,
+              "loss_pct": 10.244160895545818,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7851167820890836
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.788970519925586,
+              "loss_pct": 15.137868500930171,
+              "switches": 1,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6939092966480632
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.43764076583282,
+              "loss_pct": 19.52949042708975,
+              "switches": 1,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6060768581248717
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.092523202800949,
+              "loss_pct": 11.343459964988137,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7631308007002373
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.708661842746188,
+              "loss_pct": 16.141726965672657,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6771654606865469
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.065166083176965,
+              "loss_pct": 11.685423960287931,
+              "switches": 1,
+              "invalid_actions": 0,
+              "utility_per_step": 0.762958187460908
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.107971667554239,
+              "loss_pct": 11.150354155572018,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7669929168885596
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.935512273167993,
+              "loss_pct": 13.306096585400082,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7172114016253317
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.97262083066541,
+              "loss_pct": 12.842239616682367,
+              "switches": 2,
+              "invalid_actions": 0,
+              "utility_per_step": 0.736488540999686
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.55615558899108,
+              "loss_pct": 5.548055137611499,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8790388972477701
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 6.897623340062576,
+            "loss_pct": 13.779708249217805,
+            "switches": 2.8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7150725016823106
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.034406967646288,
+              "loss_pct": 12.069912904421393,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7486017419115721
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.788970519925586,
+              "loss_pct": 15.137868500930171,
+              "switches": 1,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6939092966480632
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.43764076583282,
+              "loss_pct": 19.52949042708975,
+              "switches": 1,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6060768581248717
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.092523202800949,
+              "loss_pct": 11.343459964988137,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7631308007002373
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.708661842746188,
+              "loss_pct": 16.141726965672657,
+              "switches": 0,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6771654606865469
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.786684649390956,
+              "loss_pct": 15.166441882613043,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6866711623477391
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.10584371736896,
+              "loss_pct": 11.176953532888001,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.76646092934224
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.935512273167993,
+              "loss_pct": 13.306096585400082,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7172114016253317
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.780035351464381,
+              "loss_pct": 15.249558106695233,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.681675504532762
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.305954110281634,
+              "loss_pct": 8.675573621479575,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8098218609037419
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 90,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 7.272948653321374,
+            "loss_pct": 9.088141833482823,
+            "switches": 6,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7982371633303436
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.297779378432456,
+              "loss_pct": 8.777757769594297,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8077781779414475
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 7.19465469978718,
+              "loss_pct": 10.066816252660244,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7619970082801285
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 7.177287587601576,
+              "loss_pct": 10.283905154980303,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7776552302337273
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.227662526377159,
+              "loss_pct": 9.654218420285506,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7902489649276232
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.1480702499054605,
+              "loss_pct": 10.649121876181747,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7736842291430317
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.440674063950302,
+              "loss_pct": 6.991574200621218,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.843501849320909
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.397155438729415,
+              "loss_pct": 7.535557015882306,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8326221930156872
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.060363005627247,
+              "loss_pct": 11.745462429659414,
+              "switches": 9,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7350907514068117
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.207629274568441,
+              "loss_pct": 9.904634067894493,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7785739853087768
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.578210308234504,
+              "loss_pct": 5.272371147068703,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8812192437252926
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 7.111276521322479,
+            "loss_pct": 11.10904348346902,
+            "switches": 5.8,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7584857969972862
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.15171921772241,
+              "loss_pct": 10.603509778469872,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7712631377639358
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 7.02010518009994,
+              "loss_pct": 12.248685248750743,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7183596283583185
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.9607061423495695,
+              "loss_pct": 12.991173220630383,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7235098689207257
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.227662526377159,
+              "loss_pct": 9.654218420285506,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7902489649276232
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.1480702499054605,
+              "loss_pct": 10.649121876181747,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7736842291430317
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.122834963536274,
+              "loss_pct": 10.964562955796572,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7640420742174019
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.10584371736896,
+              "loss_pct": 11.176953532888001,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.76646092934224
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.032770590972541,
+              "loss_pct": 12.090367612843236,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7348593144098019
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.015043795367411,
+              "loss_pct": 12.311952557907361,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7304276155085194
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.328008829525058,
+              "loss_pct": 8.39988963093678,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8120022073812644
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 120,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 6.90525807590502,
+            "loss_pct": 13.684274051187252,
+            "switches": 3.7,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7139811856429217
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.195568366184513,
+              "loss_pct": 10.055395422693588,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.785558758212795
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.647630056823285,
+              "loss_pct": 16.904624289708938,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6485741808724879
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.884280011488141,
+              "loss_pct": 13.946499856398246,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7077366695387017
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.804041186820859,
+              "loss_pct": 14.949485164739261,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6910102967052147
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.667170845723533,
+              "loss_pct": 16.66036442845584,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6501260447642165
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.202720714904178,
+              "loss_pct": 9.965991063697778,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7906801787260445
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.141404518763547,
+              "loss_pct": 10.732443515455662,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7753511296908867
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.405497546976386,
+              "loss_pct": 19.93128066279517,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.5880410534107633
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.852969361368042,
+              "loss_pct": 14.337882982899472,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7032423403420106
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.251298149997715,
+              "loss_pct": 9.358773125028566,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7994912041660953
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 6.800525198908672,
+            "loss_pct": 14.993435013641596,
+            "switches": 4.1,
+            "invalid_actions": 0,
+            "utility_per_step": 0.6864646330605014
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.049508205474467,
+              "loss_pct": 11.881147431569165,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7490437180352834
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.483126265240754,
+              "loss_pct": 18.96092168449058,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6007815663101884
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.6724382668308815,
+              "loss_pct": 16.594521664613985,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.654776233374387
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 6.9827838268325015,
+              "loss_pct": 12.715202164593736,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7356959567081253
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 6.7142833367648125,
+              "loss_pct": 16.07145829043984,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6619041675245365
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.8848816144901495,
+              "loss_pct": 13.938979818873133,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7112204036225374
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 6.9540594542518335,
+              "loss_pct": 13.074256821852082,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7285148635629584
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 6.410104986545013,
+              "loss_pct": 19.873687668187333,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.58919291330292
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 6.852969361368042,
+              "loss_pct": 14.337882982899472,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7032423403420106
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.001096671288269,
+              "loss_pct": 12.486291608896643,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7302741678220671
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 150,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 7.239711052545408,
+            "loss_pct": 9.503611843182398,
+            "switches": 7.5,
+            "invalid_actions": 0,
+            "utility_per_step": 0.784927763136352
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.361023066020987,
+              "loss_pct": 7.987211674737662,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8035890998385801
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 7.152233228250371,
+              "loss_pct": 10.59708464687036,
+              "switches": 9,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7580583070625928
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.895509531465568,
+              "loss_pct": 13.8061308566804,
+              "switches": 9,
+              "invalid_actions": 0,
+              "utility_per_step": 0.693877382866392
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.185564575651013,
+              "loss_pct": 10.18044280436233,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.77305781057942
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.143287567144753,
+              "loss_pct": 10.708905410690582,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.772488558452855
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.283330905742473,
+              "loss_pct": 8.958363678219085,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8041660597689516
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.446286435289855,
+              "loss_pct": 6.921419558876822,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8449049421557969
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.067499437697383,
+              "loss_pct": 11.656257028782715,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.730208192757679
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.284165469957174,
+              "loss_pct": 8.947931625535324,
+              "switches": 10,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7877080341559602
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.578210308234504,
+              "loss_pct": 5.272371147068703,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8812192437252926
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 7.086929709549059,
+            "loss_pct": 11.413378630636757,
+            "switches": 6.9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7487324273872649
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.204674310014944,
+              "loss_pct": 9.941571124813201,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7645019108370693
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 6.976382053652834,
+              "loss_pct": 12.795224329339568,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7207621800798752
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 6.811678380829727,
+              "loss_pct": 14.854020239628401,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.6795862618740987
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.185564575651013,
+              "loss_pct": 10.18044280436233,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.77305781057942
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.143287567144753,
+              "loss_pct": 10.708905410690582,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.772488558452855
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 6.965491805328445,
+              "loss_pct": 12.931352433394439,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7247062846654445
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.122722559544997,
+              "loss_pct": 10.965968005687541,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7706806398862491
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.039907023042677,
+              "loss_pct": 12.00116221196654,
+              "switches": 9,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7299767557606692
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.091579990756145,
+              "loss_pct": 11.35525011554819,
+              "switches": 10,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7395616643557029
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.328008829525058,
+              "loss_pct": 8.39988963093678,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8120022073812644
+            }
+          ]
+        }
+      }
+    },
+    {
+      "episode": 180,
+      "validation": {
+        "bursts": {
+          "mean": {
+            "goodput_mbit_s": 7.303968467256618,
+            "loss_pct": 8.700394159292284,
+            "switches": 7.1,
+            "invalid_actions": 0,
+            "utility_per_step": 0.8023254501474877
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.338744696231527,
+              "loss_pct": 8.265691297105919,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8113528407245483
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 7.251431961352529,
+              "loss_pct": 9.357100483093387,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7761913236714656
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 7.177287587601576,
+              "loss_pct": 10.283905154980303,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7776552302337273
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.2732094975560875,
+              "loss_pct": 9.084881280548908,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7949690410556886
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.182175214695237,
+              "loss_pct": 10.222809816309544,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7755438036738092
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.440674063950302,
+              "loss_pct": 6.991574200621218,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.843501849320909
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.446286435289855,
+              "loss_pct": 6.921419558876822,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8449049421557969
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.067499437697383,
+              "loss_pct": 11.656257028782715,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.730208192757679
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.284165469957174,
+              "loss_pct": 8.947931625535324,
+              "switches": 10,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7877080341559602
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.578210308234504,
+              "loss_pct": 5.272371147068703,
+              "switches": 4,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8812192437252926
+            }
+          ]
+        },
+        "bursts_and_faults": {
+          "mean": {
+            "goodput_mbit_s": 7.1519507951863766,
+            "loss_pct": 10.600615060170295,
+            "switches": 6.9,
+            "invalid_actions": 0,
+            "utility_per_step": 0.7649876987965941
+          },
+          "episodes": [
+            {
+              "trace_seed": 80000001,
+              "goodput_mbit_s": 7.19268453552148,
+              "loss_pct": 10.091443305981496,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7748378005470368
+            },
+            {
+              "trace_seed": 80000003,
+              "goodput_mbit_s": 7.076882441665289,
+              "loss_pct": 11.538969479183885,
+              "switches": 11,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7325539437496557
+            },
+            {
+              "trace_seed": 80000005,
+              "goodput_mbit_s": 7.08950289602052,
+              "loss_pct": 11.381213799743495,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7557090573384634
+            },
+            {
+              "trace_seed": 80000007,
+              "goodput_mbit_s": 7.2732094975560875,
+              "loss_pct": 9.084881280548908,
+              "switches": 7,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7949690410556886
+            },
+            {
+              "trace_seed": 80000009,
+              "goodput_mbit_s": 7.182175214695237,
+              "loss_pct": 10.222809816309544,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7755438036738092
+            },
+            {
+              "trace_seed": 80000011,
+              "goodput_mbit_s": 7.122834963536274,
+              "loss_pct": 10.964562955796572,
+              "switches": 5,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7640420742174019
+            },
+            {
+              "trace_seed": 80000013,
+              "goodput_mbit_s": 7.122722559544997,
+              "loss_pct": 10.965968005687541,
+              "switches": 3,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7706806398862491
+            },
+            {
+              "trace_seed": 80000015,
+              "goodput_mbit_s": 7.039907023042677,
+              "loss_pct": 12.00116221196654,
+              "switches": 9,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7299767557606692
+            },
+            {
+              "trace_seed": 80000017,
+              "goodput_mbit_s": 7.091579990756145,
+              "loss_pct": 11.35525011554819,
+              "switches": 10,
+              "invalid_actions": 0,
+              "utility_per_step": 0.7395616643557029
+            },
+            {
+              "trace_seed": 80000019,
+              "goodput_mbit_s": 7.328008829525058,
+              "loss_pct": 8.39988963093678,
+              "switches": 6,
+              "invalid_actions": 0,
+              "utility_per_step": 0.8120022073812644
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "elapsed_s": 12.818308300000353
+}

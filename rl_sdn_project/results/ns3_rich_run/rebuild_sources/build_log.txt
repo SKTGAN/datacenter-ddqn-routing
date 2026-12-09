@@ -1,0 +1,63 @@
+Waf: Entering directory `/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build'
+[675/996] cxx: scratch/network-load-balance.cc -> build/scratch/network-load-balance.cc.3.o
+In file included from ./ns3/net-device.h:30,
+                 from ./ns3/node.h:29,
+                 from ./ns3/application.h:28,
+                 from ./ns3/application-container.h:26,
+                 from ./ns3/rdma-client-helper.h:24,
+                 from ../scratch/network-load-balance.cc:22:
+./ns3/ipv4-address.h:317:37: warning: ‘template<class _Arg, class _Result> struct std::unary_function’ is deprecated [-Wdeprecated-declarations]
+  317 | class Ipv4AddressHash : public std::unary_function<Ipv4Address, size_t> {
+      |                                     ^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/bits/refwrap.h:39,
+                 from /usr/include/c++/13/vector:68,
+                 from ./ns3/application-container.h:25:
+/usr/include/c++/13/bits/stl_function.h:117:12: note: declared here
+  117 |     struct unary_function
+      |            ^~~~~~~~~~~~~~
+In file included from ./ns3/net-device.h:31:
+./ns3/ipv6-address.h:472:37: warning: ‘template<class _Arg, class _Result> struct std::unary_function’ is deprecated [-Wdeprecated-declarations]
+  472 | class Ipv6AddressHash : public std::unary_function<Ipv6Address, size_t>
+      |                                     ^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:117:12: note: declared here
+  117 |     struct unary_function
+      |            ^~~~~~~~~~~~~~
+../scratch/network-load-balance.cc: In function ‘int main(int, char**)’:
+../scratch/network-load-balance.cc:1596:36: warning: ‘.0’ directive writing 2 bytes into a region of size between 1 and 10 [-Wformat-overflow=]
+ 1596 |         sprintf(ipstring, "10.%d.%d.0", i / 254 + 1, i % 254 + 1);
+      |                                    ^~
+In file included from /usr/include/stdio.h:980,
+                 from /usr/include/c++/13/cstdio:42,
+                 from /usr/include/c++/13/ext/string_conversions.h:45,
+                 from /usr/include/c++/13/bits/basic_string.h:4109,
+                 from /usr/include/c++/13/string:54,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/ostream:40,
+                 from /usr/include/c++/13/iostream:41,
+                 from ./ns3/ptr.h:24,
+                 from ./ns3/event-id.h:24,
+                 from ./ns3/application.h:24:
+In function ‘int sprintf(char*, const char*, ...)’,
+    inlined from ‘int main(int, char**)’ at ../scratch/network-load-balance.cc:1596:16:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:34: note: ‘__builtin___sprintf_chk’ output between 9 and 18 bytes into a destination of size 16
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+[989/996] cxxprogram: build/scratch/network-load-balance.cc.3.o -> build/scratch/network-load-balance
+Waf: Leaving directory `/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build'
+'build' finished successfully (27.786s)
+
+Modules built:
+applications              bridge                    config-store             
+core                      internet                  mpi                      
+network                   point-to-point            stats                    
+tools                    
+
+Modules not built (see ns-3 tutorial for explanation):
+click                     openflow                  visualizer               
+

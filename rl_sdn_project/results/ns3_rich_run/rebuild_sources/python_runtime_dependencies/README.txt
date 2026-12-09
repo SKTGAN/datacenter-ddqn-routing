@@ -1,0 +1,1 @@
+Training import dependencies: copy coflow_active.py and coflow_benchmark.py into the same directory as source_snapshot/*.py. They are imported by coflow_joint_v2.py. The other files are independent read-only analysis/archive utilities and are not part of the frozen training SOURCES. No training source or checkpoint changed.

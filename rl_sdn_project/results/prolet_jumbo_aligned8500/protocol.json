@@ -1,0 +1,38 @@
+{
+  "name": "ProLet (validation-selected lower bound), additional reward-alignment test baseline",
+  "comparison_protocol_sha256": "19fa5037f4c721cadde87cb900dc21809b6a109e7d6ace538e5a9a37af793231",
+  "test_seeds": [
+    8500,
+    8501,
+    8502,
+    8503,
+    8504,
+    8505,
+    8506,
+    8507,
+    8508,
+    8509
+  ],
+  "lower_bound_us": 4,
+  "selection_source": "/mnt/e/\u8ba1\u7b97\u673a\u7f51\u7edc/rl_sdn_project/results/prolet_jumbo_tuned/selection.json",
+  "selection_source_sha256": "73f33e362e002ed3e2576299985385ea9ee6ce568a78acb178c127f07c4cf142",
+  "selection_validation_seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104,
+    8105
+  ],
+  "new_validation_or_retuning": false,
+  "isolated_binary_sha256": "5ca14522ab6eb09282e0710a43eafd972942d10eedb9296f143ae7ddf4a63c14",
+  "adapter_sha256": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae",
+  "payload_size_bytes": 9000,
+  "elephants": 16,
+  "short_flows": 64,
+  "observation_period_us": 1000,
+  "joint_controller_delay_us": 6000,
+  "native_prolet_timing": "Native per-packet/flowlet logic; controller delay is not imposed on ProLet",
+  "initial_per_destination_timeout_ns": 500,
+  "scope": "Only the previously selected dynamic lower bound; not a full paper replication"
+}

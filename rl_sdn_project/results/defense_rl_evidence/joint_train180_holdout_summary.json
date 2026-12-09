@@ -1,0 +1,1410 @@
+{
+  "scope": "Single evaluation of frozen 180-episode checkpoints on fresh seeds 5000-5019. No tuning or model selection after this evaluation.",
+  "checkpoint_sha256": "68cae983d77387ede0048423952aba24351d49a45f8d688f127646094e4ab5bd",
+  "elapsed_seconds": 51.33642710000004,
+  "summary": [
+    {
+      "scenario": "mixed_20ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 163.5,
+          "p95_short_fct_ms": 19,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.8
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 162.5,
+          "p95_short_fct_ms": 19,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.65
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 161.5,
+          "p95_short_fct_ms": 19.666666666666668,
+          "voluntary_moves": 19.2,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.616666666666666
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 161.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.55
+        },
+        "13": {
+          "p95_cct_ms": 161.5,
+          "p95_short_fct_ms": 19,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.65
+        },
+        "29": {
+          "p95_cct_ms": 161.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 9.6,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.65
+        }
+      }
+    },
+    {
+      "scenario": "mixed_60ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 237,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.4
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 216.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.3
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 201.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 19.566666666666666,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.433333333333334
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 217,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.4
+        },
+        "13": {
+          "p95_cct_ms": 216.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.5
+        },
+        "29": {
+          "p95_cct_ms": 171,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 10.7,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 4.4
+        }
+      }
+    },
+    {
+      "scenario": "persistent_20ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 156.5,
+          "p95_short_fct_ms": 18,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 156,
+          "p95_short_fct_ms": 18.5,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 155.16666666666666,
+          "p95_short_fct_ms": 18.333333333333332,
+          "voluntary_moves": 17.983333333333334,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 155,
+          "p95_short_fct_ms": 18.5,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "13": {
+          "p95_cct_ms": 155.5,
+          "p95_short_fct_ms": 18,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "29": {
+          "p95_cct_ms": 155,
+          "p95_short_fct_ms": 18.5,
+          "voluntary_moves": 5.95,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      }
+    },
+    {
+      "scenario": "persistent_60ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 234,
+          "p95_short_fct_ms": 19.5,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 203,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 190.83333333333334,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 18.95,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 204.5,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "13": {
+          "p95_cct_ms": 204,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "29": {
+          "p95_cct_ms": 164,
+          "p95_short_fct_ms": 20,
+          "voluntary_moves": 8.85,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      }
+    },
+    {
+      "scenario": "transient_20ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 155.5,
+          "p95_short_fct_ms": 16,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 153.5,
+          "p95_short_fct_ms": 17.5,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 153.16666666666666,
+          "p95_short_fct_ms": 16.333333333333332,
+          "voluntary_moves": 19.016666666666666,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 153,
+          "p95_short_fct_ms": 17,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "13": {
+          "p95_cct_ms": 152.5,
+          "p95_short_fct_ms": 17,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "29": {
+          "p95_cct_ms": 154,
+          "p95_short_fct_ms": 15,
+          "voluntary_moves": 9.05,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      }
+    },
+    {
+      "scenario": "transient_60ms",
+      "policies": {
+        "admission_only": {
+          "p95_cct_ms": 155,
+          "p95_short_fct_ms": 19,
+          "voluntary_moves": 0,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "coflow_rule": {
+          "p95_cct_ms": 153.5,
+          "p95_short_fct_ms": 19,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "joint_ddqn": {
+          "p95_cct_ms": 153.83333333333334,
+          "p95_short_fct_ms": 18.666666666666668,
+          "voluntary_moves": 18.533333333333335,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      },
+      "ddqn_by_training_seed": {
+        "7": {
+          "p95_cct_ms": 154,
+          "p95_short_fct_ms": 18,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "13": {
+          "p95_cct_ms": 154,
+          "p95_short_fct_ms": 19.5,
+          "voluntary_moves": 24,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        },
+        "29": {
+          "p95_cct_ms": 153.5,
+          "p95_short_fct_ms": 18.5,
+          "voluntary_moves": 7.6,
+          "unfinished_coflows": 0,
+          "unfinished_flows": 0,
+          "fault_repairs": 0
+        }
+      }
+    }
+  ],
+  "paired_vs_rule": {
+    "mixed_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 162.5,
+          "candidate": 161.5,
+          "candidate_minus_baseline": -0.9999999999999971,
+          "trace_counts": {
+            "lower": 3,
+            "tied": 12,
+            "higher": 5
+          },
+          "trace_bootstrap_95pct": [
+            -4.33333333333333,
+            1.3333333333333357
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 19,
+          "candidate": 19.666666666666668,
+          "candidate_minus_baseline": 0.6666666666666667,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 18,
+            "higher": 2
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            1.6666666666666672
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 19.2,
+          "candidate_minus_baseline": -4.8,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -5.033333333333333,
+            -4.582916666666667
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 4.65,
+          "candidate": 4.616666666666667,
+          "candidate_minus_baseline": -0.033333333333333284,
+          "trace_counts": {
+            "lower": 6,
+            "tied": 10,
+            "higher": 4
+          },
+          "trace_bootstrap_95pct": [
+            -0.23333333333333323,
+            0.15000000000000008
+          ]
+        }
+      }
+    },
+    "mixed_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 216.5,
+          "candidate": 201.5,
+          "candidate_minus_baseline": -14.999999999999996,
+          "trace_counts": {
+            "lower": 16,
+            "tied": 2,
+            "higher": 2
+          },
+          "trace_bootstrap_95pct": [
+            -22.5,
+            -7.499999999999997
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 20,
+          "candidate": 20,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 19.566666666666666,
+          "candidate_minus_baseline": -4.433333333333333,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -4.7333333333333325,
+            -4.132916666666666
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 4.3,
+          "candidate": 4.433333333333334,
+          "candidate_minus_baseline": 0.13333333333333325,
+          "trace_counts": {
+            "lower": 3,
+            "tied": 9,
+            "higher": 8
+          },
+          "trace_bootstrap_95pct": [
+            -0.016666666666666784,
+            0.29999999999999993
+          ]
+        }
+      }
+    },
+    "persistent_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 156,
+          "candidate": 155.16666666666666,
+          "candidate_minus_baseline": -0.8333333333333343,
+          "trace_counts": {
+            "lower": 5,
+            "tied": 14,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -1.8333333333333357,
+            0.0
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 18.5,
+          "candidate": 18.333333333333332,
+          "candidate_minus_baseline": -0.1666666666666666,
+          "trace_counts": {
+            "lower": 1,
+            "tied": 18,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -1.5,
+            1.0000000000000002
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 17.983333333333334,
+          "candidate_minus_baseline": -6.016666666666667,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -6.216666666666667,
+            -5.816666666666666
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "persistent_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 203,
+          "candidate": 190.83333333333334,
+          "candidate_minus_baseline": -12.166666666666666,
+          "trace_counts": {
+            "lower": 15,
+            "tied": 4,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -18.999999999999996,
+            -5.8333333333333375
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 20,
+          "candidate": 20,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 18.95,
+          "candidate_minus_baseline": -5.05,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -5.3,
+            -4.833333333333334
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "transient_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 153.5,
+          "candidate": 153.16666666666666,
+          "candidate_minus_baseline": -0.33333333333333426,
+          "trace_counts": {
+            "lower": 5,
+            "tied": 12,
+            "higher": 3
+          },
+          "trace_bootstrap_95pct": [
+            -1.833333333333337,
+            1.1666666666666685
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 17.5,
+          "candidate": 16.333333333333332,
+          "candidate_minus_baseline": -1.1666666666666663,
+          "trace_counts": {
+            "lower": 6,
+            "tied": 14,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -1.9999999999999996,
+            -0.3333333333333332
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 19.016666666666666,
+          "candidate_minus_baseline": -4.983333333333333,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -5.2333333333333325,
+            -4.75
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "transient_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 153.5,
+          "candidate": 153.83333333333334,
+          "candidate_minus_baseline": 0.3333333333333314,
+          "trace_counts": {
+            "lower": 3,
+            "tied": 14,
+            "higher": 3
+          },
+          "trace_bootstrap_95pct": [
+            -0.66666666666667,
+            1.4999999999999987
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 19,
+          "candidate": 18.666666666666668,
+          "candidate_minus_baseline": -0.3333333333333332,
+          "trace_counts": {
+            "lower": 2,
+            "tied": 17,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -1.1666666666666665,
+            0.3333333333333335
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 24,
+          "candidate": 18.533333333333335,
+          "candidate_minus_baseline": -5.466666666666667,
+          "trace_counts": {
+            "lower": 20,
+            "tied": 0,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -5.666666666666666,
+            -5.3
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "paired_vs_admission": {
+    "mixed_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 163.5,
+          "candidate": 161.5,
+          "candidate_minus_baseline": -1.9999999999999971,
+          "trace_counts": {
+            "lower": 5,
+            "tied": 11,
+            "higher": 4
+          },
+          "trace_bootstrap_95pct": [
+            -5.33333333333333,
+            0.33333333333333715
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 19,
+          "candidate": 19.666666666666668,
+          "candidate_minus_baseline": 0.6666666666666667,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 18,
+            "higher": 2
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            1.6666666666666672
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 19.2,
+          "candidate_minus_baseline": 19.2,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            18.966666666666665,
+            19.41708333333333
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 4.8,
+          "candidate": 4.616666666666667,
+          "candidate_minus_baseline": -0.1833333333333333,
+          "trace_counts": {
+            "lower": 7,
+            "tied": 10,
+            "higher": 3
+          },
+          "trace_bootstrap_95pct": [
+            -0.4666666666666666,
+            0.050000000000000086
+          ]
+        }
+      }
+    },
+    "mixed_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 237,
+          "candidate": 201.5,
+          "candidate_minus_baseline": -35.5,
+          "trace_counts": {
+            "lower": 19,
+            "tied": 1,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -47.66666666666667,
+            -23.5
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 20,
+          "candidate": 20,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 19.566666666666666,
+          "candidate_minus_baseline": 19.566666666666666,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            19.266666666666666,
+            19.867083333333333
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 4.4,
+          "candidate": 4.433333333333334,
+          "candidate_minus_baseline": 0.03333333333333326,
+          "trace_counts": {
+            "lower": 4,
+            "tied": 10,
+            "higher": 6
+          },
+          "trace_bootstrap_95pct": [
+            -0.11666666666666678,
+            0.1833333333333333
+          ]
+        }
+      }
+    },
+    "persistent_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 156.5,
+          "candidate": 155.16666666666666,
+          "candidate_minus_baseline": -1.3333333333333344,
+          "trace_counts": {
+            "lower": 6,
+            "tied": 13,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -2.6666666666666687,
+            -0.16666666666666713
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 18,
+          "candidate": 18.333333333333332,
+          "candidate_minus_baseline": 0.33333333333333337,
+          "trace_counts": {
+            "lower": 1,
+            "tied": 18,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -0.49999999999999983,
+            1.5
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 17.983333333333334,
+          "candidate_minus_baseline": 17.983333333333334,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            17.78333333333333,
+            18.18333333333333
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "persistent_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 234,
+          "candidate": 190.83333333333334,
+          "candidate_minus_baseline": -43.166666666666664,
+          "trace_counts": {
+            "lower": 19,
+            "tied": 1,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            -60.666666666666664,
+            -27.82916666666667
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 19.5,
+          "candidate": 20,
+          "candidate_minus_baseline": 0.5,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 19,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            1.5
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 18.95,
+          "candidate_minus_baseline": 18.95,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            18.7,
+            19.166666666666664
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "transient_20ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 155.5,
+          "candidate": 153.16666666666666,
+          "candidate_minus_baseline": -2.3333333333333344,
+          "trace_counts": {
+            "lower": 8,
+            "tied": 11,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -4.166666666666666,
+            -0.8333333333333328
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 16,
+          "candidate": 16.333333333333332,
+          "candidate_minus_baseline": 0.33333333333333365,
+          "trace_counts": {
+            "lower": 3,
+            "tied": 14,
+            "higher": 3
+          },
+          "trace_bootstrap_95pct": [
+            -0.6666666666666664,
+            1.5000000000000004
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 19.016666666666666,
+          "candidate_minus_baseline": 19.016666666666666,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            18.766666666666666,
+            19.25
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "transient_60ms": {
+      "trace_pairs": 20,
+      "metrics": {
+        "p95_cct_ms": {
+          "baseline": 155,
+          "candidate": 153.83333333333334,
+          "candidate_minus_baseline": -1.1666666666666685,
+          "trace_counts": {
+            "lower": 6,
+            "tied": 13,
+            "higher": 1
+          },
+          "trace_bootstrap_95pct": [
+            -2.5000000000000013,
+            -0.16666666666666713
+          ]
+        },
+        "p95_short_fct_ms": {
+          "baseline": 19,
+          "candidate": 18.666666666666668,
+          "candidate_minus_baseline": -0.3333333333333332,
+          "trace_counts": {
+            "lower": 2,
+            "tied": 16,
+            "higher": 2
+          },
+          "trace_bootstrap_95pct": [
+            -1.5,
+            0.6666666666666667
+          ]
+        },
+        "voluntary_moves": {
+          "baseline": 0,
+          "candidate": 18.533333333333335,
+          "candidate_minus_baseline": 18.533333333333335,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 0,
+            "higher": 20
+          },
+          "trace_bootstrap_95pct": [
+            18.333333333333336,
+            18.7
+          ]
+        },
+        "unfinished_coflows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "unfinished_flows": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "fault_repairs": {
+          "baseline": 0,
+          "candidate": 0,
+          "candidate_minus_baseline": 0,
+          "trace_counts": {
+            "lower": 0,
+            "tied": 20,
+            "higher": 0
+          },
+          "trace_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "interval_scope": "Bootstrap over 20 paired traffic traces after averaging the three frozen training seeds. Does not estimate independent retraining variability."
+}

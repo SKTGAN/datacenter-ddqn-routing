@@ -1,0 +1,1411 @@
+{
+  "training_seeds": [
+    7,
+    13,
+    29
+  ],
+  "training_episodes_per_model": 180,
+  "test_traces_per_scenario": 40,
+  "validation_traces_per_scenario": 10,
+  "steps_per_episode": 60,
+  "parameter_count_per_model": 195,
+  "training_updates_per_model": 3579,
+  "hyperparameters": {
+    "gamma": 0.95,
+    "batch_size": 16,
+    "replay_capacity": 4000,
+    "warmup_transitions": 64,
+    "target_sync_updates": 60,
+    "update_every_env_steps": 3,
+    "effective_batch_learning_rate": 0.025,
+    "exploration_floor": 0.06,
+    "switch_penalty": 0.2
+  },
+  "source_files": {
+    "seed_7.json": "53c0e143d266bd2f775b4acaf537eb5bc16da4d146df6e7868931f18de9aba1f",
+    "seed_13.json": "6422c86eed997205db1a4e6f139119a0c40b78d0f1efe8bf5f572d13f4459c16",
+    "seed_29.json": "c004101f2965a985d8d25d02370f2de6927abb25bfb68423738fd24f82b54599"
+  },
+  "scenarios": {
+    "bursts": {
+      "DDQN": {
+        "goodput_mbit_s": {
+          "mean": 7.3605650646109835,
+          "seed_means": [
+            7.352918050041888,
+            7.376497491942005,
+            7.3522796518490585
+          ],
+          "min_training_seed_mean": 7.3522796518490585,
+          "max_training_seed_mean": 7.376497491942005
+        },
+        "loss_pct": {
+          "mean": 7.992936692362704,
+          "seed_means": [
+            8.0885243744764,
+            7.793781350724941,
+            8.096504351886772
+          ],
+          "min_training_seed_mean": 7.793781350724941,
+          "max_training_seed_mean": 8.096504351886772
+        },
+        "switches": {
+          "mean": 12.775,
+          "seed_means": [
+            20.775,
+            9.3,
+            8.25
+          ],
+          "min_training_seed_mean": 8.25,
+          "max_training_seed_mean": 20.775
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7975579328194126,
+          "seed_means": [
+            0.768979512510472,
+            0.8131243729855012,
+            0.8105699129622645
+          ],
+          "min_training_seed_mean": 0.768979512510472,
+          "max_training_seed_mean": 0.8131243729855012
+        }
+      },
+      "Masked-DDQN": {
+        "goodput_mbit_s": {
+          "mean": 7.264479496030701,
+          "seed_means": [
+            7.240438780074414,
+            7.33891667439747,
+            7.214083033620217
+          ],
+          "min_training_seed_mean": 7.214083033620217,
+          "max_training_seed_mean": 7.33891667439747
+        },
+        "loss_pct": {
+          "mean": 9.194006299616246,
+          "seed_means": [
+            9.494515249069828,
+            8.263541570031627,
+            9.823962079747282
+          ],
+          "min_training_seed_mean": 8.263541570031627,
+          "max_training_seed_mean": 9.823962079747282
+        },
+        "switches": {
+          "mean": 17.491666666666667,
+          "seed_means": [
+            26.7,
+            19.425,
+            6.35
+          ],
+          "min_training_seed_mean": 6.35,
+          "max_training_seed_mean": 26.7
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7578143184521196,
+          "seed_means": [
+            0.7211096950186034,
+            0.7699791685993674,
+            0.7823540917383877
+          ],
+          "min_training_seed_mean": 0.7211096950186034,
+          "max_training_seed_mean": 0.7823540917383877
+        }
+      },
+      "Masked-DDQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": 7.1229242836316145,
+          "seed_means": [
+            7.319563390073247,
+            7.325642627999087,
+            6.7235668328225096
+          ],
+          "min_training_seed_mean": 6.7235668328225096,
+          "max_training_seed_mean": 7.325642627999087
+        },
+        "loss_pct": {
+          "mean": 10.963446454604819,
+          "seed_means": [
+            8.505457624084412,
+            8.429467150011412,
+            15.955414589718632
+          ],
+          "min_training_seed_mean": 8.429467150011412,
+          "max_training_seed_mean": 15.955414589718632
+        },
+        "switches": {
+          "mean": 7.533333333333333,
+          "seed_means": [
+            13.975,
+            7.025,
+            1.6
+          ],
+          "min_training_seed_mean": 1.6,
+          "max_training_seed_mean": 13.975
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7556199597967925,
+          "seed_means": [
+            0.7833075141849785,
+            0.807993990333105,
+            0.675558374872294
+          ],
+          "min_training_seed_mean": 0.675558374872294,
+          "max_training_seed_mean": 0.807993990333105
+        }
+      },
+      "Masked-DQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": 7.1136844944601005,
+          "seed_means": [
+            7.311942908228987,
+            7.366320139129922,
+            6.662790436021393
+          ],
+          "min_training_seed_mean": 6.662790436021393,
+          "max_training_seed_mean": 7.366320139129922
+        },
+        "loss_pct": {
+          "mean": 11.07894381924874,
+          "seed_means": [
+            8.600713647137662,
+            7.92099826087598,
+            16.71511954973258
+          ],
+          "min_training_seed_mean": 7.92099826087598,
+          "max_training_seed_mean": 16.71511954973258
+        },
+        "switches": {
+          "mean": 9.091666666666667,
+          "seed_means": [
+            17.375,
+            8.7,
+            1.2
+          ],
+          "min_training_seed_mean": 1.2,
+          "max_training_seed_mean": 17.375
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7481155680594697,
+          "seed_means": [
+            0.7700690603905801,
+            0.8125800347824804,
+            0.6616976090053484
+          ],
+          "min_training_seed_mean": 0.6616976090053484,
+          "max_training_seed_mean": 0.8125800347824804
+        }
+      },
+      "Least-utilization": {
+        "goodput_mbit_s": {
+          "mean": 7.404311129015419,
+          "seed_means": [
+            7.404311129015419,
+            7.404311129015419,
+            7.404311129015419
+          ],
+          "min_training_seed_mean": 7.404311129015419,
+          "max_training_seed_mean": 7.404311129015419
+        },
+        "loss_pct": {
+          "mean": 7.446110887307271,
+          "seed_means": [
+            7.446110887307271,
+            7.446110887307271,
+            7.446110887307271
+          ],
+          "min_training_seed_mean": 7.446110887307271,
+          "max_training_seed_mean": 7.446110887307271
+        },
+        "switches": {
+          "mean": 13.2,
+          "seed_means": [
+            13.2,
+            13.2,
+            13.2
+          ],
+          "min_training_seed_mean": 13.2,
+          "max_training_seed_mean": 13.2
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.8070777822538546,
+          "seed_means": [
+            0.8070777822538546,
+            0.8070777822538546,
+            0.8070777822538546
+          ],
+          "min_training_seed_mean": 0.8070777822538546,
+          "max_training_seed_mean": 0.8070777822538546
+        }
+      }
+    },
+    "bursts_and_faults": {
+      "DDQN": {
+        "goodput_mbit_s": {
+          "mean": 7.124385581564655,
+          "seed_means": [
+            7.150743587323423,
+            7.131224404695591,
+            7.091188752674952
+          ],
+          "min_training_seed_mean": 7.091188752674952,
+          "max_training_seed_mean": 7.150743587323423
+        },
+        "loss_pct": {
+          "mean": 10.945180230441801,
+          "seed_means": [
+            10.615705158457208,
+            10.859694941305106,
+            11.360140591563091
+          ],
+          "min_training_seed_mean": 10.615705158457208,
+          "max_training_seed_mean": 11.360140591563091
+        },
+        "switches": {
+          "mean": 12.341666666666667,
+          "seed_means": [
+            19.675,
+            9.2,
+            8.15
+          ],
+          "min_training_seed_mean": 8.15,
+          "max_training_seed_mean": 19.675
+        },
+        "invalid_actions": {
+          "mean": 1.15,
+          "seed_means": [
+            0.8,
+            1.25,
+            1.4
+          ],
+          "min_training_seed_mean": 0.8,
+          "max_training_seed_mean": 1.4
+        },
+        "utility_per_step": {
+          "mean": 0.7399575065022751,
+          "seed_means": [
+            0.7221025634975226,
+            0.7521394345072312,
+            0.7456305215020715
+          ],
+          "min_training_seed_mean": 0.7221025634975226,
+          "max_training_seed_mean": 0.7521394345072312
+        }
+      },
+      "Masked-DDQN": {
+        "goodput_mbit_s": {
+          "mean": 7.144037206064326,
+          "seed_means": [
+            7.129252808914052,
+            7.215844787689907,
+            7.087014021589018
+          ],
+          "min_training_seed_mean": 7.087014021589018,
+          "max_training_seed_mean": 7.215844787689907
+        },
+        "loss_pct": {
+          "mean": 10.69953492419593,
+          "seed_means": [
+            10.884339888574345,
+            9.801940153876167,
+            11.412324730137279
+          ],
+          "min_training_seed_mean": 9.801940153876167,
+          "max_training_seed_mean": 11.412324730137279
+        },
+        "switches": {
+          "mean": 16.741666666666667,
+          "seed_means": [
+            25.2,
+            18.475,
+            6.55
+          ],
+          "min_training_seed_mean": 6.55,
+          "max_training_seed_mean": 25.2
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7302037459605258,
+          "seed_means": [
+            0.6983132022285131,
+            0.7423778635891434,
+            0.7499201720639211
+          ],
+          "min_training_seed_mean": 0.6983132022285131,
+          "max_training_seed_mean": 0.7499201720639211
+        }
+      },
+      "Masked-DDQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": 7.0205470888678265,
+          "seed_means": [
+            7.196533122140498,
+            7.195645282561305,
+            6.6694628619016765
+          ],
+          "min_training_seed_mean": 6.6694628619016765,
+          "max_training_seed_mean": 7.196533122140498
+        },
+        "loss_pct": {
+          "mean": 12.243161389152165,
+          "seed_means": [
+            10.043335973243773,
+            10.054433967983686,
+            16.63171422622904
+          ],
+          "min_training_seed_mean": 10.043335973243773,
+          "max_training_seed_mean": 16.63171422622904
+        },
+        "switches": {
+          "mean": 7.866666666666667,
+          "seed_means": [
+            13.775,
+            7.325,
+            2.5
+          ],
+          "min_training_seed_mean": 2.5,
+          "max_training_seed_mean": 13.775
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7289145499947345,
+          "seed_means": [
+            0.7532166138684578,
+            0.7744946539736596,
+            0.6590323821420859
+          ],
+          "min_training_seed_mean": 0.6590323821420859,
+          "max_training_seed_mean": 0.7744946539736596
+        }
+      },
+      "Masked-DQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": 7.0212220286596425,
+          "seed_means": [
+            7.193016507608285,
+            7.238525752680215,
+            6.632123825690428
+          ],
+          "min_training_seed_mean": 6.632123825690428,
+          "max_training_seed_mean": 7.238525752680215
+        },
+        "loss_pct": {
+          "mean": 12.234724641754466,
+          "seed_means": [
+            10.087293654896433,
+            9.518428091497317,
+            17.09845217886965
+          ],
+          "min_training_seed_mean": 9.518428091497317,
+          "max_training_seed_mean": 17.09845217886965
+        },
+        "switches": {
+          "mean": 9.275,
+          "seed_means": [
+            16.725,
+            8.9,
+            2.2
+          ],
+          "min_training_seed_mean": 2.2,
+          "max_training_seed_mean": 16.725
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.724388840498244,
+          "seed_means": [
+            0.7425041269020713,
+            0.779964771503387,
+            0.6506976230892737
+          ],
+          "min_training_seed_mean": 0.6506976230892737,
+          "max_training_seed_mean": 0.779964771503387
+        }
+      },
+      "Least-utilization": {
+        "goodput_mbit_s": {
+          "mean": 7.278060157979787,
+          "seed_means": [
+            7.278060157979787,
+            7.278060157979787,
+            7.278060157979787
+          ],
+          "min_training_seed_mean": 7.278060157979787,
+          "max_training_seed_mean": 7.278060157979787
+        },
+        "loss_pct": {
+          "mean": 9.024248025252673,
+          "seed_means": [
+            9.024248025252673,
+            9.024248025252673,
+            9.024248025252673
+          ],
+          "min_training_seed_mean": 9.024248025252673,
+          "max_training_seed_mean": 9.024248025252673
+        },
+        "switches": {
+          "mean": 13.1,
+          "seed_means": [
+            13.1,
+            13.1,
+            13.1
+          ],
+          "min_training_seed_mean": 13.1,
+          "max_training_seed_mean": 13.1
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "seed_means": [
+            0,
+            0,
+            0
+          ],
+          "min_training_seed_mean": 0,
+          "max_training_seed_mean": 0
+        },
+        "utility_per_step": {
+          "mean": 0.7758483728282799,
+          "seed_means": [
+            0.7758483728282799,
+            0.7758483728282799,
+            0.7758483728282799
+          ],
+          "min_training_seed_mean": 0.7758483728282799,
+          "max_training_seed_mean": 0.7758483728282799
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "bursts": {
+      "Masked-DDQN minus DDQN": {
+        "goodput_mbit_s": {
+          "mean": -0.09608556858028335,
+          "bootstrap_95_low": -0.11425529195222539,
+          "bootstrap_95_high": -0.07914447239043473
+        },
+        "loss_pct": {
+          "mean": 1.2010696072535416,
+          "bootstrap_95_low": 0.9894124714285469,
+          "bootstrap_95_high": 1.4286247118103488
+        },
+        "switches": {
+          "mean": 4.716666666666667,
+          "bootstrap_95_low": 4.191666666666666,
+          "bootstrap_95_high": 5.25
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": -0.03974361436729306,
+          "bootstrap_95_low": -0.044916166587028884,
+          "bootstrap_95_high": -0.034923987918154736
+        }
+      },
+      "Masked-DDQN+Switch minus Masked-DDQN": {
+        "goodput_mbit_s": {
+          "mean": -0.1415552123990858,
+          "bootstrap_95_low": -0.17635142368697487,
+          "bootstrap_95_high": -0.10779114150875758
+        },
+        "loss_pct": {
+          "mean": 1.7694401549885732,
+          "bootstrap_95_low": 1.3475775566106667,
+          "bootstrap_95_high": 2.204498761482995
+        },
+        "switches": {
+          "mean": -9.958333333333334,
+          "bootstrap_95_low": -10.641666666666667,
+          "bootstrap_95_high": -9.266666666666667
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": -0.002194358655327024,
+          "bootstrap_95_low": -0.01145283437964868,
+          "bootstrap_95_high": 0.0067165898187271245
+        }
+      },
+      "Masked-DDQN+Switch minus Masked-DQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": 0.00923978917151375,
+          "bootstrap_95_low": -0.004775320394792019,
+          "bootstrap_95_high": 0.0249517080271371
+        },
+        "loss_pct": {
+          "mean": -0.11549736464392167,
+          "bootstrap_95_low": -0.3117995990341804,
+          "bootstrap_95_high": 0.059796253507395286
+        },
+        "switches": {
+          "mean": -1.5583333333333333,
+          "bootstrap_95_low": -1.9083333333333332,
+          "bootstrap_95_high": -1.2166666666666666
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": 0.007504391737322872,
+          "bootstrap_95_low": 0.004130996102859708,
+          "bootstrap_95_high": 0.011301475154728416
+        }
+      },
+      "Masked-DDQN+Switch minus Least-utilization": {
+        "goodput_mbit_s": {
+          "mean": -0.28138684538380376,
+          "bootstrap_95_low": -0.3169665916705631,
+          "bootstrap_95_high": -0.24437634218004997
+        },
+        "loss_pct": {
+          "mean": 3.5173355672975473,
+          "bootstrap_95_low": 3.054947944725654,
+          "bootstrap_95_high": 3.963427927568024
+        },
+        "switches": {
+          "mean": -5.666666666666667,
+          "bootstrap_95_low": -6.533333333333333,
+          "bootstrap_95_high": -4.766666666666667
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": -0.05145782245706207,
+          "bootstrap_95_low": -0.061382123518791756,
+          "bootstrap_95_high": -0.04153336258047164
+        }
+      }
+    },
+    "bursts_and_faults": {
+      "Masked-DDQN minus DDQN": {
+        "goodput_mbit_s": {
+          "mean": 0.019651624499669715,
+          "bootstrap_95_low": -0.024296326866610613,
+          "bootstrap_95_high": 0.0676939172318738
+        },
+        "loss_pct": {
+          "mean": -0.24564530624587072,
+          "bootstrap_95_low": -0.846093698836594,
+          "bootstrap_95_high": 0.30444621812259365
+        },
+        "switches": {
+          "mean": 4.4,
+          "bootstrap_95_low": 3.841666666666667,
+          "bootstrap_95_high": 4.966666666666667
+        },
+        "invalid_actions": {
+          "mean": -1.15,
+          "bootstrap_95_low": -1.5833333333333333,
+          "bootstrap_95_high": -0.7583333333333333
+        },
+        "utility_per_step": {
+          "mean": -0.009753760541749248,
+          "bootstrap_95_low": -0.020513295737753654,
+          "bootstrap_95_high": 0.0020260957820328177
+        }
+      },
+      "Masked-DDQN+Switch minus Masked-DDQN": {
+        "goodput_mbit_s": {
+          "mean": -0.12349011719649888,
+          "bootstrap_95_low": -0.15253921648595242,
+          "bootstrap_95_high": -0.09488178587665985
+        },
+        "loss_pct": {
+          "mean": 1.5436264649562357,
+          "bootstrap_95_low": 1.1867857408974736,
+          "bootstrap_95_high": 1.9069769583611047
+        },
+        "switches": {
+          "mean": -8.875,
+          "bootstrap_95_low": -9.525,
+          "bootstrap_95_high": -8.208333333333334
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": -0.001289195965791379,
+          "bootstrap_95_low": -0.008984897811811858,
+          "bootstrap_95_high": 0.006336024598398049
+        }
+      },
+      "Masked-DDQN+Switch minus Masked-DQN+Switch": {
+        "goodput_mbit_s": {
+          "mean": -0.0006749397918159871,
+          "bootstrap_95_low": -0.010863610126541438,
+          "bootstrap_95_high": 0.010377717688703119
+        },
+        "loss_pct": {
+          "mean": 0.008436747397699902,
+          "bootstrap_95_low": -0.12955472814739852,
+          "bootstrap_95_high": 0.1359850483611367
+        },
+        "switches": {
+          "mean": -1.4083333333333332,
+          "bootstrap_95_low": -1.75,
+          "bootstrap_95_high": -1.075
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": 0.004525709496490445,
+          "bootstrap_95_low": 0.001868530299823303,
+          "bootstrap_95_high": 0.007337674888885011
+        }
+      },
+      "Masked-DDQN+Switch minus Least-utilization": {
+        "goodput_mbit_s": {
+          "mean": -0.2575130691119594,
+          "bootstrap_95_low": -0.2876680402662985,
+          "bootstrap_95_high": -0.22812094163773805
+        },
+        "loss_pct": {
+          "mean": 3.2189133638994933,
+          "bootstrap_95_low": 2.851800791684927,
+          "bootstrap_95_high": 3.596021767248242
+        },
+        "switches": {
+          "mean": -5.233333333333333,
+          "bootstrap_95_low": -6.075,
+          "bootstrap_95_high": -4.341666666666667
+        },
+        "invalid_actions": {
+          "mean": 0,
+          "bootstrap_95_low": 0,
+          "bootstrap_95_high": 0
+        },
+        "utility_per_step": {
+          "mean": -0.04693382283354543,
+          "bootstrap_95_low": -0.05516505323947782,
+          "bootstrap_95_high": -0.03871202975353205
+        }
+      }
+    }
+  },
+  "learning_curve": [
+    {
+      "episode": 0,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 6.54239115337556,
+            "seed_means": [
+              6.554214882005059,
+              6.547059523038186,
+              6.525899055083434
+            ]
+          },
+          "loss_pct": {
+            "mean": 18.220110582805503,
+            "seed_means": [
+              18.072313974936755,
+              18.161755962022678,
+              18.426261811457074
+            ]
+          },
+          "switches": {
+            "mean": 39.333333333333336,
+            "seed_means": [
+              59,
+              59,
+              0
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.5044866772327788,
+            "seed_means": [
+              0.4418870538345982,
+              0.4400982140928798,
+              0.6314747637708585
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.462244844501846,
+            "seed_means": [
+              6.478758275822341,
+              6.484494046365633,
+              6.423482211317564
+            ]
+          },
+          "loss_pct": {
+            "mean": 19.221939443726924,
+            "seed_means": [
+              19.015521552220733,
+              18.943824420429593,
+              19.706472358530448
+            ]
+          },
+          "switches": {
+            "mean": 36.56666666666667,
+            "seed_means": [
+              54.4,
+              54.7,
+              0.6
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.49367232223657265,
+            "seed_means": [
+              0.438356235622252,
+              0.4387901782580748,
+              0.6038705528293911
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 30,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 6.408142193637733,
+            "seed_means": [
+              6.408142193637733,
+              6.408142193637733,
+              6.408142193637733
+            ]
+          },
+          "loss_pct": {
+            "mean": 19.89822257952833,
+            "seed_means": [
+              19.89822257952833,
+              19.89822257952833,
+              19.89822257952833
+            ]
+          },
+          "switches": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.6020355484094334,
+            "seed_means": [
+              0.6020355484094334,
+              0.6020355484094334,
+              0.6020355484094334
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.400941245020842,
+            "seed_means": [
+              6.395532339783431,
+              6.35322549907817,
+              6.454065896200927
+            ]
+          },
+          "loss_pct": {
+            "mean": 19.98823443723947,
+            "seed_means": [
+              20.055845752707118,
+              20.584681261522874,
+              19.324176297488414
+            ]
+          },
+          "switches": {
+            "mean": 1.0,
+            "seed_means": [
+              0.7,
+              1.2,
+              1.1
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.5969019779218773,
+            "seed_means": [
+              0.5965497516125243,
+              0.5843063747695425,
+              0.609849807383565
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 60,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 6.614464528268859,
+            "seed_means": [
+              6.408142193637733,
+              6.9845689903217565,
+              6.4506824008470875
+            ]
+          },
+          "loss_pct": {
+            "mean": 17.31919339663926,
+            "seed_means": [
+              19.89822257952833,
+              12.692887620978043,
+              19.36646998941141
+            ]
+          },
+          "switches": {
+            "mean": 0.8333333333333334,
+            "seed_means": [
+              0,
+              2.2,
+              0.3
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.650838354289437,
+            "seed_means": [
+              0.6020355484094334,
+              0.7388089142471058,
+              0.6116706002117718
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.569911932747083,
+            "seed_means": [
+              6.342093550652521,
+              6.897623340062576,
+              6.470018907526154
+            ]
+          },
+          "loss_pct": {
+            "mean": 17.876100840661454,
+            "seed_means": [
+              20.723830616843486,
+              13.779708249217805,
+              19.124763655923076
+            ]
+          },
+          "switches": {
+            "mean": 1.7666666666666666,
+            "seed_means": [
+              1.2,
+              2.8,
+              1.3
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.636589094297882,
+            "seed_means": [
+              0.5815233876631303,
+              0.7150725016823106,
+              0.6131713935482052
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 90,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 6.873586440116182,
+            "seed_means": [
+              6.76952312826439,
+              7.272948653321374,
+              6.578287538762782
+            ]
+          },
+          "loss_pct": {
+            "mean": 14.080169498547727,
+            "seed_means": [
+              15.380960896695132,
+              9.088141833482823,
+              17.771405765465225
+            ]
+          },
+          "switches": {
+            "mean": 6.8,
+            "seed_means": [
+              13.9,
+              6,
+              0.5
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.6957299433623788,
+            "seed_means": [
+              0.6460474487327641,
+              0.7982371633303436,
+              0.6429052180240289
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.760393767957027,
+            "seed_means": [
+              6.676931170186441,
+              7.111276521322479,
+              6.492973612362162
+            ]
+          },
+          "loss_pct": {
+            "mean": 15.495077900537163,
+            "seed_means": [
+              16.538360372669498,
+              11.10904348346902,
+              18.83782984547297
+            ]
+          },
+          "switches": {
+            "mean": 6.7,
+            "seed_means": [
+              13.3,
+              5.8,
+              1
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.6677651086559234,
+            "seed_means": [
+              0.6248994592132767,
+              0.7584857969972862,
+              0.6199100697572072
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 120,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 6.797188533314841,
+            "seed_means": [
+              6.588525210069409,
+              6.90525807590502,
+              6.8977823139700964
+            ]
+          },
+          "loss_pct": {
+            "mean": 15.035143333564482,
+            "seed_means": [
+              17.643434874132396,
+              13.684274051187252,
+              13.777721075373801
+            ]
+          },
+          "switches": {
+            "mean": 2.7666666666666666,
+            "seed_means": [
+              2.9,
+              3.7,
+              1.7
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.6900749111064881,
+            "seed_means": [
+              0.6374646358506855,
+              0.7139811856429217,
+              0.7187789118258573
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.717380269311813,
+            "seed_means": [
+              6.527337933247876,
+              6.800525198908672,
+              6.824277675778892
+            ]
+          },
+          "loss_pct": {
+            "mean": 16.032746633602336,
+            "seed_means": [
+              18.408275834401557,
+              14.993435013641596,
+              14.696529052763855
+            ]
+          },
+          "switches": {
+            "mean": 3.5,
+            "seed_means": [
+              3.9,
+              4.1,
+              2.5
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.6676784006612866,
+            "seed_means": [
+              0.6188344833119689,
+              0.6864646330605014,
+              0.6977360856113896
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 150,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 7.16868435639493,
+            "seed_means": [
+              7.094495863481161,
+              7.239711052545408,
+              7.1718461531582225
+            ]
+          },
+          "loss_pct": {
+            "mean": 10.391445545063371,
+            "seed_means": [
+              11.318801706485493,
+              9.503611843182398,
+              10.351923085522222
+            ]
+          },
+          "switches": {
+            "mean": 7.533333333333333,
+            "seed_means": [
+              8.4,
+              7.5,
+              6.7
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.7670599779876215,
+            "seed_means": [
+              0.7456239658702901,
+              0.784927763136352,
+              0.7706282049562223
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 7.040214306584165,
+            "seed_means": [
+              6.988602008514547,
+              7.086929709549059,
+              7.04511120168889
+            ]
+          },
+          "loss_pct": {
+            "mean": 11.997321167697931,
+            "seed_means": [
+              12.642474893568169,
+              11.413378630636757,
+              11.93610997888887
+            ]
+          },
+          "switches": {
+            "mean": 7.0,
+            "seed_means": [
+              8,
+              6.9,
+              6.1
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.736720243312708,
+            "seed_means": [
+              0.72048383546197,
+              0.7487324273872649,
+              0.7409444670888893
+            ]
+          }
+        }
+      }
+    },
+    {
+      "episode": 180,
+      "scenarios": {
+        "bursts": {
+          "goodput_mbit_s": {
+            "mean": 7.0661581847509805,
+            "seed_means": [
+              7.285695081454966,
+              7.303968467256618,
+              6.608811005541359
+            ]
+          },
+          "loss_pct": {
+            "mean": 11.67302269061274,
+            "seed_means": [
+              8.928811481812925,
+              8.700394159292284,
+              17.38986243073301
+            ]
+          },
+          "switches": {
+            "mean": 7.566666666666666,
+            "seed_means": [
+              14.2,
+              7.1,
+              1.4
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.741317323965523,
+            "seed_means": [
+              0.7740904370304081,
+              0.8023254501474877,
+              0.6475360847186731
+            ]
+          }
+        },
+        "bursts_and_faults": {
+          "goodput_mbit_s": {
+            "mean": 6.933635397689989,
+            "seed_means": [
+              7.151273189567595,
+              7.1519507951863766,
+              6.497682208315997
+            ]
+          },
+          "loss_pct": {
+            "mean": 13.329557528875132,
+            "seed_means": [
+              10.609085130405056,
+              10.600615060170295,
+              18.778972396050044
+            ]
+          },
+          "switches": {
+            "mean": 7.3,
+            "seed_means": [
+              13,
+              6.9,
+              2
+            ]
+          },
+          "invalid_actions": {
+            "mean": 0,
+            "seed_means": [
+              0,
+              0,
+              0
+            ]
+          },
+          "utility_per_step": {
+            "mean": 0.7090755160891641,
+            "seed_means": [
+              0.7444849640585656,
+              0.7649876987965941,
+              0.6177538854123324
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Fluid two-path approximation; no packet queues, TCP congestion control, or reordering.",
+    "Three training seeds and 40 common held-out traces per scenario; seed means reported separately.",
+    "Bootstrap resamples held-out traces after averaging the three trained models within each trace; it does not cover all retraining uncertainty.",
+    "No validation checkpoint selection: every model is tested at episode 180.",
+    "Ordinary DQN baseline differs only in its bootstrap target; it is a generic algorithm control, not a reproduction of a 2025/2026 paper.",
+    "Learning-curve utility includes the same fixed 0.20 switching charge for every snapshot.",
+    "Least-utilization rule still has the best tested goodput and utility in this simple environment."
+  ]
+}

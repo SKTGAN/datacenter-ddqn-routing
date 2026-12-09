@@ -1,0 +1,127 @@
+{
+  "summary": {
+    "checkpoint": "bc_only_seed7/final_model.json",
+    "file_sha256": "8c5b9cc66ef5dacaf73b50bfaff9d7a22370dec64ff55919dce5aa74b4ec4d49",
+    "protocol_sha256": "41fbe8a8cf8ca1191e7ead61a6670d26592d7b1694d2b2a9e8793aaa6c16de18",
+    "variant": "bc_only",
+    "training_seed": 7,
+    "bc_updates": 2000,
+    "rl_updates": 0,
+    "dataset_sha256": "b6d3611d10f46271536967ee32800fcf8e74d3d2c0cb2e853862909fd0b4b501",
+    "initial_parameter_sha256": "d84bd8b33c12803414974a6c72ce60ef97fbe08998387f94903c73c3d928868f",
+    "final_parameter_sha256": "4ae9a0cc83a6ad1b74b9e35c582d5a2675958d3c871fe8ea714a17e744d9a451",
+    "calibration": {
+      "bias_shift": -8.37508008818632,
+      "argmax_changes": 0,
+      "before": {
+        "examples": 6480,
+        "top1_accuracy": 0.9546296296296296,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 1.0,
+        "nonkeep_accuracy": 0.45555555555555555,
+        "mean_teacher_selected_score": 4.843810546890028,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "after": {
+        "examples": 6480,
+        "top1_accuracy": 0.9546296296296296,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 1.0,
+        "nonkeep_accuracy": 0.45555555555555555,
+        "mean_teacher_selected_score": -3.531269541296292,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "scope": "One global output-bias shift using training demonstrations only; no change to candidate ranking"
+    },
+    "bc_metrics": {
+      "examples": 6480,
+      "top1_accuracy": 0.9546296296296296,
+      "teacher_keep_examples": 5940,
+      "teacher_move_examples": 540,
+      "keep_accuracy": 1.0,
+      "nonkeep_accuracy": 0.45555555555555555,
+      "mean_teacher_selected_score": -3.531269541296292,
+      "mean_teacher_exact_return": -3.5312695412962922
+    },
+    "sampling": "8 teacher KEEP + 8 teacher MOVE menus with replacement when both exist; otherwise uniform real examples"
+  },
+  "curve": [
+    {
+      "update": 400,
+      "loss": 1.1968357677067822,
+      "batch_accuracy": 0.5,
+      "metrics": {
+        "examples": 6480,
+        "top1_accuracy": 0.9305555555555556,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9974747474747475,
+        "nonkeep_accuracy": 0.19444444444444445,
+        "mean_teacher_selected_score": 5.319378555418892,
+        "mean_teacher_exact_return": -3.5312695412962922
+      }
+    },
+    {
+      "update": 800,
+      "loss": 0.9577099988867241,
+      "batch_accuracy": 0.625,
+      "metrics": {
+        "examples": 6480,
+        "top1_accuracy": 0.9433641975308642,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.32222222222222224,
+        "mean_teacher_selected_score": 4.441344677016285,
+        "mean_teacher_exact_return": -3.5312695412962922
+      }
+    },
+    {
+      "update": 1200,
+      "loss": 0.6470427478202545,
+      "batch_accuracy": 0.8125,
+      "metrics": {
+        "examples": 6480,
+        "top1_accuracy": 0.9492283950617284,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9996632996632997,
+        "nonkeep_accuracy": 0.39444444444444443,
+        "mean_teacher_selected_score": 4.591870467763776,
+        "mean_teacher_exact_return": -3.5312695412962922
+      }
+    },
+    {
+      "update": 1600,
+      "loss": 0.5302675852175468,
+      "batch_accuracy": 0.75,
+      "metrics": {
+        "examples": 6480,
+        "top1_accuracy": 0.9524691358024692,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.43148148148148147,
+        "mean_teacher_selected_score": 4.462226474174954,
+        "mean_teacher_exact_return": -3.5312695412962922
+      }
+    },
+    {
+      "update": 2000,
+      "loss": 0.8025191507615308,
+      "batch_accuracy": 0.6875,
+      "metrics": {
+        "examples": 6480,
+        "top1_accuracy": 0.9546296296296296,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 1.0,
+        "nonkeep_accuracy": 0.45555555555555555,
+        "mean_teacher_selected_score": 4.843810546890028,
+        "mean_teacher_exact_return": -3.5312695412962922
+      }
+    }
+  ]
+}

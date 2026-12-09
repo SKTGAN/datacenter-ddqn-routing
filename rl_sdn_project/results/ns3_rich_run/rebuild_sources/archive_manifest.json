@@ -1,0 +1,63 @@
+{
+  "schema": "ns3-rich-rebuild-archive-v1",
+  "git_head": "a365820d0857b55db44b2443852e4192cdbe7fe1",
+  "git_remote": "https://github.com/MUN-DML/prolet.git",
+  "full_patch_sha256": "0f5ae741b7878d129efe6ead111f12cd8d3a0e97553f23d865de23331e36002f",
+  "modified_source_sha256": {
+    "scratch/network-load-balance.cc": "e1c4f638b50159ff6511550fc17340fe0729c24ad148e9814931d55fd8f89008",
+    "src/point-to-point/model/switch-mmu.cc": "e9b3fcaf84ab9e1b6aedaf419e79fd970c673cbb85822e9c8980a002fb4fa58e",
+    "src/point-to-point/model/switch-mmu.h": "0a7ee437e3d1a49f0b565c90a02cba309265b9966e87a8223575f2abafbf8880",
+    "src/point-to-point/model/switch-node.cc": "f7c025ae7ffbb857089a0e1af41f4140be9ae10b83348f32282476801dac448e",
+    "src/point-to-point/model/switch-node.h": "3c88b37d06b08f11a92e89c9969418bee30ac0a2991f54696d4998e07851b4f2"
+  },
+  "untracked_paths": [],
+  "patch_verified_against_head_and_matches_live_sources": true,
+  "binary_sha256": "290d39a65db8cc7e35613bbb2c9d9a6efcbc997bffd164ad2eb7329f380cccf2",
+  "runtime_files_sha256": {
+    "build/scratch/network-load-balance": "290d39a65db8cc7e35613bbb2c9d9a6efcbc997bffd164ad2eb7329f380cccf2",
+    "build/libns3.19-applications-optimized.so": "1ea3a29211f63b13d937afd9152b0c10b0141fb73955b5ee0bb854eaa150bc71",
+    "build/libns3.19-bridge-optimized.so": "a9cf71202e165e0f5b93cac395d1f9d80f624f8afb85d1f250550c76cf5acc5a",
+    "build/libns3.19-config-store-optimized.so": "56ed4ed44d49a3426a4252c0855b822e5ad55fec8ae044d685bd60a184994c8a",
+    "build/libns3.19-core-optimized.so": "38614f3c395ce6587bc89467539148dc0f90d7c81c6ba8c6ff037ad0691f49e8",
+    "build/libns3.19-internet-optimized.so": "ea39d31f8dc1941ea452c574d8a6a1892fa5526bfb72b427a6b60980b485097b",
+    "build/libns3.19-mpi-optimized.so": "df065b4bbae389797654c47152b0eba037ff52f429caa5fc9675595bd5c5e203",
+    "build/libns3.19-network-optimized.so": "88574f20b850b7343a5a6034e956c57e52cfc5e1efeed6ab033b9cbadceae6e0",
+    "build/libns3.19-point-to-point-optimized.so": "93a8b35026d6d787c20e5d327e91aa1372953872f2c732e94ca778548b9ac3d2",
+    "build/libns3.19-stats-optimized.so": "798d1891aa2ab1a5cb5a5713305806cb37b16ffc22b5c7c5fa50409d381a1af0",
+    "build/libns3.19-tools-optimized.so": "1bbfd4fc7fe3a4d0fa716e615ed5fdf20499bd5a6e96d486d540fc6bc096fc33",
+    "config/leaf_spine_128_100G_OS2.txt": "0dddc4f3ae673139b895ff2f875befe82b234cc48e325bd8a164d9cddedc12e2",
+    "run.py": "4ef5e2c8b935b3364e1e462abadf85ed91f1121b4e56ed8cf85288338ba2387d"
+  },
+  "runtime_tar_sha256": "20878b6a15311c5407f54d593aaa937c7fb8c2913f24439c142601c0a0d20382",
+  "dependency_sha256": {
+    "ns3_joint_patch.py": "52c4a11cd983f9369ed13d00aa16bcbaedcf9fb1080dd2b4921e5aea192a97c2",
+    "ns3_joint_observer.inc": "cec6d134d0a17ab736828672df972278a4d1b15eb76688633dac8e12b156d511",
+    "ns3_rich_patch.py": "dd7f05f5de2224fd2ea57f61665d8966887f56b68695847f2aab7747204413dd",
+    "ns3_rich_observer.inc": "58ce9ce2d477769c95d198c05a48e18798100de9f5ea3d4d6a4114818c35c2e3",
+    "ns3_rich_episode.py": "6f31401e9ebcca80cf610f872321dd0d206d63ecaa99f64c3af9dc511d568281",
+    "ns3_rich_controller.py": "288b1913f815aa7c5e8a6d85083365666a585b1742f79d6620f0d6134e95c953",
+    "ns3_rich_policy.py": "8c44ba4116918bbc7c0b3e59d42d7a4c0723338ebe206515923336360c254288",
+    "joint_policy.py": "256d0cebb28e8accff4f8c7064c86d68de66c98e0d59fcb00e4612706137e833",
+    "ns3_joint_adapter.py": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae",
+    "prolet_smoke.py": "9e8abef571e53bc7fba462b3a2d5d34af50ebaf9ddb3051e0fce47f23510887a",
+    "PROLET_REPRO.md": "9fab69eaa29fb43b874e65aed550c54c3f33e7c10ec04ea253bdf9bd90921e1c",
+    "NS3_JOINT_REPRO.md": "812361832809b0dfdbb0641efd18c8f4269242957571706751eba22cd5917725"
+  },
+  "pypy_archive_sha256": "9f3497f87b3372d17e447369e0016a4bec99a6b4d2a59aba774a25bfe4353474",
+  "frozen_live_files_unchanged": true,
+  "fresh_recompilation_performed": false,
+  "reference_files_sha256": {
+    "README.md": "0e77963c845faaf166de9893bf8df786861faf319b531f84961d0919068ab351",
+    "reference_trace.txt": "39052fba158b0b516d63d6d9a034b3bbb4fd1b5ae206864810ed8ec3aa780a5f",
+    "reference_trace.txt.json": "67be6c80c58f50ed288d3d7dbf396e85181faecdb8b01763de624da4ef30cc7a",
+    "reference_fecmp_fct.txt": "08b161799739fcba1919921da1879c31385ceca1ca179ec4c6584e5a8e075957",
+    "archive_ns3_rich_rebuild.py": "f1a644a175283f6b5a8c25fc27593a57efe4fdb162273a22c41a15c94e863cda"
+  },
+  "python_runtime_dependency_sha256": {
+    "coflow_active.py": "4e0fb3b4d9dec67a65d8f587d32c622dcdcf82e6ef48a1f7c579776e0c498c9b",
+    "coflow_benchmark.py": "532ede7ac06490f87bfdb99955c4cf7dd65ccb6272e1a66925ce491029b6e02f",
+    "analyze_ns3_rich_domains.py": "7403b9064f06a0053451854887d920f82e26f88dad2d5d7973b0d8b930a05e9b",
+    "diagnose_ns3_rich_bc_ties.py": "6914fa1c9a91d266ea2344c56b25abb824ae9662eca81a372b5eca800adcc628",
+    "archive_ns3_rich_rebuild.py": "f1a644a175283f6b5a8c25fc27593a57efe4fdb162273a22c41a15c94e863cda"
+  }
+}

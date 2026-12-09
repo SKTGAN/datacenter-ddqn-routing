@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.plot_libs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+runs/
+all_episode_evidence.tar.gz*
+compiled_runtime.tar.gz
+pypy*.tar.bz2
+behaviour_batch*.json
+~$*
+.DS_Store

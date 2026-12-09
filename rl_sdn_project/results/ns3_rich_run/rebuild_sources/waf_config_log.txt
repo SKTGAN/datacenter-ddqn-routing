@@ -1,0 +1,559 @@
+# project ns (3.19) configured on Wed Nov  4 15:49:43 2026 by
+# waf 1.7.11 (abi 98, python 20712f0 on linux2)
+# using ./waf configure --build-profile=optimized --enable-modules=applications,point-to-point,internet --disable-python --disable-examples --disable-tests
+#
+----------------------------------------
+Setting top to
+/home/sktgan/coflow-prolet-repro/ns-3.19-rich
+----------------------------------------
+Setting out to
+/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build
+----------------------------------------
+Checking for 'gcc' (c compiler)
+find program=['gcc', 'cc'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='CC' -> '/usr/bin/gcc'
+find program=['ar'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='AR' -> '/usr/bin/ar'
+/usr/bin/gcc
+----------------------------------------
+Checking for 'g++' (c++ compiler)
+find program=['g++', 'c++'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='CXX' -> '/usr/bin/g++'
+(tool ar is already loaded, skipping)
+/usr/bin/g++
+------------------------------------------------------
+Checking for compilation flag -march=native... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] cxx: build/.conf_check_afb930a3226d60497e678325a3c01a7b/test.cc -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '../test.cc', '-c', '-o', 'test.cc.1.o']
+[2/2] cxxprogram: build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cc.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+---------------------------------------------------------
+Checking for compilation flag -Wl,--soname=foo... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] cxx: build/.conf_check_afb930a3226d60497e678325a3c01a7b/test.cc -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-Wl,--soname=foo', '../test.cc', '-c', '-o', 'test.cc.1.o']
+[2/2] cxxprogram: build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cc.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+---------------------------------------------------------
+Checking boost includes
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src: headers not found, please provide a --boost-includes argument (see help)
+not found
+---------------------------------------------------------
+Checking boost includes
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src: headers not found, please provide a --boost-includes argument (see help)
+not found
+---------------------------------------------------------
+Checking for click location
+not found
+---------------------------------------------------------
+Checking for program pkg-config
+/usr/bin/pkg-config
+find program=['pkg-config'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='PKGCONFIG' -> '/usr/bin/pkg-config'
+---------------------------------------------------------
+Checking for 'gtk+-2.0' >= 2.12
+['/usr/bin/pkg-config', '--atleast-version=2.12', 'gtk+-2.0']
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/config-store: The configuration failed
+---------------------------------------------------------
+Checking for 'libxml-2.0' >= 2.7
+['/usr/bin/pkg-config', '--atleast-version=2.7', 'libxml-2.0']
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/config-store: The configuration failed
+---------------------------------------------------------
+Checking for type uint128_t
+==>
+#include <stdint.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	if ((uint128_t *) 0) return 0;
+	if (sizeof (uint128_t)) return 0;
+	return 1;
+}
+
+<==
+[1/2] cxx: build/.conf_check_6f54c04c0d927cf2a14a0bc303fd0955/test.cpp -> build/.conf_check_6f54c04c0d927cf2a14a0bc303fd0955/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+err: ../test.cpp: In function ‘int main(int, char**)’:
+../test.cpp:5:14: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+    5 |         if ((uint128_t *) 0) return 0;
+      |              ^~~~~~~~~
+      |              uint8_t
+../test.cpp:5:25: error: expected primary-expression before ‘)’ token
+    5 |         if ((uint128_t *) 0) return 0;
+      |                         ^
+../test.cpp:5:26: error: expected ‘)’ before numeric constant
+    5 |         if ((uint128_t *) 0) return 0;
+      |            ~             ^~
+      |                          )
+../test.cpp:6:21: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+    6 |         if (sizeof (uint128_t)) return 0;
+      |                     ^~~~~~~~~
+      |                     uint8_t
+
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: Test does not build: Traceback (most recent call last):
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Tools/c_config.py", line 459, in run_c_code
+    bld.compile()
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Build.py", line 188, in compile
+    raise Errors.BuildError(self.producer.error)
+BuildError: Build failed
+ -> task in 'testprog' failed (exit status 1): 
+	{task 222053392: cxx test.cpp -> test.cpp.1.o}
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: The configuration failed
+---------------------------------------------------------
+Checking for type __uint128_t
+==>
+#include <stdint.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	if ((__uint128_t *) 0) return 0;
+	if (sizeof (__uint128_t)) return 0;
+	return 1;
+}
+
+<==
+[1/2] cxx: build/.conf_check_8a7f03b9487540d70995aa36241e3579/test.cpp -> build/.conf_check_8a7f03b9487540d70995aa36241e3579/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_8a7f03b9487540d70995aa36241e3579/testbuild/test.cpp.1.o -> build/.conf_check_8a7f03b9487540d70995aa36241e3579/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_8a7f03b9487540d70995aa36241e3579/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking high precision time implementation
+128-bit integer
+---------------------------------------------------------
+Checking for header stdint.h
+==>
+#include <stdint.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/test.cpp -> build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/test.cpp.1.o -> build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header inttypes.h
+==>
+#include <inttypes.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/test.cpp -> build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/test.cpp.1.o -> build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header sys/inttypes.h
+==>
+#include <sys/inttypes.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_102ecbb653cc63c876144926538f2e66/test.cpp -> build/.conf_check_102ecbb653cc63c876144926538f2e66/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+err: ../test.cpp:1:10: fatal error: sys/inttypes.h: No such file or directory
+    1 | #include <sys/inttypes.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: Test does not build: Traceback (most recent call last):
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Tools/c_config.py", line 459, in run_c_code
+    bld.compile()
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Build.py", line 188, in compile
+    raise Errors.BuildError(self.producer.error)
+BuildError: Build failed
+ -> task in 'testprog' failed (exit status 1): 
+	{task 222058600: cxx test.cpp -> test.cpp.1.o}
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: The configuration failed
+---------------------------------------------------------
+Checking for header sys/types.h
+==>
+#include <sys/types.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_7357b6e1e2bb379828d3b74d6d7eb2b0/test.cpp -> build/.conf_check_7357b6e1e2bb379828d3b74d6d7eb2b0/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_7357b6e1e2bb379828d3b74d6d7eb2b0/testbuild/test.cpp.1.o -> build/.conf_check_7357b6e1e2bb379828d3b74d6d7eb2b0/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_7357b6e1e2bb379828d3b74d6d7eb2b0/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header sys/stat.h
+==>
+#include <sys/stat.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_02066fdbb622263ce56df0548422846b/test.cpp -> build/.conf_check_02066fdbb622263ce56df0548422846b/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_02066fdbb622263ce56df0548422846b/testbuild/test.cpp.1.o -> build/.conf_check_02066fdbb622263ce56df0548422846b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_02066fdbb622263ce56df0548422846b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header dirent.h
+==>
+#include <dirent.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_713e60a8bbf765d3a14c0ac4ed5cbadd/test.cpp -> build/.conf_check_713e60a8bbf765d3a14c0ac4ed5cbadd/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_713e60a8bbf765d3a14c0ac4ed5cbadd/testbuild/test.cpp.1.o -> build/.conf_check_713e60a8bbf765d3a14c0ac4ed5cbadd/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_713e60a8bbf765d3a14c0ac4ed5cbadd/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header stdlib.h
+==>
+#include <stdlib.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_9ed22713f4e780794977aaec5f8e26b6/test.cpp -> build/.conf_check_9ed22713f4e780794977aaec5f8e26b6/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_9ed22713f4e780794977aaec5f8e26b6/testbuild/test.cpp.1.o -> build/.conf_check_9ed22713f4e780794977aaec5f8e26b6/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_9ed22713f4e780794977aaec5f8e26b6/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header signal.h
+==>
+#include <signal.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_712878d277a11b193081900d720049fb/test.cpp -> build/.conf_check_712878d277a11b193081900d720049fb/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_712878d277a11b193081900d720049fb/testbuild/test.cpp.1.o -> build/.conf_check_712878d277a11b193081900d720049fb/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_712878d277a11b193081900d720049fb/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header pthread.h
+==>
+
+#include <pthread.h>
+int main ()
+{
+   pthread_mutex_t m;
+   pthread_mutex_init (&m, NULL);
+   return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_f138f9636d7a93284cd6e9ed050dab43/test.cpp -> build/.conf_check_f138f9636d7a93284cd6e9ed050dab43/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-pthread', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_f138f9636d7a93284cd6e9ed050dab43/testbuild/test.cpp.1.o -> build/.conf_check_f138f9636d7a93284cd6e9ed050dab43/testbuild/testprog
+
+['/usr/bin/g++', '-pthread', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_f138f9636d7a93284cd6e9ed050dab43/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header stdint.h
+==>
+#include <stdint.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/test.cpp -> build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_INTTYPES_H=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '-DHAVE_PTHREAD_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/test.cpp.1.o -> build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_bfb6358721a9218702bc59bb7e2daddd/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header inttypes.h
+==>
+#include <inttypes.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/test.cpp -> build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '-DHAVE_PTHREAD_H=1', '-DHAVE_STDINT_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/test.cpp.1.o -> build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_5be8a5e55df6049110ed30a1c7e2c43d/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for header sys/inttypes.h
+==>
+#include <sys/inttypes.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_102ecbb653cc63c876144926538f2e66/test.cpp -> build/.conf_check_102ecbb653cc63c876144926538f2e66/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '-DHAVE_PTHREAD_H=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+err: ../test.cpp:1:10: fatal error: sys/inttypes.h: No such file or directory
+    1 | #include <sys/inttypes.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: Test does not build: Traceback (most recent call last):
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Tools/c_config.py", line 459, in run_c_code
+    bld.compile()
+  File "/home/sktgan/coflow-prolet-repro/ns-3.19-rich/.waf-1.7.11-edc6ccb516c5e3f9b892efc9f53a610f/waflib/Build.py", line 188, in compile
+    raise Errors.BuildError(self.producer.error)
+BuildError: Build failed
+ -> task in 'testprog' failed (exit status 1): 
+	{task 223822472: cxx test.cpp -> test.cpp.1.o}
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '-DHAVE_PTHREAD_H=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/core: The configuration failed
+---------------------------------------------------------
+Checking for library rt
+==>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_7c39e8fb77f92a146de139d0a7ff81fa/test.cpp -> build/.conf_check_7c39e8fb77f92a146de139d0a7ff81fa/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-pthread', '-DHAVE___UINT128_T=1', '-DINT64X64_USE_128=1', '-DHAVE_SYS_TYPES_H=1', '-DHAVE_SYS_STAT_H=1', '-DHAVE_DIRENT_H=1', '-DHAVE_STDLIB_H=1', '-DHAVE_GETENV=1', '-DHAVE_SIGNAL_H=1', '-DHAVE_PTHREAD_H=1', '-DHAVE_STDINT_H=1', '-DHAVE_INTTYPES_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_7c39e8fb77f92a146de139d0a7ff81fa/testbuild/test.cpp.1.o -> build/.conf_check_7c39e8fb77f92a146de139d0a7ff81fa/testbuild/testprog
+
+['/usr/bin/g++', '-pthread', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_7c39e8fb77f92a146de139d0a7ff81fa/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic', '-lrt']
+yes
+---------------------------------------------------------
+Checking for header netpacket/packet.h
+==>
+#include <netpacket/packet.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_add407bb67ac8aa7bee72d4248449e2b/test.cpp -> build/.conf_check_add407bb67ac8aa7bee72d4248449e2b/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_add407bb67ac8aa7bee72d4248449e2b/testbuild/test.cpp.1.o -> build/.conf_check_add407bb67ac8aa7bee72d4248449e2b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_add407bb67ac8aa7bee72d4248449e2b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for NSC location
+not found
+---------------------------------------------------------
+Checking for 'sqlite3'
+['/usr/bin/pkg-config', '--cflags', '--libs', 'sqlite3']
+err: Package sqlite3 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `sqlite3.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'sqlite3', required by 'virtual:world', not found
+
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich/src/stats: The configuration failed
+---------------------------------------------------------
+Checking for header linux/if_tun.h
+==>
+#include <linux/if_tun.h>
+
+int main(int argc, char **argv) {
+	(void)argc; (void)argv;
+	return 0;
+}
+
+<==
+[1/2] cxx: build/.conf_check_ad37ec6bf29971b14af326b8977ba66c/test.cpp -> build/.conf_check_ad37ec6bf29971b14af326b8977ba66c/testbuild/test.cpp.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-DHAVE_PACKET_H=1', '../test.cpp', '-c', '-o', 'test.cpp.1.o']
+[2/2] cxxprogram: build/.conf_check_ad37ec6bf29971b14af326b8977ba66c/testbuild/test.cpp.1.o -> build/.conf_check_ad37ec6bf29971b14af326b8977ba66c/testbuild/testprog
+
+['/usr/bin/g++', 'test.cpp.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_ad37ec6bf29971b14af326b8977ba66c/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+yes
+---------------------------------------------------------
+Checking for program sudo
+/usr/bin/sudo
+find program=['sudo'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='SUDO' -> '/usr/bin/sudo'
+---------------------------------------------------------
+Checking for program valgrind
+not found
+find program=['valgrind'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='VALGRIND' -> ''
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich: Could not find the program valgrind
+---------------------------------------------------------
+Checking for 'gsl'
+['/usr/bin/pkg-config', '--cflags', '--libs', 'gsl']
+err: Package gsl was not found in the pkg-config search path.
+Perhaps you should add the directory containing `gsl.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'gsl', required by 'virtual:world', not found
+
+not found
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich: The configuration failed
+----------------------------------------------------------------
+Checking for compilation flag -Wno-error=deprecated-d... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] cxx: build/.conf_check_afb930a3226d60497e678325a3c01a7b/test.cc -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-Wno-error=deprecated-declarations', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.cc', '-c', '-o', 'test.cc.1.o']
+[2/2] cxxprogram: build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cc.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for compilation flag -Wno-error=deprecated-d... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] c: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/test.c -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o
+
+['/usr/bin/gcc', '-Wno-error=deprecated-declarations', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.c', '-c', '-o', 'test.c.1.o']
+[2/2] cprogram: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog
+
+['/usr/bin/gcc', 'test.c.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for compilation flag -fstrict-aliasing... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] cxx: build/.conf_check_afb930a3226d60497e678325a3c01a7b/test.cc -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-Wno-error=deprecated-declarations', '-fstrict-aliasing', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.cc', '-c', '-o', 'test.cc.1.o']
+[2/2] cxxprogram: build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cc.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for compilation flag -fstrict-aliasing... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] c: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/test.c -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o
+
+['/usr/bin/gcc', '-fstrict-aliasing', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.c', '-c', '-o', 'test.c.1.o']
+[2/2] cprogram: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog
+
+['/usr/bin/gcc', 'test.c.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for compilation flag -Wstrict-aliasing... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] cxx: build/.conf_check_afb930a3226d60497e678325a3c01a7b/test.cc -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o
+
+['/usr/bin/g++', '-O3', '-g', '-std=gnu++11', '-march=native', '-Wno-error=deprecated-declarations', '-fstrict-aliasing', '-Wstrict-aliasing', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.cc', '-c', '-o', 'test.cc.1.o']
+[2/2] cxxprogram: build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/test.cc.1.o -> build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog
+
+['/usr/bin/g++', 'test.cc.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_afb930a3226d60497e678325a3c01a7b/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for compilation flag -Wstrict-aliasing... support
+==>
+#include <stdio.h>
+int main() { return 0; }
+
+<==
+[1/2] c: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/test.c -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o
+
+['/usr/bin/gcc', '-Wstrict-aliasing', '-DHAVE_PACKET_H=1', '-DHAVE_IF_TUN_H=1', '../test.c', '-c', '-o', 'test.c.1.o']
+[2/2] cprogram: build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/test.c.1.o -> build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog
+
+['/usr/bin/gcc', 'test.c.1.o', '-o', '/home/sktgan/coflow-prolet-repro/ns-3.19-rich/build/.conf_check_aad29cf72070fbb910fe7c6755e8f215/testbuild/testprog', '-Wl,-Bstatic', '-Wl,-Bdynamic']
+ok
+----------------------------------------------------------------
+Checking for program doxygen
+not found
+find program=['doxygen'] paths=['/usr/local/sbin', '/usr/local/bin', '/usr/sbin', '/usr/bin', '/sbin', '/bin', '/usr/games', '/usr/local/games', '/usr/lib/wsl/lib', '/usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/.codex/tmp/arg0-windows/codex-arg0VeJOIL', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin', '/mnt/e/MigratedFromC/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override', '/mnt/e/java_jdk/bin', '/mnt/d/java/jdk-17_windows-x64_bin/jdk-17.0.3.1/bin', '/mnt/d/VMware/bin/', '/mnt/d/mingw/bin', '/mnt/d/python/Scripts/', '/mnt/d/python/', '/mnt/c/windows/system32', '/mnt/c/windows', '/mnt/c/windows/System32/Wbem', '/mnt/c/windows/System32/WindowsPowerShell/v1.0/', '/mnt/c/windows/System32/OpenSSH/', '/mnt/d/matlab/bin', '/mnt/d/Program Files/Git/cmd', '/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR', '/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common', '/mnt/c/Program Files/dotnet/', '/mnt/c/Program Files/Docker/Docker/resources/bin', '/mnt/e/node/', '/mnt/c/Program Files/GitHub CLI/', '/mnt/c/Program Files/WSL/', '/mnt/c/Users/A/AppData/Local/Programs/OpenAI/Codex/bin', '/mnt/c/Users/A/.local/codex-cli', '/mnt/c/Users/A/AppData/Local/hermes/hermes-agent/venv/Scripts', '/mnt/c/Users/A/.local/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell', '/mnt/c/Users/A/AppData/Local/Microsoft/WindowsApps', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin', '/mnt/d/latex/texlive/2025/bin/windows', '/mnt/d/java/idea/IntelliJ IDEA 2025.3.3/bin', '/mnt/e/miniconda/anaconda/Scripts', '/mnt/e/miniconda/anaconda', '/mnt/c/Users/A/AppData/Roaming/npm', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc', '/mnt/c/Users/A/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin', '/mnt/e/MySQL/mysql-8.4.9-winx64/bin', '/mnt/c/Users/A/AppData/Local/Unity/bin', '/mnt/d/Program Files (x86)/Microsoft VS Code/bin/copilot-shim', '/mnt/e/cursor/resources/app/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin', '/mnt/c/Users/A/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/a4e5c06113fae101', '/mnt/c/Users/A/AppData/Local/OpenAI/Codex/bin/b6c7fc9497179c98', '/snap/bin'] var='DOXYGEN' -> ''
+from /home/sktgan/coflow-prolet-repro/ns-3.19-rich: Could not find the program doxygen

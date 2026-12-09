@@ -1,0 +1,203 @@
+{
+  "experiment": "Real-packet reward alignment, paired old-vs-exact objective",
+  "scope": "frozen reward-ablation protocol",
+  "preflight_diagnostics": {
+    "old_smoke": "results/ns3_finetune_smoke, traces 7800-7801, before actual-actuation clock correction",
+    "aborted": "results/ns3_finetune_run/ABORTED.json; partial training only; no validation/test accessed",
+    "restart": "all three seeds reload original fluid checkpoints, fresh optimizer/replay, corrected actual-actuation clock"
+  },
+  "training_seeds": [
+    7,
+    13,
+    29
+  ],
+  "training_trace_seeds": [
+    8300,
+    8301,
+    8302,
+    8303,
+    8304,
+    8305,
+    8306,
+    8307,
+    8308,
+    8309,
+    8310,
+    8311,
+    8312,
+    8313,
+    8314,
+    8315,
+    8316,
+    8317,
+    8318,
+    8319,
+    8320,
+    8321,
+    8322,
+    8323,
+    8324,
+    8325,
+    8326,
+    8327,
+    8328,
+    8329,
+    8330,
+    8331,
+    8332,
+    8333,
+    8334,
+    8335,
+    8336,
+    8337,
+    8338,
+    8339,
+    8340,
+    8341,
+    8342,
+    8343,
+    8344,
+    8345,
+    8346,
+    8347,
+    8348,
+    8349,
+    8350,
+    8351,
+    8352,
+    8353,
+    8354,
+    8355,
+    8356,
+    8357,
+    8358,
+    8359
+  ],
+  "validation_trace_seeds": [
+    8400,
+    8401,
+    8402,
+    8403,
+    8404,
+    8405
+  ],
+  "test_trace_seeds": [
+    8500,
+    8501,
+    8502,
+    8503,
+    8504,
+    8505,
+    8506,
+    8507,
+    8508,
+    8509
+  ],
+  "training_episodes": 60,
+  "gradient_updates_per_episode": 8,
+  "batch_size": 32,
+  "replay_capacity": 4000,
+  "replay_sampling": "with replacement",
+  "target_update_every": 40,
+  "optimizer": "Adam, fresh first/second moments; lr 0.0003; Huber; global gradient clip 10",
+  "variant": "history_no_prior",
+  "initial_models": {
+    "7": "E:\\\u8ba1\u7b97\u673a\u7f51\u7edc\\rl_sdn_project\\results\\joint_v2_run\\models\\history_no_prior_seed7.json",
+    "13": "E:\\\u8ba1\u7b97\u673a\u7f51\u7edc\\rl_sdn_project\\results\\joint_v2_run\\models\\history_no_prior_seed13.json",
+    "29": "E:\\\u8ba1\u7b97\u673a\u7f51\u7edc\\rl_sdn_project\\results\\joint_v2_run\\models\\history_no_prior_seed29.json"
+  },
+  "initial_model_file_sha256": {
+    "7": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "13": "e1098206e47ae1f9a93b9765f2e95415f69e820c7cf79704b166dca7a480234f",
+    "29": "9aa6b05fb5e2152ce887e0d8864b8efdb9225defd0912535a96f64823bc66cb5"
+  },
+  "initial_optimizer": "fresh Adam moments, no old replay",
+  "gamma_per_ms": {
+    "old_reward": 0.995,
+    "aligned_reward": 1.0
+  },
+  "reward": {
+    "old_reward": "Original .995/ms SMDP; -.012/request; -.002 observed active-group-ms; terminal -.3ln(1+meanCCT/10)-.15unfinished",
+    "aligned_reward": "gamma=1; exact active-group interval integral divided by (4 groups * 10 ms); no request penalty and no duplicate terminal CCT penalty; terminal -.15 per unfinished group",
+    "identity": "sum transition rewards + decision-before-prefix = -capped_mean_CCT_ms/10 - .15*unfinished_groups",
+    "unfinished": "Each unfinished coflow ends at common 100 ms cutoff; actual start from FCT or JOINT_OBS; no invented actual timestamps",
+    "causality": "Final completions are retrospective reward labels only; online features and menu stay frozen"
+  },
+  "epsilon": {
+    "start": 0.35,
+    "end": 0.05,
+    "schedule": "linear over all training episodes; fixed 0 for evaluation"
+  },
+  "ns3_root": "/home/sktgan/coflow-prolet-repro/ns-3.19-joint",
+  "distro": "Ubuntu",
+  "elephants": 16,
+  "period_us": 1000,
+  "delay_us": 6000,
+  "horizon_ms": 100,
+  "joint_budget": 24,
+  "payload_bytes": 9000,
+  "comparison_scope": "all new fine-tuning, validation and test policies use 9000 B payload; separate from previous 1000 B runs",
+  "candidate_menu": "same adapter top12+KEEP, gain/cooldown/availability rules",
+  "validation_rule_budgets": [
+    1,
+    2,
+    6,
+    24
+  ],
+  "primary_metric": "mean coflow completion time (ms); unfinished counts lexicographically first",
+  "secondary_metrics": [
+    "p95/max coflow completion time with only four coflows",
+    "p99 flow completion time",
+    "unfinished flows/groups",
+    "requested/applied route changes",
+    "inference wall time"
+  ],
+  "rule_selection": "global validation mean CCT; lexicographic unfinished coflows/flows first; smaller budget breaks ties",
+  "test_policies": [
+    "fecmp",
+    "prolet",
+    "joint_hold",
+    "joint_rule_b24",
+    "joint_rule_validation_selected",
+    "old_reward_seed7",
+    "old_reward_seed13",
+    "old_reward_seed29",
+    "aligned_reward_seed7",
+    "aligned_reward_seed13",
+    "aligned_reward_seed29",
+    "source_seed7",
+    "source_seed13",
+    "source_seed29"
+  ],
+  "final_checkpoint": "Both variants, all three seeds after 60 episodes/480 updates; no seed/checkpoint selection",
+  "encoder": "joint_policy FEATURES; physical MB; time in 1 ms at 100 Gb/s=12.5 MB; no byte rescaling",
+  "source_sha256": {
+    "ns3_finetune.py": "edf94168fbfeeb83a6bf2cf674e9f18258746d681381d061e0fc56c68eab7576",
+    "coflow_joint_v2.py": "2fc84388b78fa57cfb79380aa14967ed93ca90b8d29271d167e297bc3c72b785",
+    "joint_policy.py": "256d0cebb28e8accff4f8c7064c86d68de66c98e0d59fcb00e4612706137e833",
+    "ns3_joint_adapter.py": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae",
+    "ns3_joint_patch.py": "52c4a11cd983f9369ed13d00aa16bcbaedcf9fb1080dd2b4921e5aea192a97c2",
+    "ns3_joint_observer.inc": "cec6d134d0a17ab736828672df972278a4d1b15eb76688633dac8e12b156d511",
+    "ns3_reward_aligned.py": "36b926649581952468bfb1a2b6ad8c12192b57e4e7f388f16ca07c911e469e7f"
+  },
+  "simulator": {
+    "binary_sha256": "ac6f37947e1ae13502f9953732120674a66661540cd358a461509e30dc7e98fc",
+    "patched_source_sha256": {
+      "src/point-to-point/model/switch-node.h": "13f82b5cd3ca491ae197fb09dd647d326007162947de565d265524db633edf2e",
+      "src/point-to-point/model/switch-node.cc": "be16602d2f7d085033c74775eb2360586dd53a177e279746196da2b1b41b9c39",
+      "scratch/network-load-balance.cc": "f94e2d349e496e6c85345f15a952c35250ab078c7f1675731555bb5d76433692",
+      "src/point-to-point/model/switch-mmu.h": "0a7ee437e3d1a49f0b565c90a02cba309265b9966e87a8223575f2abafbf8880",
+      "src/point-to-point/model/switch-mmu.cc": "e9b3fcaf84ab9e1b6aedaf419e79fd970c673cbb85822e9c8980a002fb4fa58e"
+    }
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reward_variants": [
+    "old_reward",
+    "aligned_reward"
+  ],
+  "prior_experiment": "ns3_finetune_final retained; test-diagnosed reward misalignment motivated a fresh independent split, no reuse of old test for tuning"
+}

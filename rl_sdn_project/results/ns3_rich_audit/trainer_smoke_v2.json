@@ -1,0 +1,41 @@
+{
+  "scope": "smoke",
+  "partial": false,
+  "split_sizes": {
+    "teacher_trace_seeds": 4,
+    "training_trace_seeds": 6,
+    "validation_trace_seeds": 0,
+    "test_trace_seeds": 0,
+    "ood_trace_seeds": 0
+  },
+  "frozen_source_count": 13,
+  "training": [
+    {
+      "variant": "scratch_ddqn",
+      "seed": 7,
+      "episodes": 6,
+      "updates": 48,
+      "transitions": 133,
+      "batches": 2,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "bc_ddqn",
+      "seed": 7,
+      "episodes": 6,
+      "updates": 48,
+      "transitions": 133,
+      "batches": 2,
+      "max_reward_error": 0
+    }
+  ],
+  "teacher": {
+    "episodes": 4,
+    "demonstration_menus_checked": 114,
+    "transitions": 114,
+    "max_reward_error": 0
+  },
+  "evaluation": {},
+  "passed": true,
+  "verifier_sha256": "4e8ef454b6564ff92eb3652a1593ba7003d9cd6e41bdb54289e98433e8a88c7b"
+}

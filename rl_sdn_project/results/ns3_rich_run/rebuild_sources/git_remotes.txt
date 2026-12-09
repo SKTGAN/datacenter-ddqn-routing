@@ -1,0 +1,2 @@
+origin	https://github.com/MUN-DML/prolet.git (fetch)
+origin	https://github.com/MUN-DML/prolet.git (push)

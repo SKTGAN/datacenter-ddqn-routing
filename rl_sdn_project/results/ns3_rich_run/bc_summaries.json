@@ -1,0 +1,146 @@
+[
+  {
+    "checkpoint": "bc_only_seed29/final_model.json",
+    "file_sha256": "a793491228599c5b1c56f9d1b0b8c016affb70ec60d1a66e70f1a3cffb6d67ea",
+    "protocol_sha256": "41fbe8a8cf8ca1191e7ead61a6670d26592d7b1694d2b2a9e8793aaa6c16de18",
+    "variant": "bc_only",
+    "training_seed": 29,
+    "bc_updates": 2000,
+    "rl_updates": 0,
+    "dataset_sha256": "b6d3611d10f46271536967ee32800fcf8e74d3d2c0cb2e853862909fd0b4b501",
+    "initial_parameter_sha256": "a4861b198a4ac81c88a9456c56c4bfb45cfddb11bca740465ee86b5b0ddf9417",
+    "final_parameter_sha256": "b882beb90940f49df65e84bcd96d376694b3c346247846ad1074bc362194c587",
+    "calibration": {
+      "bias_shift": -9.457120210727073,
+      "argmax_changes": 0,
+      "before": {
+        "examples": 6480,
+        "top1_accuracy": 0.9560185185185185,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.4740740740740741,
+        "mean_teacher_selected_score": 5.9258506694307815,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "after": {
+        "examples": 6480,
+        "top1_accuracy": 0.9560185185185185,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.4740740740740741,
+        "mean_teacher_selected_score": -3.5312695412962927,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "scope": "One global output-bias shift using training demonstrations only; no change to candidate ranking"
+    },
+    "bc_metrics": {
+      "examples": 6480,
+      "top1_accuracy": 0.9560185185185185,
+      "teacher_keep_examples": 5940,
+      "teacher_move_examples": 540,
+      "keep_accuracy": 0.9998316498316498,
+      "nonkeep_accuracy": 0.4740740740740741,
+      "mean_teacher_selected_score": -3.5312695412962927,
+      "mean_teacher_exact_return": -3.5312695412962922
+    },
+    "sampling": "8 teacher KEEP + 8 teacher MOVE menus with replacement when both exist; otherwise uniform real examples"
+  },
+  {
+    "checkpoint": "bc_only_seed7/final_model.json",
+    "file_sha256": "8c5b9cc66ef5dacaf73b50bfaff9d7a22370dec64ff55919dce5aa74b4ec4d49",
+    "protocol_sha256": "41fbe8a8cf8ca1191e7ead61a6670d26592d7b1694d2b2a9e8793aaa6c16de18",
+    "variant": "bc_only",
+    "training_seed": 7,
+    "bc_updates": 2000,
+    "rl_updates": 0,
+    "dataset_sha256": "b6d3611d10f46271536967ee32800fcf8e74d3d2c0cb2e853862909fd0b4b501",
+    "initial_parameter_sha256": "d84bd8b33c12803414974a6c72ce60ef97fbe08998387f94903c73c3d928868f",
+    "final_parameter_sha256": "4ae9a0cc83a6ad1b74b9e35c582d5a2675958d3c871fe8ea714a17e744d9a451",
+    "calibration": {
+      "bias_shift": -8.37508008818632,
+      "argmax_changes": 0,
+      "before": {
+        "examples": 6480,
+        "top1_accuracy": 0.9546296296296296,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 1.0,
+        "nonkeep_accuracy": 0.45555555555555555,
+        "mean_teacher_selected_score": 4.843810546890028,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "after": {
+        "examples": 6480,
+        "top1_accuracy": 0.9546296296296296,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 1.0,
+        "nonkeep_accuracy": 0.45555555555555555,
+        "mean_teacher_selected_score": -3.531269541296292,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "scope": "One global output-bias shift using training demonstrations only; no change to candidate ranking"
+    },
+    "bc_metrics": {
+      "examples": 6480,
+      "top1_accuracy": 0.9546296296296296,
+      "teacher_keep_examples": 5940,
+      "teacher_move_examples": 540,
+      "keep_accuracy": 1.0,
+      "nonkeep_accuracy": 0.45555555555555555,
+      "mean_teacher_selected_score": -3.531269541296292,
+      "mean_teacher_exact_return": -3.5312695412962922
+    },
+    "sampling": "8 teacher KEEP + 8 teacher MOVE menus with replacement when both exist; otherwise uniform real examples"
+  },
+  {
+    "checkpoint": "bc_only_seed13/final_model.json",
+    "file_sha256": "d59c5db8e74b3cb79c14b9bf62b327743b8d6db8926c55100cbc8f15a41e7775",
+    "protocol_sha256": "41fbe8a8cf8ca1191e7ead61a6670d26592d7b1694d2b2a9e8793aaa6c16de18",
+    "variant": "bc_only",
+    "training_seed": 13,
+    "bc_updates": 2000,
+    "rl_updates": 0,
+    "dataset_sha256": "b6d3611d10f46271536967ee32800fcf8e74d3d2c0cb2e853862909fd0b4b501",
+    "initial_parameter_sha256": "04aa1f2a147e6c131fc66b235d4bcf44e789393a4bda74e8f920124b41ce84e7",
+    "final_parameter_sha256": "8d4d53050df6e7eafd01c024e396f58a76ea13190f5f82dd91b25f82f7133bea",
+    "calibration": {
+      "bias_shift": -3.1973272959288144,
+      "argmax_changes": 0,
+      "before": {
+        "examples": 6480,
+        "top1_accuracy": 0.9563271604938272,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.4777777777777778,
+        "mean_teacher_selected_score": -0.3339422453674778,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "after": {
+        "examples": 6480,
+        "top1_accuracy": 0.9563271604938272,
+        "teacher_keep_examples": 5940,
+        "teacher_move_examples": 540,
+        "keep_accuracy": 0.9998316498316498,
+        "nonkeep_accuracy": 0.4777777777777778,
+        "mean_teacher_selected_score": -3.5312695412962922,
+        "mean_teacher_exact_return": -3.5312695412962922
+      },
+      "scope": "One global output-bias shift using training demonstrations only; no change to candidate ranking"
+    },
+    "bc_metrics": {
+      "examples": 6480,
+      "top1_accuracy": 0.9563271604938272,
+      "teacher_keep_examples": 5940,
+      "teacher_move_examples": 540,
+      "keep_accuracy": 0.9998316498316498,
+      "nonkeep_accuracy": 0.4777777777777778,
+      "mean_teacher_selected_score": -3.5312695412962922,
+      "mean_teacher_exact_return": -3.5312695412962922
+    },
+    "sampling": "8 teacher KEEP + 8 teacher MOVE menus with replacement when both exist; otherwise uniform real examples"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "doubleq_fixtures": [
+    {
+      "tie_case": false,
+      "expected_target": 5.5,
+      "actual_target": 5.5
+    },
+    {
+      "tie_case": true,
+      "expected_target": 5.5,
+      "actual_target": 5.5
+    }
+  ],
+  "learners": [],
+  "scope": "Frozen-code deterministic update provenance replay; no environment reruns",
+  "behavior_cloning": [
+    {
+      "seed": 7,
+      "teacher_menus": 6480,
+      "bc_updates": 2000,
+      "final_weight_error": 0.0,
+      "bias_shift": -8.37508008818632,
+      "elapsed_seconds": 19.652194452000003
+    },
+    {
+      "seed": 13,
+      "teacher_menus": 6480,
+      "bc_updates": 2000,
+      "final_weight_error": 0.0,
+      "bias_shift": -3.1973272959288144,
+      "elapsed_seconds": 25.77185630100007
+    },
+    {
+      "seed": 29,
+      "teacher_menus": 6480,
+      "bc_updates": 2000,
+      "final_weight_error": 0.0,
+      "bias_shift": -9.457120210727073,
+      "elapsed_seconds": 22.452286103999995
+    }
+  ],
+  "passed": true
+}

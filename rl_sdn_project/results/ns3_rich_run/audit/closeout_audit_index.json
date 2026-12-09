@@ -1,0 +1,13 @@
+{
+  "scope": "User-requested closeout; no new simulations or additional evaluation performed",
+  "files": {
+    "closeout_audit_index.json": "f424cb28dfca53960abd8af6a4511ea7ba3e4585b1b01dc8c4c75eac2777191b",
+    "formal_bc_update_replay.json": "02301ca13c44f2a34eeeba4d6b7c0e6181f7e28a41adf1f7923b241ed1ad5428",
+    "trainer_smoke_scratch_ddqn_q.json": "c56d465bace8c7d1fc5e94703e231238b0f1f2125fb4f2f2886f88a341afa754",
+    "trainer_smoke_v2.json": "9e6d69df2239f683dcfd6feb6f2923cc44f2e74a8de7b982a44a0191399f6023",
+    "trainer_smoke_updates.json": "661e84f47acc60e43ea7a107ae0212735f65cfa4ae00c35191d1d2522a5875b4",
+    "training_evidence_before_heldout.json": "202a1dabe0af5d1dfd241732ec0420785edcd6d89274af5dfaa68be17861d1e1",
+    "trainer_smoke_bc_ddqn_q.json": "c8657cd296e99dcbb3f97c80835eab2b87b63578323a6d27842cbc81944afeba",
+    "closeout_existing_evidence.json": "58a966fab9e3e5322e22038831168e2ec18e583c626702fd82c8b8ef885b4c9a"
+  }
+}

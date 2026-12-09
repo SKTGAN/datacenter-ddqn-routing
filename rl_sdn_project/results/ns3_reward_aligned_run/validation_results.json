@@ -1,0 +1,3554 @@
+[
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8400,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "eb3a8d8eae7333cbd434e43e8c883fce1c69d87fb8bd695e5ab950546589b952",
+    "directory": "validation\\joint_rule_b1_trace8400",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2260.066,
+    "p95_fct_us": 13439.046,
+    "p99_fct_us": 25048.911,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 16.2676555,
+    "p95_cct_ms": 25.048911,
+    "last_completion_ns": 2025048911,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 771000,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2502,
+    "cnp_ooo": 0,
+    "cnp_total": 2502,
+    "pfc_event_records": 104,
+    "simulation_wall_s": 2.464559815999962,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 25,
+    "inference_mean_wall_ms": 0.23081208000348852,
+    "inference_p95_wall_ms": 0.6240900000307192,
+    "decision_inference_mean_wall_ms": 0.6240900000307192,
+    "decision_inference_p95_wall_ms": 0.6240900000307192,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5344535545011528,
+        0.6450996578118052
+      ],
+      "log_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "log_peer_max_eta": [
+        0.5402645985880395,
+        0.6450996578118052
+      ],
+      "log_flow_gain": [
+        0.36175327403864915,
+        0.5817159903668845
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3590709514662012
+      ],
+      "log_remaining_mb": [
+        0.9052973262859965,
+        1.0919692497673599
+      ],
+      "log_group_remaining_mb": [
+        1.2902776641959108,
+        1.3557370037026824
+      ],
+      "group_byte_progress": [
+        0.027449999999999974,
+        0.07208181818181825
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.4765204313355906
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.5344535545011528,
+        0.6450996578118052
+      ],
+      "log_previous_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8401,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "4981874edfc3fb08909b7febcdc6ab5cb0f03eaa03a2996df47b6a3f18c9dc71",
+    "directory": "validation\\joint_rule_b1_trace8401",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2483.6006875,
+    "p95_fct_us": 14776.421,
+    "p99_fct_us": 20934.548,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.40848375,
+    "p95_cct_ms": 20.934548,
+    "last_completion_ns": 2021134547,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 807175,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2703,
+    "cnp_ooo": 0,
+    "cnp_total": 2703,
+    "pfc_event_records": 55,
+    "simulation_wall_s": 2.5213577370000166,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.2682523809550644,
+    "inference_p95_wall_ms": 0.7467020000149205,
+    "decision_inference_mean_wall_ms": 0.7467020000149205,
+    "decision_inference_p95_wall_ms": 0.7467020000149205,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.6714865920154871,
+        0.7036221339261147
+      ],
+      "log_target_eta": [
+        0.34593276967918146,
+        0.6455491716408096
+      ],
+      "log_peer_max_eta": [
+        0.6174296397804512,
+        0.7036221339261147
+      ],
+      "log_flow_gain": [
+        0.3737019751922803,
+        0.6509611434648785
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4422727849317032
+      ],
+      "log_remaining_mb": [
+        0.9118320067389253,
+        1.0259416752002513
+      ],
+      "log_group_remaining_mb": [
+        1.3159043050546109,
+        1.3772154705714328
+      ],
+      "group_byte_progress": [
+        0.039104999999999945,
+        0.06831818181818183
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.528955870512587
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.6714865920154871,
+        0.7036221339261147
+      ],
+      "log_previous_target_eta": [
+        0.34593276967918146,
+        0.6455491716408096
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.0
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8402,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "983591358e85c0a98781f3d3d8313a2da55ec9c65e552ae35efdfd17749adef9",
+    "directory": "validation\\joint_rule_b1_trace8402",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2542.946825,
+    "p95_fct_us": 18447.821,
+    "p99_fct_us": 21001.974,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.330102750000002,
+    "p95_cct_ms": 21.001974,
+    "last_completion_ns": 2021001974,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 878394,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2485,
+    "cnp_ooo": 3,
+    "cnp_total": 2488,
+    "pfc_event_records": 138,
+    "simulation_wall_s": 2.7628274649999867,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.30776576190170263,
+    "inference_p95_wall_ms": 0.8163329999888447,
+    "decision_inference_mean_wall_ms": 0.8163329999888447,
+    "decision_inference_p95_wall_ms": 0.8163329999888447,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.577767250660589,
+        0.7475502510624458
+      ],
+      "log_target_eta": [
+        0.34064381862482446,
+        0.6970084575268899
+      ],
+      "log_peer_max_eta": [
+        0.5358715477206843,
+        0.7475502510624458
+      ],
+      "log_flow_gain": [
+        0.35817041016825324,
+        0.6548200469271523
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3875238670691164
+      ],
+      "log_remaining_mb": [
+        0.9049359288197686,
+        1.097191592884235
+      ],
+      "log_group_remaining_mb": [
+        1.3113675585000124,
+        1.3968168462041672
+      ],
+      "group_byte_progress": [
+        0.026137500000000036,
+        0.06092307692307697
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5054144598800183
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.577767250660589,
+        0.7475502510624458
+      ],
+      "log_previous_target_eta": [
+        0.34064381862482446,
+        0.6970084575268899
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.0
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8404,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "a06ed48bef544223d1177d4632c3dd4ff9268d8124a8db6b5980301f4716f80c",
+    "directory": "validation\\joint_rule_b1_trace8404",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2060.10375,
+    "p95_fct_us": 11203.738,
+    "p99_fct_us": 17432.144,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 13.92934125,
+    "p95_cct_ms": 17.432144,
+    "last_completion_ns": 2017432144,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 701096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2718,
+    "cnp_ooo": 4,
+    "cnp_total": 2722,
+    "pfc_event_records": 96,
+    "simulation_wall_s": 2.332107905999976,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 17,
+    "inference_mean_wall_ms": 0.280174294122095,
+    "inference_p95_wall_ms": 1.0244860000057088,
+    "decision_inference_mean_wall_ms": 0.6423099999892656,
+    "decision_inference_p95_wall_ms": 0.6423099999892656,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4860028010858456,
+        0.6419026072631034
+      ],
+      "log_target_eta": [
+        0.33613360671791476,
+        0.5754722126684007
+      ],
+      "log_peer_max_eta": [
+        0.5357026573241244,
+        0.6419026072631034
+      ],
+      "log_flow_gain": [
+        0.3491601632935087,
+        0.576353272609273
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4266992252715998
+      ],
+      "log_remaining_mb": [
+        0.8990196558145984,
+        1.025793037706195
+      ],
+      "log_group_remaining_mb": [
+        1.274923920385141,
+        1.3562727441772948
+      ],
+      "group_byte_progress": [
+        0.033299999999999996,
+        0.0945999999999999
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5150561731669123
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.4860028010858456,
+        0.6419026072631034
+      ],
+      "log_previous_target_eta": [
+        0.33613360671791476,
+        0.5754722126684007
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.0
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8405,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "5fcc73c906be39e319b5f8217d36c1793db93d6489c3ca2cddfc2e3e2545f952",
+    "directory": "validation\\joint_rule_b1_trace8405",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2218.0004625,
+    "p95_fct_us": 13270.096,
+    "p99_fct_us": 15326.577,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 12.89242275,
+    "p95_cct_ms": 15.326577,
+    "last_completion_ns": 2015526576,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 772850,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2958,
+    "cnp_ooo": 0,
+    "cnp_total": 2958,
+    "pfc_event_records": 82,
+    "simulation_wall_s": 2.4295383140000126,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 15,
+    "inference_mean_wall_ms": 0.32087506666584886,
+    "inference_p95_wall_ms": 1.0530730000368749,
+    "decision_inference_mean_wall_ms": 0.5939089999742464,
+    "decision_inference_p95_wall_ms": 0.5939089999742464,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5338160159033498,
+        0.6405733815423389
+      ],
+      "log_target_eta": [
+        0.34013642277427825,
+        0.5761198244636859
+      ],
+      "log_peer_max_eta": [
+        0.5338160159033498,
+        0.6405733815423389
+      ],
+      "log_flow_gain": [
+        0.34321107834887166,
+        0.576101857881521
+      ],
+      "log_group_gain": [
+        0.0,
+        0.22463350257122394
+      ],
+      "log_remaining_mb": [
+        0.9042720068661989,
+        1.0875372239439647
+      ],
+      "log_group_remaining_mb": [
+        1.2548128504840719,
+        1.3750000692051527
+      ],
+      "group_byte_progress": [
+        0.03725999999999996,
+        0.06682500000000002
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.40082777744888215
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.5338160159033498,
+        0.6405733815423389
+      ],
+      "log_previous_target_eta": [
+        0.34013642277427825,
+        0.5761198244636859
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.0
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b1",
+    "adapter_policy": "joint_rule",
+    "budget": 1,
+    "trace_seed": 8403,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "80407b2de15198285086e0ef3fee609b1e19638951fe05a96d70eb373d1730c2",
+    "directory": "validation\\joint_rule_b1_trace8403",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2690.5001,
+    "p95_fct_us": 15666.866,
+    "p99_fct_us": 21375.538,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 18.47934125,
+    "p95_cct_ms": 21.375538,
+    "last_completion_ns": 2021375538,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 913792,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2805,
+    "cnp_ooo": 4,
+    "cnp_total": 2809,
+    "pfc_event_records": 124,
+    "simulation_wall_s": 2.8306037190000097,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 1,
+    "route_changes_applied": 1,
+    "opportunities": 1,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.293813238096434,
+    "inference_p95_wall_ms": 0.7008709999922758,
+    "decision_inference_mean_wall_ms": 0.7008709999922758,
+    "decision_inference_p95_wall_ms": 0.7008709999922758,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5800767814954155,
+        0.7266334448233438
+      ],
+      "log_target_eta": [
+        0.3477756955280489,
+        0.6740618722457646
+      ],
+      "log_peer_max_eta": [
+        0.5800767814954155,
+        0.7266334448233438
+      ],
+      "log_flow_gain": [
+        0.3524343532115894,
+        0.6512406639611076
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3408741131109718
+      ],
+      "log_remaining_mb": [
+        0.9142246176896897,
+        1.0973591532122235
+      ],
+      "log_group_remaining_mb": [
+        1.354791701771727,
+        1.4002066183107467
+      ],
+      "group_byte_progress": [
+        0.017861538461538484,
+        0.0637875
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.4731760346625327
+      ],
+      "old_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "target_eta_slope": [
+        0.0,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.5800767814954155,
+        0.7266334448233438
+      ],
+      "log_previous_target_eta": [
+        0.3477756955280489,
+        0.6740618722457646
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        1.1102230246251565e-16
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.17328679513997255
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8400,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "eb3a8d8eae7333cbd434e43e8c883fce1c69d87fb8bd695e5ab950546589b952",
+    "directory": "validation\\joint_rule_b2_trace8400",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2260.5651375,
+    "p95_fct_us": 13439.046,
+    "p99_fct_us": 25048.911,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 16.2676555,
+    "p95_cct_ms": 25.048911,
+    "last_completion_ns": 2025048911,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 771096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2502,
+    "cnp_ooo": 4,
+    "cnp_total": 2506,
+    "pfc_event_records": 104,
+    "simulation_wall_s": 2.7897850059999882,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 25,
+    "inference_mean_wall_ms": 0.2734673199893223,
+    "inference_p95_wall_ms": 0.606008000033853,
+    "decision_inference_mean_wall_ms": 0.5611375000000862,
+    "decision_inference_p95_wall_ms": 0.606008000033853,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.44927463110174454,
+        0.6450996578118052
+      ],
+      "log_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "log_peer_max_eta": [
+        0.4492000193311011,
+        0.6450996578118052
+      ],
+      "log_flow_gain": [
+        0.19717796835690463,
+        0.5817159903668845
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3590709514662012
+      ],
+      "log_remaining_mb": [
+        0.9052973262859965,
+        1.0919692497673599
+      ],
+      "log_group_remaining_mb": [
+        1.163980083224438,
+        1.3557370037026824
+      ],
+      "group_byte_progress": [
+        0.027449999999999974,
+        0.5263363636363636
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.4765204313355906
+      ],
+      "old_eta_slope": [
+        -0.17076410996244365,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22850804581808407,
+        0.22602619597255802
+      ],
+      "log_previous_old_eta": [
+        0.4869071678873194,
+        0.6450996578118052
+      ],
+      "log_previous_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.0896318181818182
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8401,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "4981874edfc3fb08909b7febcdc6ab5cb0f03eaa03a2996df47b6a3f18c9dc71",
+    "directory": "validation\\joint_rule_b2_trace8401",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2483.6006875,
+    "p95_fct_us": 14776.421,
+    "p99_fct_us": 20934.548,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.40848375,
+    "p95_cct_ms": 20.934548,
+    "last_completion_ns": 2021134547,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 807175,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2703,
+    "cnp_ooo": 0,
+    "cnp_total": 2703,
+    "pfc_event_records": 55,
+    "simulation_wall_s": 2.889582405999988,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.3656431904698279,
+    "inference_p95_wall_ms": 1.080892999993921,
+    "decision_inference_mean_wall_ms": 0.9227404999876399,
+    "decision_inference_p95_wall_ms": 1.080892999993921,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.43533574582850976,
+        0.7036221339261147
+      ],
+      "log_target_eta": [
+        0.24874959873147978,
+        0.6455491716408096
+      ],
+      "log_peer_max_eta": [
+        0.3818138960176329,
+        0.7036221339261147
+      ],
+      "log_flow_gain": [
+        0.22925261819962606,
+        0.6509611434648785
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4422727849317032
+      ],
+      "log_remaining_mb": [
+        0.7762475461226281,
+        1.0259416752002513
+      ],
+      "log_group_remaining_mb": [
+        1.076529260143383,
+        1.3772154705714328
+      ],
+      "group_byte_progress": [
+        0.039104999999999945,
+        0.6674909090909091
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.528955870512587
+      ],
+      "old_eta_slope": [
+        -0.5015375397757493,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22564124075390013,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.48832781613390597,
+        0.7036221339261147
+      ],
+      "log_previous_target_eta": [
+        0.28859057594315035,
+        0.6455491716408096
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.25
+      ],
+      "group_unfinished_member_fraction": [
+        0.75,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.09165454545454543
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8402,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "983591358e85c0a98781f3d3d8313a2da55ec9c65e552ae35efdfd17749adef9",
+    "directory": "validation\\joint_rule_b2_trace8402",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2542.2758625,
+    "p95_fct_us": 18447.821,
+    "p99_fct_us": 20956.361,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.3186995,
+    "p95_cct_ms": 20.956361,
+    "last_completion_ns": 2020956361,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 878394,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2483,
+    "cnp_ooo": 3,
+    "cnp_total": 2486,
+    "pfc_event_records": 138,
+    "simulation_wall_s": 3.1204177000000186,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.356762571424865,
+    "inference_p95_wall_ms": 0.7315159999734533,
+    "decision_inference_mean_wall_ms": 0.7149905000005674,
+    "decision_inference_p95_wall_ms": 0.7315159999734533,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.3619390698411602,
+        0.7475502510624458
+      ],
+      "log_target_eta": [
+        0.25447344928713556,
+        0.6970084575268899
+      ],
+      "log_peer_max_eta": [
+        0.2669076519870671,
+        0.7475502510624458
+      ],
+      "log_flow_gain": [
+        0.2276888600938695,
+        0.6548200469271523
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3875238670691164
+      ],
+      "log_remaining_mb": [
+        0.7848715592996718,
+        1.097191592884235
+      ],
+      "log_group_remaining_mb": [
+        0.98085940256085,
+        1.3968168462041672
+      ],
+      "group_byte_progress": [
+        0.026137500000000036,
+        0.75213
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5054144598800183
+      ],
+      "old_eta_slope": [
+        -0.17225968812885048,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21164297066085158,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.41361429153132434,
+        0.7475502510624458
+      ],
+      "log_previous_target_eta": [
+        0.34064381862482446,
+        0.6970084575268899
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.25
+      ],
+      "group_unfinished_member_fraction": [
+        0.75,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.1228499999999999
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8404,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "a06ed48bef544223d1177d4632c3dd4ff9268d8124a8db6b5980301f4716f80c",
+    "directory": "validation\\joint_rule_b2_trace8404",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2060.10375,
+    "p95_fct_us": 11203.738,
+    "p99_fct_us": 17432.144,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 13.92934125,
+    "p95_cct_ms": 17.432144,
+    "last_completion_ns": 2017432144,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 701096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2718,
+    "cnp_ooo": 4,
+    "cnp_total": 2722,
+    "pfc_event_records": 96,
+    "simulation_wall_s": 2.5121527530000094,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 17,
+    "inference_mean_wall_ms": 0.28314535293649146,
+    "inference_p95_wall_ms": 1.109568999993371,
+    "decision_inference_mean_wall_ms": 0.8435259999828304,
+    "decision_inference_p95_wall_ms": 1.109568999993371,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4263051769527041,
+        0.6419026072631034
+      ],
+      "log_target_eta": [
+        0.30308641349646814,
+        0.5754722126684007
+      ],
+      "log_peer_max_eta": [
+        0.2717496104013593,
+        0.6419026072631034
+      ],
+      "log_flow_gain": [
+        0.1760465069187905,
+        0.576353272609273
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4266992252715998
+      ],
+      "log_remaining_mb": [
+        0.8545709763464137,
+        1.025793037706195
+      ],
+      "log_group_remaining_mb": [
+        1.0039515694729044,
+        1.3562727441772948
+      ],
+      "group_byte_progress": [
+        0.033299999999999996,
+        0.6974
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5150561731669123
+      ],
+      "old_eta_slope": [
+        -0.3166608329623229,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21222129284271946,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.4860028010858456,
+        0.6419026072631034
+      ],
+      "log_previous_target_eta": [
+        0.33613360671791476,
+        0.5754722126684007
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.11729999999999996
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8403,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "80407b2de15198285086e0ef3fee609b1e19638951fe05a96d70eb373d1730c2",
+    "directory": "validation\\joint_rule_b2_trace8403",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2682.6628875,
+    "p95_fct_us": 15455.523,
+    "p99_fct_us": 21375.538,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 18.4161745,
+    "p95_cct_ms": 21.375538,
+    "last_completion_ns": 2021375538,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 913868,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2759,
+    "cnp_ooo": 9,
+    "cnp_total": 2768,
+    "pfc_event_records": 124,
+    "simulation_wall_s": 3.037605978999977,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.31727938095183983,
+    "inference_p95_wall_ms": 0.6862220000130037,
+    "decision_inference_mean_wall_ms": 0.6754505000117206,
+    "decision_inference_p95_wall_ms": 0.6862220000130037,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5093500134699559,
+        0.7266334448233438
+      ],
+      "log_target_eta": [
+        0.3477756955280489,
+        0.6740618722457646
+      ],
+      "log_peer_max_eta": [
+        0.3577356565304969,
+        0.7266334448233438
+      ],
+      "log_flow_gain": [
+        0.24143017283273166,
+        0.6512406639611076
+      ],
+      "log_group_gain": [
+        0.0,
+        0.43938688113946645
+      ],
+      "log_remaining_mb": [
+        0.9053107013495313,
+        1.0973591532122235
+      ],
+      "log_group_remaining_mb": [
+        1.1615780323298166,
+        1.4002066183107467
+      ],
+      "group_byte_progress": [
+        0.017861538461538484,
+        0.5700000000000001
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.47819307123775284
+      ],
+      "old_eta_slope": [
+        -0.17189794446156204,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.48607006251568546,
+        0.41987342137690914
+      ],
+      "log_previous_old_eta": [
+        0.5396659782423675,
+        0.7266334448233438
+      ],
+      "log_previous_target_eta": [
+        0.3477756955280489,
+        0.6941103228888178
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.0886125000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b2",
+    "adapter_policy": "joint_rule",
+    "budget": 2,
+    "trace_seed": 8405,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "5fcc73c906be39e319b5f8217d36c1793db93d6489c3ca2cddfc2e3e2545f952",
+    "directory": "validation\\joint_rule_b2_trace8405",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2218.0004625,
+    "p95_fct_us": 13270.096,
+    "p99_fct_us": 15326.577,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 12.89242275,
+    "p95_cct_ms": 15.326577,
+    "last_completion_ns": 2015526576,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 772850,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2958,
+    "cnp_ooo": 0,
+    "cnp_total": 2958,
+    "pfc_event_records": 82,
+    "simulation_wall_s": 2.6275016889999847,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 15,
+    "inference_mean_wall_ms": 0.3271250000011605,
+    "inference_p95_wall_ms": 1.1695540000005167,
+    "decision_inference_mean_wall_ms": 0.8634584999924755,
+    "decision_inference_p95_wall_ms": 1.1695540000005167,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_target_eta": [
+        0.2981318891602985,
+        0.5761198244636859
+      ],
+      "log_peer_max_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_flow_gain": [
+        0.18240352637915133,
+        0.576101857881521
+      ],
+      "log_group_gain": [
+        0.0,
+        0.22463350257122394
+      ],
+      "log_remaining_mb": [
+        0.7774548998979398,
+        1.0875372239439647
+      ],
+      "log_group_remaining_mb": [
+        1.1321802534561713,
+        1.3750000692051527
+      ],
+      "group_byte_progress": [
+        0.03725999999999996,
+        0.5540884615384616
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.5,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.40082777744888215
+      ],
+      "old_eta_slope": [
+        -0.3466635740838596,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22483700278596083,
+        0.23461479646127653
+      ],
+      "log_previous_old_eta": [
+        0.4761812483404815,
+        0.6405733815423389
+      ],
+      "log_previous_target_eta": [
+        0.2880793347748215,
+        0.5761198244636859
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.08968500000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8400,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "eb3a8d8eae7333cbd434e43e8c883fce1c69d87fb8bd695e5ab950546589b952",
+    "directory": "validation\\joint_rule_b6_trace8400",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2260.5651375,
+    "p95_fct_us": 13439.046,
+    "p99_fct_us": 25048.911,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 16.2676555,
+    "p95_cct_ms": 25.048911,
+    "last_completion_ns": 2025048911,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 771096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2502,
+    "cnp_ooo": 4,
+    "cnp_total": 2506,
+    "pfc_event_records": 104,
+    "simulation_wall_s": 2.7139945200000284,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 25,
+    "inference_mean_wall_ms": 0.2434785599893985,
+    "inference_p95_wall_ms": 0.6492910000019947,
+    "decision_inference_mean_wall_ms": 0.5857705000096303,
+    "decision_inference_p95_wall_ms": 0.6492910000019947,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.44927463110174454,
+        0.6450996578118052
+      ],
+      "log_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "log_peer_max_eta": [
+        0.4492000193311011,
+        0.6450996578118052
+      ],
+      "log_flow_gain": [
+        0.19717796835690463,
+        0.5817159903668845
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3590709514662012
+      ],
+      "log_remaining_mb": [
+        0.9052973262859965,
+        1.0919692497673599
+      ],
+      "log_group_remaining_mb": [
+        1.163980083224438,
+        1.3557370037026824
+      ],
+      "group_byte_progress": [
+        0.027449999999999974,
+        0.5263363636363636
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.8333333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.4765204313355906
+      ],
+      "old_eta_slope": [
+        -0.17076410996244365,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22850804581808407,
+        0.22602619597255802
+      ],
+      "log_previous_old_eta": [
+        0.4869071678873194,
+        0.6450996578118052
+      ],
+      "log_previous_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.0896318181818182
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8401,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "4981874edfc3fb08909b7febcdc6ab5cb0f03eaa03a2996df47b6a3f18c9dc71",
+    "directory": "validation\\joint_rule_b6_trace8401",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2483.6006875,
+    "p95_fct_us": 14776.421,
+    "p99_fct_us": 20934.548,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.40848375,
+    "p95_cct_ms": 20.934548,
+    "last_completion_ns": 2021134547,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 807175,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2703,
+    "cnp_ooo": 0,
+    "cnp_total": 2703,
+    "pfc_event_records": 55,
+    "simulation_wall_s": 2.7178124469999716,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.3128123333340227,
+    "inference_p95_wall_ms": 0.7427179999694999,
+    "decision_inference_mean_wall_ms": 0.7203219999780686,
+    "decision_inference_p95_wall_ms": 0.7427179999694999,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.43533574582850976,
+        0.7036221339261147
+      ],
+      "log_target_eta": [
+        0.24874959873147978,
+        0.6455491716408096
+      ],
+      "log_peer_max_eta": [
+        0.3818138960176329,
+        0.7036221339261147
+      ],
+      "log_flow_gain": [
+        0.22925261819962606,
+        0.6509611434648785
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4422727849317032
+      ],
+      "log_remaining_mb": [
+        0.7762475461226281,
+        1.0259416752002513
+      ],
+      "log_group_remaining_mb": [
+        1.076529260143383,
+        1.3772154705714328
+      ],
+      "group_byte_progress": [
+        0.039104999999999945,
+        0.6674909090909091
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.8333333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.528955870512587
+      ],
+      "old_eta_slope": [
+        -0.5015375397757493,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22564124075390013,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.48832781613390597,
+        0.7036221339261147
+      ],
+      "log_previous_target_eta": [
+        0.28859057594315035,
+        0.6455491716408096
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.25
+      ],
+      "group_unfinished_member_fraction": [
+        0.75,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.09165454545454543
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8402,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "983591358e85c0a98781f3d3d8313a2da55ec9c65e552ae35efdfd17749adef9",
+    "directory": "validation\\joint_rule_b6_trace8402",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2542.2758625,
+    "p95_fct_us": 18447.821,
+    "p99_fct_us": 20956.361,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.3186995,
+    "p95_cct_ms": 20.956361,
+    "last_completion_ns": 2020956361,
+    "source_tor_selected_path_changes": 3,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 878394,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2483,
+    "cnp_ooo": 3,
+    "cnp_total": 2486,
+    "pfc_event_records": 138,
+    "simulation_wall_s": 2.890746870999976,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 3,
+    "route_changes_applied": 3,
+    "opportunities": 3,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.3413156666684223,
+    "inference_p95_wall_ms": 0.7190910000076656,
+    "decision_inference_mean_wall_ms": 0.562042666653421,
+    "decision_inference_p95_wall_ms": 0.7190910000076656,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.3619390698411602,
+        0.7475502510624458
+      ],
+      "log_target_eta": [
+        0.25447344928713556,
+        0.6970084575268899
+      ],
+      "log_peer_max_eta": [
+        0.2669076519870671,
+        0.7475502510624458
+      ],
+      "log_flow_gain": [
+        0.2276888600938695,
+        0.6548200469271523
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3875238670691164
+      ],
+      "log_remaining_mb": [
+        0.7848715592996718,
+        1.097191592884235
+      ],
+      "log_group_remaining_mb": [
+        0.98085940256085,
+        1.3968168462041672
+      ],
+      "group_byte_progress": [
+        0.026137500000000036,
+        0.7536333333333334
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.6666666666666666,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5054144598800183
+      ],
+      "old_eta_slope": [
+        -0.17225968812885048,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21164297066085158,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.41361429153132434,
+        0.7475502510624458
+      ],
+      "log_previous_target_eta": [
+        0.3282910930307914,
+        0.6970084575268899
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.5
+      ],
+      "group_unfinished_member_fraction": [
+        0.5,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.1228499999999999
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.6561671480407884
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.0625,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8404,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "a06ed48bef544223d1177d4632c3dd4ff9268d8124a8db6b5980301f4716f80c",
+    "directory": "validation\\joint_rule_b6_trace8404",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2060.10375,
+    "p95_fct_us": 11203.738,
+    "p99_fct_us": 17432.144,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 13.92934125,
+    "p95_cct_ms": 17.432144,
+    "last_completion_ns": 2017432144,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 701096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2718,
+    "cnp_ooo": 4,
+    "cnp_total": 2722,
+    "pfc_event_records": 96,
+    "simulation_wall_s": 2.3499357570000257,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 17,
+    "inference_mean_wall_ms": 0.29674058822592997,
+    "inference_p95_wall_ms": 1.1111389999882704,
+    "decision_inference_mean_wall_ms": 0.8316734999880282,
+    "decision_inference_p95_wall_ms": 1.1111389999882704,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4263051769527041,
+        0.6419026072631034
+      ],
+      "log_target_eta": [
+        0.30308641349646814,
+        0.5754722126684007
+      ],
+      "log_peer_max_eta": [
+        0.2717496104013593,
+        0.6419026072631034
+      ],
+      "log_flow_gain": [
+        0.1760465069187905,
+        0.576353272609273
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4266992252715998
+      ],
+      "log_remaining_mb": [
+        0.8545709763464137,
+        1.025793037706195
+      ],
+      "log_group_remaining_mb": [
+        1.0039515694729044,
+        1.3562727441772948
+      ],
+      "group_byte_progress": [
+        0.033299999999999996,
+        0.6974
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.8333333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5150561731669123
+      ],
+      "old_eta_slope": [
+        -0.3166608329623229,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21222129284271946,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.4860028010858456,
+        0.6419026072631034
+      ],
+      "log_previous_target_eta": [
+        0.33613360671791476,
+        0.5754722126684007
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.11729999999999996
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8403,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "80407b2de15198285086e0ef3fee609b1e19638951fe05a96d70eb373d1730c2",
+    "directory": "validation\\joint_rule_b6_trace8403",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2682.6628875,
+    "p95_fct_us": 15455.523,
+    "p99_fct_us": 21375.538,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 18.4161745,
+    "p95_cct_ms": 21.375538,
+    "last_completion_ns": 2021375538,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 913868,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2759,
+    "cnp_ooo": 9,
+    "cnp_total": 2768,
+    "pfc_event_records": 124,
+    "simulation_wall_s": 2.8672639249999747,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.3075220476299971,
+    "inference_p95_wall_ms": 0.7120219999592337,
+    "decision_inference_mean_wall_ms": 0.6693619999680323,
+    "decision_inference_p95_wall_ms": 0.7120219999592337,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5093500134699559,
+        0.7266334448233438
+      ],
+      "log_target_eta": [
+        0.3477756955280489,
+        0.6740618722457646
+      ],
+      "log_peer_max_eta": [
+        0.3577356565304969,
+        0.7266334448233438
+      ],
+      "log_flow_gain": [
+        0.24143017283273166,
+        0.6512406639611076
+      ],
+      "log_group_gain": [
+        0.0,
+        0.43938688113946645
+      ],
+      "log_remaining_mb": [
+        0.9053107013495313,
+        1.0973591532122235
+      ],
+      "log_group_remaining_mb": [
+        1.1615780323298166,
+        1.4002066183107467
+      ],
+      "group_byte_progress": [
+        0.017861538461538484,
+        0.5700000000000001
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.8333333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.47819307123775284
+      ],
+      "old_eta_slope": [
+        -0.17189794446156204,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.48607006251568546,
+        0.41987342137690914
+      ],
+      "log_previous_old_eta": [
+        0.5396659782423675,
+        0.7266334448233438
+      ],
+      "log_previous_target_eta": [
+        0.3477756955280489,
+        0.6941103228888178
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.0886125000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b6",
+    "adapter_policy": "joint_rule",
+    "budget": 6,
+    "trace_seed": 8405,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "5fcc73c906be39e319b5f8217d36c1793db93d6489c3ca2cddfc2e3e2545f952",
+    "directory": "validation\\joint_rule_b6_trace8405",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2218.0004625,
+    "p95_fct_us": 13270.096,
+    "p99_fct_us": 15326.577,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 12.89242275,
+    "p95_cct_ms": 15.326577,
+    "last_completion_ns": 2015526576,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 772850,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2958,
+    "cnp_ooo": 0,
+    "cnp_total": 2958,
+    "pfc_event_records": 82,
+    "simulation_wall_s": 2.475532880000003,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 15,
+    "inference_mean_wall_ms": 0.3303349333426316,
+    "inference_p95_wall_ms": 1.0651690000145209,
+    "decision_inference_mean_wall_ms": 0.8078330000103051,
+    "decision_inference_p95_wall_ms": 1.0651690000145209,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_target_eta": [
+        0.2981318891602985,
+        0.5761198244636859
+      ],
+      "log_peer_max_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_flow_gain": [
+        0.18240352637915133,
+        0.576101857881521
+      ],
+      "log_group_gain": [
+        0.0,
+        0.22463350257122394
+      ],
+      "log_remaining_mb": [
+        0.7774548998979398,
+        1.0875372239439647
+      ],
+      "log_group_remaining_mb": [
+        1.1321802534561713,
+        1.3750000692051527
+      ],
+      "group_byte_progress": [
+        0.03725999999999996,
+        0.5540884615384616
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.8333333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.40082777744888215
+      ],
+      "old_eta_slope": [
+        -0.3466635740838596,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22483700278596083,
+        0.23461479646127653
+      ],
+      "log_previous_old_eta": [
+        0.4761812483404815,
+        0.6405733815423389
+      ],
+      "log_previous_target_eta": [
+        0.2880793347748215,
+        0.5761198244636859
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.08968500000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8400,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "eb3a8d8eae7333cbd434e43e8c883fce1c69d87fb8bd695e5ab950546589b952",
+    "directory": "validation\\joint_rule_b24_trace8400",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2260.5651375,
+    "p95_fct_us": 13439.046,
+    "p99_fct_us": 25048.911,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 16.2676555,
+    "p95_cct_ms": 25.048911,
+    "last_completion_ns": 2025048911,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 771096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2502,
+    "cnp_ooo": 4,
+    "cnp_total": 2506,
+    "pfc_event_records": 104,
+    "simulation_wall_s": 2.5866474439999934,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 25,
+    "inference_mean_wall_ms": 0.25070932000062385,
+    "inference_p95_wall_ms": 1.0012640000240935,
+    "decision_inference_mean_wall_ms": 0.7525370000109888,
+    "decision_inference_p95_wall_ms": 1.0012640000240935,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.44927463110174454,
+        0.6450996578118052
+      ],
+      "log_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "log_peer_max_eta": [
+        0.4492000193311011,
+        0.6450996578118052
+      ],
+      "log_flow_gain": [
+        0.19717796835690463,
+        0.5817159903668845
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3590709514662012
+      ],
+      "log_remaining_mb": [
+        0.9052973262859965,
+        1.0919692497673599
+      ],
+      "log_group_remaining_mb": [
+        1.163980083224438,
+        1.3557370037026824
+      ],
+      "group_byte_progress": [
+        0.027449999999999974,
+        0.5263363636363636
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9583333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.4765204313355906
+      ],
+      "old_eta_slope": [
+        -0.17076410996244365,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22850804581808407,
+        0.22602619597255802
+      ],
+      "log_previous_old_eta": [
+        0.4869071678873194,
+        0.6450996578118052
+      ],
+      "log_previous_target_eta": [
+        0.34092014656207603,
+        0.5744433839992059
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.0896318181818182
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8401,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "4981874edfc3fb08909b7febcdc6ab5cb0f03eaa03a2996df47b6a3f18c9dc71",
+    "directory": "validation\\joint_rule_b24_trace8401",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2483.6006875,
+    "p95_fct_us": 14776.421,
+    "p99_fct_us": 20934.548,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.40848375,
+    "p95_cct_ms": 20.934548,
+    "last_completion_ns": 2021134547,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 807175,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2703,
+    "cnp_ooo": 0,
+    "cnp_total": 2703,
+    "pfc_event_records": 55,
+    "simulation_wall_s": 2.571968743999946,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.2962845714261589,
+    "inference_p95_wall_ms": 0.7801759999779279,
+    "decision_inference_mean_wall_ms": 0.6763654999986102,
+    "decision_inference_p95_wall_ms": 0.7801759999779279,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.43533574582850976,
+        0.7036221339261147
+      ],
+      "log_target_eta": [
+        0.24874959873147978,
+        0.6455491716408096
+      ],
+      "log_peer_max_eta": [
+        0.3818138960176329,
+        0.7036221339261147
+      ],
+      "log_flow_gain": [
+        0.22925261819962606,
+        0.6509611434648785
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4422727849317032
+      ],
+      "log_remaining_mb": [
+        0.7762475461226281,
+        1.0259416752002513
+      ],
+      "log_group_remaining_mb": [
+        1.076529260143383,
+        1.3772154705714328
+      ],
+      "group_byte_progress": [
+        0.039104999999999945,
+        0.6674909090909091
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9583333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.528955870512587
+      ],
+      "old_eta_slope": [
+        -0.5015375397757493,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22564124075390013,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.48832781613390597,
+        0.7036221339261147
+      ],
+      "log_previous_target_eta": [
+        0.28859057594315035,
+        0.6455491716408096
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.25
+      ],
+      "group_unfinished_member_fraction": [
+        0.75,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.09165454545454543
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8402,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "983591358e85c0a98781f3d3d8313a2da55ec9c65e552ae35efdfd17749adef9",
+    "directory": "validation\\joint_rule_b24_trace8402",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2542.2758625,
+    "p95_fct_us": 18447.821,
+    "p99_fct_us": 20956.361,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 17.3186995,
+    "p95_cct_ms": 20.956361,
+    "last_completion_ns": 2020956361,
+    "source_tor_selected_path_changes": 3,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 878394,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2483,
+    "cnp_ooo": 3,
+    "cnp_total": 2486,
+    "pfc_event_records": 138,
+    "simulation_wall_s": 2.7911536519999913,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 3,
+    "route_changes_applied": 3,
+    "opportunities": 3,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.3065432857197049,
+    "inference_p95_wall_ms": 0.7468949999633878,
+    "decision_inference_mean_wall_ms": 0.5995950000018032,
+    "decision_inference_p95_wall_ms": 0.7468949999633878,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.3619390698411602,
+        0.7475502510624458
+      ],
+      "log_target_eta": [
+        0.25447344928713556,
+        0.6970084575268899
+      ],
+      "log_peer_max_eta": [
+        0.2669076519870671,
+        0.7475502510624458
+      ],
+      "log_flow_gain": [
+        0.2276888600938695,
+        0.6548200469271523
+      ],
+      "log_group_gain": [
+        0.0,
+        0.3875238670691164
+      ],
+      "log_remaining_mb": [
+        0.7848715592996718,
+        1.097191592884235
+      ],
+      "log_group_remaining_mb": [
+        0.98085940256085,
+        1.3968168462041672
+      ],
+      "group_byte_progress": [
+        0.026137500000000036,
+        0.7536333333333334
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9166666666666666,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5054144598800183
+      ],
+      "old_eta_slope": [
+        -0.17225968812885048,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21164297066085158,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.41361429153132434,
+        0.7475502510624458
+      ],
+      "log_previous_target_eta": [
+        0.3282910930307914,
+        0.6970084575268899
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.5
+      ],
+      "group_unfinished_member_fraction": [
+        0.5,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.1228499999999999
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.6561671480407884
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.0625,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8404,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "a06ed48bef544223d1177d4632c3dd4ff9268d8124a8db6b5980301f4716f80c",
+    "directory": "validation\\joint_rule_b24_trace8404",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2060.10375,
+    "p95_fct_us": 11203.738,
+    "p99_fct_us": 17432.144,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 13.92934125,
+    "p95_cct_ms": 17.432144,
+    "last_completion_ns": 2017432144,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 701096,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2718,
+    "cnp_ooo": 4,
+    "cnp_total": 2722,
+    "pfc_event_records": 96,
+    "simulation_wall_s": 2.622900260999984,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 17,
+    "inference_mean_wall_ms": 0.34876900000359884,
+    "inference_p95_wall_ms": 1.8005199999606702,
+    "decision_inference_mean_wall_ms": 1.2426594999794816,
+    "decision_inference_p95_wall_ms": 1.8005199999606702,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4263051769527041,
+        0.6419026072631034
+      ],
+      "log_target_eta": [
+        0.30308641349646814,
+        0.5754722126684007
+      ],
+      "log_peer_max_eta": [
+        0.2717496104013593,
+        0.6419026072631034
+      ],
+      "log_flow_gain": [
+        0.1760465069187905,
+        0.576353272609273
+      ],
+      "log_group_gain": [
+        0.0,
+        0.4266992252715998
+      ],
+      "log_remaining_mb": [
+        0.8545709763464137,
+        1.025793037706195
+      ],
+      "log_group_remaining_mb": [
+        1.0039515694729044,
+        1.3562727441772948
+      ],
+      "group_byte_progress": [
+        0.033299999999999996,
+        0.6974
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9583333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.5150561731669123
+      ],
+      "old_eta_slope": [
+        -0.3166608329623229,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.21222129284271946,
+        0.0
+      ],
+      "log_previous_old_eta": [
+        0.4860028010858456,
+        0.6419026072631034
+      ],
+      "log_previous_target_eta": [
+        0.33613360671791476,
+        0.5754722126684007
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        -1.1102230246251565e-16,
+        0.11729999999999996
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8403,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "80407b2de15198285086e0ef3fee609b1e19638951fe05a96d70eb373d1730c2",
+    "directory": "validation\\joint_rule_b24_trace8403",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2682.6628875,
+    "p95_fct_us": 15455.523,
+    "p99_fct_us": 21375.538,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 18.4161745,
+    "p95_cct_ms": 21.375538,
+    "last_completion_ns": 2021375538,
+    "source_tor_selected_path_changes": 2,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 913868,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2759,
+    "cnp_ooo": 9,
+    "cnp_total": 2768,
+    "pfc_event_records": 124,
+    "simulation_wall_s": 3.146605055000009,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 2,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 21,
+    "inference_mean_wall_ms": 0.36443404762362014,
+    "inference_p95_wall_ms": 1.0146930000018983,
+    "decision_inference_mean_wall_ms": 0.9158505000073092,
+    "decision_inference_p95_wall_ms": 1.0146930000018983,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.5093500134699559,
+        0.7266334448233438
+      ],
+      "log_target_eta": [
+        0.3477756955280489,
+        0.6740618722457646
+      ],
+      "log_peer_max_eta": [
+        0.3577356565304969,
+        0.7266334448233438
+      ],
+      "log_flow_gain": [
+        0.24143017283273166,
+        0.6512406639611076
+      ],
+      "log_group_gain": [
+        0.0,
+        0.43938688113946645
+      ],
+      "log_remaining_mb": [
+        0.9053107013495313,
+        1.0973591532122235
+      ],
+      "log_group_remaining_mb": [
+        1.1615780323298166,
+        1.4002066183107467
+      ],
+      "group_byte_progress": [
+        0.017861538461538484,
+        0.5700000000000001
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9583333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.47819307123775284
+      ],
+      "old_eta_slope": [
+        -0.17189794446156204,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.48607006251568546,
+        0.41987342137690914
+      ],
+      "log_previous_old_eta": [
+        0.5396659782423675,
+        0.7266334448233438
+      ],
+      "log_previous_target_eta": [
+        0.3477756955280489,
+        0.6941103228888178
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.0886125000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  {
+    "policy": "joint_rule_b24",
+    "adapter_policy": "joint_rule",
+    "budget": 24,
+    "trace_seed": 8405,
+    "training_seed": null,
+    "model_sha256": "ae2ac7d22eab05850f566f2028e4a5933f473d07b158d0deee926fe33c9b7351",
+    "trace_sha256": "5fcc73c906be39e319b5f8217d36c1793db93d6489c3ca2cddfc2e3e2545f952",
+    "directory": "validation\\joint_rule_b24_trace8405",
+    "completed": 80,
+    "unfinished": 0,
+    "mean_fct_us": 2218.0004625,
+    "p95_fct_us": 13270.096,
+    "p99_fct_us": 15326.577,
+    "coflows": 4,
+    "completed_coflows": 4,
+    "unfinished_coflows": 0,
+    "mean_cct_ms": 12.89242275,
+    "p95_cct_ms": 15.326577,
+    "last_completion_ns": 2015526576,
+    "source_tor_selected_path_changes": 1,
+    "source_tor_distinct_flows": 80,
+    "remaining_cnp_ecn": 0,
+    "remaining_cnp_ooo": 0,
+    "remaining_cnp_total": 0,
+    "dropped_sw_ingress": 0,
+    "dropped_sw_egress": 0,
+    "payload_size_bytes": 9000,
+    "device_mtu_bytes": 9048,
+    "mmu_cell_bytes": 9048,
+    "max_serialized_packet_bytes": 9048,
+    "packet_transmit_device_events": 772850,
+    "prolet_flowlet_timeouts": 0,
+    "cnp_ecn": 2958,
+    "cnp_ooo": 0,
+    "cnp_total": 2958,
+    "pfc_event_records": 82,
+    "simulation_wall_s": 2.6453182810000158,
+    "returncode": 0,
+    "status": "completed",
+    "proposals_submitted": 2,
+    "route_changes_applied": 1,
+    "opportunities": 2,
+    "keep_decisions": 0,
+    "observation_count": 15,
+    "inference_mean_wall_ms": 0.4071545333431459,
+    "inference_p95_wall_ms": 1.6645299999709096,
+    "decision_inference_mean_wall_ms": 1.2536589999854186,
+    "decision_inference_p95_wall_ms": 1.6645299999709096,
+    "feature_ranges": {
+      "log_old_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_target_eta": [
+        0.2981318891602985,
+        0.5761198244636859
+      ],
+      "log_peer_max_eta": [
+        0.4110815442870802,
+        0.6405733815423389
+      ],
+      "log_flow_gain": [
+        0.18240352637915133,
+        0.576101857881521
+      ],
+      "log_group_gain": [
+        0.0,
+        0.22463350257122394
+      ],
+      "log_remaining_mb": [
+        0.7774548998979398,
+        1.0875372239439647
+      ],
+      "log_group_remaining_mb": [
+        1.1321802534561713,
+        1.3750000692051527
+      ],
+      "group_byte_progress": [
+        0.03725999999999996,
+        0.5540884615384616
+      ],
+      "is_group": [
+        1.0,
+        1.0
+      ],
+      "budget_fraction": [
+        0.9583333333333334,
+        1.0
+      ],
+      "is_keep": [
+        0.0,
+        1.0
+      ],
+      "log_rule_priority": [
+        0.0,
+        0.40082777744888215
+      ],
+      "old_eta_slope": [
+        -0.3466635740838596,
+        0.0
+      ],
+      "target_eta_slope": [
+        -0.22483700278596083,
+        0.23461479646127653
+      ],
+      "log_previous_old_eta": [
+        0.4761812483404815,
+        0.6405733815423389
+      ],
+      "log_previous_target_eta": [
+        0.2880793347748215,
+        0.5761198244636859
+      ],
+      "group_completed_member_fraction": [
+        0.0,
+        0.0
+      ],
+      "group_unfinished_member_fraction": [
+        1.0,
+        1.0
+      ],
+      "group_progress_delta": [
+        0.0,
+        0.08968500000000001
+      ],
+      "log_group_age_quanta": [
+        0.14694666622551752,
+        0.5198603854199626
+      ],
+      "move_age_fraction": [
+        1.0,
+        1.0
+      ],
+      "is_group_tail": [
+        0.0,
+        1.0
+      ],
+      "telemetry_age_fraction": [
+        0.0,
+        0.0
+      ],
+      "active_group_fraction": [
+        0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  }
+]

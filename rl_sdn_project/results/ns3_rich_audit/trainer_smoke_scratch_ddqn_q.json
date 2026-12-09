@@ -1,0 +1,73 @@
+{
+  "directory": "/home/sktgan/coflow-prolet-repro/ns3-rich-training-smoke-v2/scratch_ddqn_seed7/episode006_stationary_d6_l1_seed7615",
+  "policy": "rich_ddqn",
+  "scenario": "stationary",
+  "seed": 7615,
+  "passed": true,
+  "telemetry": {
+    "observations": 62,
+    "actual_observation_lag_ns": [
+      1000000
+    ],
+    "counts": {
+      "flow_samples": 978,
+      "wire_differs_from_next_seq": 978,
+      "unique_port_samples": 1808,
+      "nonzero_queue_port_samples": 128,
+      "nonzero_pfc_port_samples": 0,
+      "next_seq_rewinds": 0
+    },
+    "maxima": {
+      "tx_wire_bytes": 124600008,
+      "dcqcn_alpha": 1,
+      "queue_bytes": 588120,
+      "tx_dequeued_bytes": 579489989,
+      "pfc_rx_pause": 0,
+      "host_ecn_cumulative": 657
+    },
+    "scope": "Port samples are deduplicated per (node,port,sample); wire bytes include headers/retransmits; CNP is host receiver scope."
+  },
+  "observations_replayed": 62,
+  "candidates_rebuilt": 346,
+  "max_feature_error": 0.0,
+  "max_q_error": 0.0,
+  "independent_numpy_model": true,
+  "epsilon": 0.04999999999999999,
+  "post_apply_candidates": 4,
+  "requests": 9,
+  "actuation_reason_counts": {
+    "applied": 2,
+    "flow_done": 7
+  },
+  "actual_apply_delays_ns": [
+    6000000
+  ],
+  "prediction_verification": {
+    "selected_move_forecasts": 9,
+    "received_future_flow_measurements": 2,
+    "received_future_queue_measurements": 7,
+    "missing_reasons": {
+      "measured": 2,
+      "qp_absent_in_future_sample": 7
+    },
+    "remaining_mae_bytes": 8473500.0,
+    "target_queue_mae_bytes": 19388.571428571428,
+    "scope": "Conditioned on selected MOVE requests; missing QP and end-of-run forecasts are not silently given zero error."
+  },
+  "topology_sha256": "0dddc4f3ae673139b895ff2f875befe82b234cc48e325bd8a164d9cddedc12e2",
+  "topology_structure_sha256": "ca3bc439c8590bbab60883e743c42f9b6d218bc2df35574fe520a06cf8daa62b",
+  "physical_bandwidth_bps": 100000000000,
+  "trace_sha256": "3114edaf0c90a2195804af40110e2ed928be42d96c5001e1e1ccdef5ae3686b4",
+  "model_sha256": "5713f8753e1803303d74f3af676472c67915100087ebed09f903fb0cb5ea8fd3",
+  "python_source_sha256": {
+    "ns3_rich_episode.py": "6f31401e9ebcca80cf610f872321dd0d206d63ecaa99f64c3af9dc511d568281",
+    "ns3_rich_patch.py": "dd7f05f5de2224fd2ea57f61665d8966887f56b68695847f2aab7747204413dd",
+    "ns3_rich_observer.inc": "58ce9ce2d477769c95d198c05a48e18798100de9f5ea3d4d6a4114818c35c2e3",
+    "ns3_rich_controller.py": "288b1913f815aa7c5e8a6d85083365666a585b1742f79d6620f0d6134e95c953",
+    "ns3_rich_policy.py": "8c44ba4116918bbc7c0b3e59d42d7a4c0723338ebe206515923336360c254288",
+    "joint_policy.py": "256d0cebb28e8accff4f8c7064c86d68de66c98e0d59fcb00e4612706137e833",
+    "ns3_joint_adapter.py": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae",
+    "prolet_smoke.py": "9e8abef571e53bc7fba462b3a2d5d34af50ebaf9ddb3051e0fce47f23510887a"
+  },
+  "verifier_sha256": "7688abbc27937c184512f0956c578c016342e171ce95ff233695cc4d03824fc5"
+}

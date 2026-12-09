@@ -1,0 +1,49 @@
+{
+  "budget": 2,
+  "objective": [
+    0,
+    0,
+    16.038796208333334,
+    2
+  ],
+  "candidates": [
+    {
+      "budget": 1,
+      "objective": [
+        0,
+        0,
+        16.051224541666667,
+        1
+      ]
+    },
+    {
+      "budget": 2,
+      "objective": [
+        0,
+        0,
+        16.038796208333334,
+        2
+      ]
+    },
+    {
+      "budget": 6,
+      "objective": [
+        0,
+        0,
+        16.038796208333334,
+        6
+      ]
+    },
+    {
+      "budget": 24,
+      "objective": [
+        0,
+        0,
+        16.038796208333334,
+        24
+      ]
+    }
+  ],
+  "selection_split": "validation only",
+  "frozen_before_test": true
+}

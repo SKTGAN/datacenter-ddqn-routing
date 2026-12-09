@@ -1,0 +1,87 @@
+{
+  "stage": "preflight only; no real episode verification claimed",
+  "hand_arithmetic": {
+    "fixture_sha256": "1f1300b7e18e114902d2aadf3cfb9683ac1cbb3b43f42fcdeb8b99b58237f415",
+    "arithmetic_cases": [
+      {
+        "name": "actual_port_wire_counter",
+        "value": 32000000000.0
+      },
+      {
+        "name": "unique_acked_bytes_rate",
+        "value": 16000000000.0
+      },
+      {
+        "name": "valid_unchanged_counter",
+        "value": 0.0
+      },
+      {
+        "name": "observation_age_plus_actuation_delay",
+        "value": 14000000.0
+      },
+      {
+        "name": "fresh_observation_actuation_only",
+        "value": 18000000.0
+      },
+      {
+        "name": "drained_flow_clamps_at_zero",
+        "value": 0.0
+      },
+      {
+        "name": "zero_observed_delivery_rate",
+        "value": 30000000.0
+      }
+    ],
+    "missing_zero_dt_and_reset_return_none": 4,
+    "invalid_prediction_inputs_rejected": 3
+  },
+  "group_externality": {
+    "actor_gain_ms": 2.0,
+    "total_group_gain_ms": -2.0000000000000018,
+    "queue_not_added_twice_eta_ms": [
+      2.0,
+      3.0
+    ],
+    "incast_eta_ms_before_after": [
+      10.0,
+      10.0
+    ],
+    "unavailable_surrogate_ms": 200.0
+  },
+  "incremental_counterfactual": {
+    "random_networks": 120,
+    "moves_checked": 1054,
+    "zero_remaining_moves": 149,
+    "shared_host_flow_cases": 503,
+    "missing_route_networks": 12,
+    "maximum_eta_difference_seconds": 2.220446049250313e-16,
+    "cached_baseline_unchanged": true
+  },
+  "keep_and_prediction": {
+    "keep_features_checked": 56,
+    "predicted_flow_candidates": 2,
+    "prediction_bytes": 14000000.0,
+    "observed_queue_bytes": 2000000.0,
+    "application_remaining_bytes": 30000000.0
+  },
+  "prediction_coverage": {
+    "trailing_predictions_reported": 1,
+    "apply_due_ns": 16000000,
+    "missing_reason": "no_sample_at_or_after_apply_due"
+  },
+  "network_and_bc": {
+    "feature_dimension": 56,
+    "parameter_count": 15617,
+    "max_forward_error": 0.0,
+    "bc_parameter_coordinates_checked": 41,
+    "max_bc_gradient_abs_error": 1.0106042391822001e-10,
+    "keep_tie_preferred": true
+  },
+  "source_sha256": {
+    "ns3_rich_controller.py": "288b1913f815aa7c5e8a6d85083365666a585b1742f79d6620f0d6134e95c953",
+    "ns3_rich_policy.py": "8c44ba4116918bbc7c0b3e59d42d7a4c0723338ebe206515923336360c254288",
+    "ns3_rich_learning.py": "9fb1a8c4ceaf577172cf51a9d38b76b5ee94b10f579bc860f1213614bc547a6d"
+  },
+  "passed": true,
+  "verifier_sha256": "b98f7904c2d2bba8f37a2b79701b5c40d835a0ed19e52c55c7c964a47921941d"
+}

@@ -1,0 +1,14 @@
+{
+  "rule": {
+    "name": "threshold_0.6",
+    "budget": 24,
+    "cooldown": 3,
+    "threshold": 0.6
+  },
+  "deployment_variant": "history_no_prior",
+  "deployment_training_seed": 7,
+  "deployment_checkpoint": "models/history_no_prior_seed7.json",
+  "validation_best_variant": "small_prior",
+  "selection_data": "validation only",
+  "frozen_before_test": true
+}

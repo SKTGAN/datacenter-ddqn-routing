@@ -1,0 +1,483 @@
+diff --git a/scratch/network-load-balance.cc b/scratch/network-load-balance.cc
+index 2e42055d721666a8405891935ce3f42ad80e746e..e0455d90ea550b98c47c4f901eec1a8409e9ddb3 100644
+--- a/scratch/network-load-balance.cc
++++ b/scratch/network-load-balance.cc
+@@ -29,6 +29,8 @@
+ 
+ #include <fstream>
+ #include <iostream>
++#include <sstream>
++#include "ns3/flow-id-num-tag.h"
+ #include <unordered_map>
+ 
+ #include "ns3/applications-module.h"
+@@ -210,6 +212,182 @@ struct FlowInput {
+ };
+ FlowInput flow_input = {0};  // global variable
+ uint32_t flow_num;
++// Measurement-only rich bridge. Sampled telemetry is delayed as an immutable
++// snapshot; command pending state and execution validation use delivery time.
++uint64_t jointPeriodNs=1000000, jointDelayNs=6000000, richTelemetryDelayNs=0;
++uint32_t jointPending=0, jointMaxPacketBytes=0;
++uint64_t jointPacketEvents=0;
++uint32_t richPendingFid=0, richPendingOldPort=0, richPendingPort=0;
++uint64_t richPendingSubmitNs=0;
++struct RichWireStats { uint64_t bytes=0, packets=0; };
++struct RichCnpStats { uint64_t ecn=0, ooo=0, total=0; };
++struct RichPfcStats { uint64_t pause=0, resume=0; };
++std::map<uint32_t,uint32_t> richFlowSources;
++std::map<uint32_t,RichWireStats> richFlowWire;
++std::map<uint32_t,RichCnpStats> richHostCnp;
++std::map<std::pair<uint32_t,uint32_t>,RichPfcStats> richPortPfc;
++
++void RichTrackPacket(uint32_t nodeId,Ptr<const Packet> packet) {
++    jointMaxPacketBytes=std::max(jointMaxPacketBytes,packet->GetSize());
++    ++jointPacketEvents;
++    NS_ASSERT_MSG(packet->GetSize()<=std::max(1500u,packet_payload_size+48),
++                  "Serialized packet exceeds configured QBB device MTU");
++    FlowIDNUMTag tag;
++    if (n.Get(nodeId)->GetNodeType()==0 && packet->PeekPacketTag(tag)) {
++        auto source=richFlowSources.find(tag.GetId());
++        if (source!=richFlowSources.end() && source->second==nodeId) {
++            // Tags identify the application's original source; ACKs originate
++            // at the destination and therefore are not counted as data TX.
++            auto &counter=richFlowWire[tag.GetId()];
++            counter.bytes+=packet->GetSize(); ++counter.packets;
++        }
++    }
++}
++
++Ptr<Node> JointLeaf(uint32_t host) { return nbr2if[n.Get(host)].begin()->first; }
++
++void RichWritePort(std::ostream &out,Ptr<Node> from,Ptr<Node> to) {
++    auto edge=nbr2if[from].find(to);
++    NS_ASSERT_MSG(edge!=nbr2if[from].end(),"Path edge absent");
++    auto info=edge->second;
++    auto sw=DynamicCast<SwitchNode>(from);
++    auto dev=DynamicCast<QbbNetDevice>(from->GetDevice(info.idx));
++    auto pfc=richPortPfc[std::make_pair(from->GetId(),info.idx)];
++    out << "{\"node\":" << from->GetId() << ",\"port\":" << info.idx
++        << ",\"peer\":" << to->GetId() << ",\"bandwidth_bps\":" << info.bw
++        << ",\"up\":" << (info.up?"true":"false")
++        << ",\"queue_bytes\":" << dev->GetQueue()->GetNBytesTotal()
++        << ",\"tx_dequeued_bytes\":" << sw->GetTxBytesOutDev(info.idx)
++        << ",\"pfc_rx_pause\":" << pfc.pause << ",\"pfc_rx_resume\":" << pfc.resume << "}";
++}
++
++void RichApply(uint32_t fid,uint32_t expectedPort,uint32_t port,uint64_t submitNs) {
++    jointPending=0;
++    bool applied=false;
++    std::string reason="flow_done";
++    for (uint32_t i=0;i<n.GetN();++i) {
++        if (n.Get(i)->GetNodeType()!=0) continue;
++        auto driver=n.Get(i)->GetObject<RdmaDriver>();
++        for (auto &kv:driver->m_rdma->m_qpMap) {
++            auto q=kv.second;
++            if (q->m_flow_id!=fid || q->snd_una>=q->m_size) continue;
++            auto source=JointLeaf(i),destination=JointLeaf(Settings::ip_to_node_id(q->dip));
++            auto leaf=DynamicCast<SwitchNode>(source);
++            auto available=leaf->JointCandidates(q->dip.Get());
++            if (available.empty()) { reason="no_route"; continue; }
++            uint32_t current=leaf->JointPort(q->sip.Get(),q->dip.Get(),q->sport,q->dport);
++            if (current!=expectedPort) { reason="old_route_changed"; continue; }
++            bool found=false,live=false;
++            for (auto &nb:nbr2if[source]) {
++                if (nb.second.idx!=port || nb.first->GetNodeType()==0) continue;
++                found=true;
++                auto down=nbr2if[nb.first].find(destination);
++                live=nb.second.up && down!=nbr2if[nb.first].end() && down->second.up;
++            }
++            if (!found) { reason="no_route"; continue; }
++            if (!live) { reason="path_down"; continue; }
++            if (std::find(available.begin(),available.end(),port)==available.end()) { reason="no_route"; continue; }
++            applied=leaf->JointSetPort(q->sip.Get(),q->dip.Get(),q->sport,q->dport,port);
++            reason=applied?"applied":"path_down";
++        }
++    }
++    std::cout << "JOINT_APPLY {\"time_ns\":" << Simulator::Now().GetNanoSeconds()
++        << ",\"submit_time_ns\":" << submitNs << ",\"fid\":" << fid
++        << ",\"expected_port\":" << expectedPort << ",\"port\":" << port
++        << ",\"applied\":" << (applied?"true":"false") << ",\"reason\":\"" << reason << "\"}" << std::endl;
++}
++
++void RichDeliver(uint64_t sampleNs,std::string body) {
++    std::cout << "JOINT_OBS {\"schema\":\"ns3-rich-observation-v1\",\"time_ns\":" << Simulator::Now().GetNanoSeconds()
++        << ",\"sample_time_ns\":" << sampleNs << ",\"pending\":" << jointPending
++        << ",\"pending_scope\":\"delivery_time_command_state\"," << body << "}" << std::endl;
++    long fid=-1,oldPort=-1,port=-1;
++    if (!(std::cin >> fid >> oldPort >> port)) {
++        std::cerr << "JOINT_ERROR rich controller disconnected; simulation invalid" << std::endl;
++        std::exit(3);
++    }
++    if (fid>=0 && port>=0 && !jointPending) {
++        jointPending=1; richPendingFid=fid; richPendingOldPort=oldPort; richPendingPort=port;
++        richPendingSubmitNs=Simulator::Now().GetNanoSeconds();
++        Simulator::Schedule(NanoSeconds(jointDelayNs),&RichApply,(uint32_t)fid,(uint32_t)oldPort,
++                            (uint32_t)port,richPendingSubmitNs);
++    }
++}
++
++void RichSample() {
++    uint64_t sampleNs=Simulator::Now().GetNanoSeconds();
++    std::ostringstream out;
++    out.precision(17);
++    out << "\"flows\":[";
++    bool first=true;
++    for (uint32_t i=0;i<n.GetN();++i) {
++        if (n.Get(i)->GetNodeType()!=0) continue;
++        auto driver=n.Get(i)->GetObject<RdmaDriver>();
++        for (auto &kv:driver->m_rdma->m_qpMap) {
++            auto q=kv.second;
++            if (q->snd_una>=q->m_size) continue;
++            uint32_t dst=Settings::ip_to_node_id(q->dip);
++            auto source=JointLeaf(i),destination=JointLeaf(dst);
++            auto leaf=DynamicCast<SwitchNode>(source);
++            uint32_t last=leaf->RichLastSelectedPort(q->sip.Get(),q->dip.Get(),q->sport,q->dport);
++            uint32_t configured=leaf->RichEffectivePort(q->sip.Get(),q->dip.Get(),q->sport,q->dport);
++            uint32_t shown=(lb_mode==10 && last!=(uint32_t)-1)?last:configured;
++            auto wire=richFlowWire[q->m_flow_id];
++            if (!first) out << ","; first=false;
++            out << "{\"fid\":" << q->m_flow_id << ",\"src\":" << i << ",\"dst\":" << dst
++                << ",\"src_leaf\":" << source->GetId() << ",\"dst_leaf\":" << destination->GetId()
++                << ",\"size\":" << q->m_size << ",\"acked\":" << q->snd_una
++                << ",\"sent\":" << q->snd_nxt << ",\"next_seq\":" << q->snd_nxt
++                << ",\"payload_generated_bytes\":" << q->stat.txTotalBytes
++                << ",\"payload_generated_packets\":" << q->stat.txTotalPkts
++                << ",\"tx_wire_bytes\":" << wire.bytes << ",\"tx_wire_packets\":" << wire.packets
++                << ",\"qp_rate_bps\":" << q->m_rate.GetBitRate()
++                << ",\"dcqcn_target_rate_bps\":" << q->mlx.m_targetRate.GetBitRate()
++                << ",\"dcqcn_alpha\":" << q->mlx.m_alpha
++                << ",\"start_ns\":" << q->startTime.GetNanoSeconds()
++                << ",\"port\":" << shown << ",\"last_data_port\":" << last
++                << ",\"port_semantics\":\"" << (lb_mode==10?"last_selected_data_port":"configured_data_port")
++                << "\",\"paths\":[";
++            bool firstPath=true;
++            for (int port:leaf->JointCandidates(q->dip.Get())) {
++                for (auto &nb:nbr2if[source]) {
++                    if ((int)nb.second.idx!=port || !nb.second.up || nb.first->GetNodeType()==0) continue;
++                    auto down=nbr2if[nb.first].find(destination);
++                    if (down==nbr2if[nb.first].end() || !down->second.up) continue;
++                    if (!firstPath) out << ","; firstPath=false;
++                    out << "{\"port\":" << port << ",\"spine\":" << nb.first->GetId()
++                        << ",\"bps\":" << std::min(nb.second.bw,down->second.bw) << ",\"upstream\":";
++                    RichWritePort(out,source,nb.first); out << ",\"downstream\":";
++                    RichWritePort(out,nb.first,destination); out << "}";
++                }
++            }
++            out << "]}";
++        }
++    }
++    out << "],\"host_cnp\":[";
++    first=true;
++    for (uint32_t i=0;i<n.GetN();++i) {
++        if (n.Get(i)->GetNodeType()!=0) continue;
++        auto hw=n.Get(i)->GetObject<RdmaDriver>()->m_rdma;
++        auto total=richHostCnp[i];
++        if (!first) out << ","; first=false;
++        out << "{\"host\":" << i << ",\"scope\":\"host_receiver\",\"ecn_cumulative\":" << total.ecn+hw->cnp_by_ecn
++            << ",\"ooo_cumulative\":" << total.ooo+hw->cnp_by_ooo << ",\"total_cumulative\":" << total.total+hw->cnp_total << "}";
++    }
++    out << "]";
++    Simulator::Schedule(NanoSeconds(richTelemetryDelayNs),&RichDeliver,sampleNs,out.str());
++    Simulator::Schedule(NanoSeconds(jointPeriodNs),&RichSample);
++}
++
++void RichFinish() {
++    if (!jointPending) return;
++    std::cout << "JOINT_APPLY {\"time_ns\":" << Simulator::Now().GetNanoSeconds()
++        << ",\"submit_time_ns\":" << richPendingSubmitNs << ",\"fid\":" << richPendingFid
++        << ",\"expected_port\":" << richPendingOldPort << ",\"port\":" << richPendingPort
++        << ",\"applied\":false,\"reason\":\"simulation_stopped\"}" << std::endl;
++    jointPending=0;
++}
++
+ 
+ /**
+  * Read flow input from file "flowf"
+@@ -247,6 +425,7 @@ void ScheduleFlowInputs(FILE *infile) {
+         dport = dportNumber[dst];
+         dportNumber[dst] = dportNumber[dst] + 1;
+ 
++        richFlowSources[flow_input.idx]=src;
+         target_len = flow_input.maxPacketCount;  // this is actually not packet-count, but bytes
+         if (target_len == 0) {
+             target_len = 1;
+@@ -293,6 +472,10 @@ void ScheduleFlowInputs(FILE *infile) {
+             has_win ? (global_t == 1 ? maxBdp : pairBdp[n.Get(src)][n.Get(dst)]) : 0,
+             global_t == 1 ? maxRtt : pairRtt[n.Get(src)][n.Get(dst)]);
+         clientHelper.SetAttribute("StatFlowID", IntegerValue(flow_input.idx));
++        std::cout << "RICH_FLOW_START {\"fid\":" << flow_input.idx
++            << ",\"time_ns\":" << Simulator::Now().GetNanoSeconds()
++            << ",\"src\":" << src << ",\"dst\":" << dst << ",\"bytes\":" << target_len
++            << ",\"sport\":" << sport << ",\"dport\":" << dport << "}" << std::endl;
+ 
+         ApplicationContainer appCon = clientHelper.Install(n.Get(src));  // SRC
+         appCon.Start(Seconds(Time(0)));
+@@ -321,6 +504,8 @@ void cnp_freq_monitoring(FILE *fout, Ptr<RdmaHw> rdmahw) {
+                 rdmahw->m_node->GetId(), rdmahw->cnp_by_ecn, rdmahw->cnp_by_ooo, rdmahw->cnp_total);
+         fflush(fout);
+ 
++        auto &richCnp=richHostCnp[rdmahw->m_node->GetId()];
++        richCnp.ecn+=rdmahw->cnp_by_ecn; richCnp.ooo+=rdmahw->cnp_by_ooo; richCnp.total+=rdmahw->cnp_total;
+         // initialize
+         rdmahw->cnp_by_ecn = 0;
+         rdmahw->cnp_by_ooo = 0;
+@@ -525,6 +710,8 @@ void qp_finish(FILE *fout, Ptr<RdmaQueuePair> q) {
+  * @brief PFC event logging
+  */
+ void get_pfc(FILE *fout, Ptr<QbbNetDevice> dev, uint32_t type) {
++    auto &richPfc=richPortPfc[std::make_pair(dev->GetNode()->GetId(),dev->GetIfIndex())];
++    if (type) ++richPfc.pause; else ++richPfc.resume;
+     // time, nodeID, nodeType, Interface's Idx, 0:resume, 1:pause
+     fprintf(fout, "%lu %u %u %u %u\n", Simulator::Now().GetTimeStep(), dev->GetNode()->GetId(),
+             dev->GetNode()->GetNodeType(), dev->GetIfIndex(), type);
+@@ -1248,6 +1435,12 @@ int main(int argc, char *argv[]) {
+     /**
+      * @brief INT header setup
+      */
++    const char* richProletLower=std::getenv("PROLET_TIMEOUT_LB_NS");
++    if (richProletLower) {
++        uint64_t lowerNs=std::strtoull(richProletLower,0,10);
++        NS_ASSERT_MSG(lowerNs>0,"ProLet lower bound must be positive");
++        prolet_flowletTimeoutLB=NanoSeconds(lowerNs);
++    }
+     IntHop::multi = int_multi;
+     // IntHeader::mode
+     if (cc_mode == 7)  // timely, use ts
+@@ -1272,6 +1465,7 @@ int main(int argc, char *argv[]) {
+     Settings::switch_num = switch_num;
+     Settings::lb_mode = lb_mode;
+     Settings::packet_payload = packet_payload_size;
++    SwitchMmu::MTU=packet_payload_size+48;
+     // Settings::MTU = packet_payload_size + 48;  // for simplicity
+     /*------------------------------------*/
+ 
+@@ -1327,6 +1521,7 @@ int main(int argc, char *argv[]) {
+     std::vector<std::pair<uint32_t, uint32_t>> link_pairs;  // src, dst link pairs
+     assert(topology_file.find("UB") == std::string::npos);
+     QbbHelper qbb;
++    qbb.SetDeviceAttribute("Mtu",UintegerValue(std::max(1500u,packet_payload_size+48)));
+     for (uint32_t i = 0; i < link_num; i++) {
+         uint32_t src, dst;
+         std::string data_rate, link_delay;
+@@ -1366,6 +1561,8 @@ int main(int argc, char *argv[]) {
+         // QbbHelper::Install() method creates QbbNetDevice instances for all links, regardless of whether they connect to hosts or switches
+         // For clos basd topo, hosts have only one QbbNetDevice while switches can have many.
+         NetDeviceContainer d = qbb.Install(snode, dnode);
++        d.Get(0)->TraceConnectWithoutContext("PhyTxBegin",MakeBoundCallback(&RichTrackPacket,snode->GetId()));
++        d.Get(1)->TraceConnectWithoutContext("PhyTxBegin",MakeBoundCallback(&RichTrackPacket,dnode->GetId()));
+         if (snode->GetNodeType() == 0) {
+             Ptr<Ipv4> ipv4 = snode->GetObject<Ipv4>();
+             ipv4->AddInterface(d.Get(0));
+@@ -1514,6 +1711,22 @@ int main(int argc, char *argv[]) {
+         assert(false);
+     }
+ 
++    // Author's tabulated BDP assumes 1000-byte payload. Compute the same
++    // topology-based bound before hardware setup when packetization changes.
++    { // Rich experiments derive BDP for every physical link-rate/payload setting.
++        CalculateRoutes(n);
++        irn_bdp_lookup=0;
++        for (uint32_t i=0;i<node_num;++i) {
++            if (n.Get(i)->GetNodeType()!=0) continue;
++            for (uint32_t j=i+1;j<node_num;++j) {
++                if (n.Get(j)->GetNodeType()!=0) continue;
++                uint64_t rtt=2*pairDelay[n.Get(i)][n.Get(j)]+pairTxDelay[n.Get(i)][n.Get(j)];
++                uint64_t bdp=rtt*pairBw[n.Get(i)][n.Get(j)]/1000000000/8;
++                irn_bdp_lookup=std::max(irn_bdp_lookup,(uint32_t)bdp);
++            }
++        }
++        nextHop.clear();
++    }
+     // rdmaHw config
+     for (uint32_t i = 0; i < node_num; i++) {
+         if (n.Get(i)->GetNodeType() == 0) {  // is server
+@@ -1981,7 +2194,39 @@ int main(int argc, char *argv[]) {
+     Simulator::Schedule(Seconds(flowgen_start_time),
+                         &stop_simulation_middle);  // check every 100us
+     Simulator::Stop(Seconds(flowgen_stop_time + 10.0));
++    const char* horizon=std::getenv("RICH_HORIZON_NS");
++    if (horizon) Simulator::Stop(NanoSeconds(std::strtoull(horizon,0,10)));
++    const char* period=std::getenv("RICH_PERIOD_NS");
++    const char* delay=std::getenv("RICH_CONTROL_DELAY_NS");
++    const char* telemetry=std::getenv("RICH_TELEMETRY_DELAY_NS");
++    jointPeriodNs=period?std::strtoull(period,0,10):1000000;
++    jointDelayNs=delay?std::strtoull(delay,0,10):6000000;
++    richTelemetryDelayNs=telemetry?std::strtoull(telemetry,0,10):0;
++    Simulator::Schedule(Seconds(flowgen_start_time)+NanoSeconds(jointPeriodNs), &RichSample);
+     Simulator::Run();
++    RichFinish();
++    uint64_t selectedChanges=0,selectedFlows=0,remainingEcn=0,remainingOoo=0,remainingCnp=0;
++    for (uint32_t i=0;i<n.GetN();++i) {
++        if (n.Get(i)->GetNodeType()!=0) {
++            auto sw=DynamicCast<SwitchNode>(n.Get(i));
++            selectedChanges+=sw->m_jointPathChanges; selectedFlows+=sw->m_jointFlowSelections;
++        } else {
++            auto hw=n.Get(i)->GetObject<RdmaDriver>()->m_rdma;
++            remainingEcn+=hw->cnp_by_ecn; remainingOoo+=hw->cnp_by_ooo; remainingCnp+=hw->cnp_total;
++        }
++    }
++    std::cout << "\nJOINT_METRICS {\"source_tor_selected_path_changes\":" << selectedChanges
++        << ",\"source_tor_distinct_flows\":" << selectedFlows
++        << ",\"remaining_cnp_ecn\":" << remainingEcn << ",\"remaining_cnp_ooo\":" << remainingOoo
++        << ",\"remaining_cnp_total\":" << remainingCnp
++        << ",\"dropped_sw_ingress\":" << Settings::dropped_pkt_sw_ingress
++        << ",\"dropped_sw_egress\":" << Settings::dropped_pkt_sw_egress
++        << ",\"payload_size_bytes\":" << packet_payload_size
++        << ",\"device_mtu_bytes\":" << std::max(1500u,packet_payload_size+48)
++        << ",\"mmu_cell_bytes\":" << SwitchMmu::MTU
++        << ",\"max_serialized_packet_bytes\":" << jointMaxPacketBytes
++        << ",\"packet_transmit_device_events\":" << jointPacketEvents
++        << ",\"prolet_flowlet_timeouts\":" << ProLetRouting::nFlowletTimeout << "}" << std::endl;
+ 
+     /*-----------------------------------------------------------------------------*/
+     /*----- we don't need below. Just we can enforce to close this simulation. -----*/
+diff --git a/src/point-to-point/model/switch-mmu.cc b/src/point-to-point/model/switch-mmu.cc
+index 6409365c8f7a21334f8b851370c61fe04c79d491..9045960ba5ab704222d426ee8d3b843c8b137610 100644
+--- a/src/point-to-point/model/switch-mmu.cc
++++ b/src/point-to-point/model/switch-mmu.cc
+@@ -17,6 +17,7 @@
+ 
+ NS_LOG_COMPONENT_DEFINE("SwitchMmu");
+ namespace ns3 {
++unsigned SwitchMmu::MTU=1048;
+ TypeId SwitchMmu::GetTypeId(void) {
+     static TypeId tid =
+         TypeId("ns3::SwitchMmu")
+diff --git a/src/point-to-point/model/switch-mmu.h b/src/point-to-point/model/switch-mmu.h
+index bdddeedcf766f087e71586cb02d2ed3ab859195c..ce62262c0fe49e26ea27347038d9d73d0193a61b 100644
+--- a/src/point-to-point/model/switch-mmu.h
++++ b/src/point-to-point/model/switch-mmu.h
+@@ -22,7 +22,7 @@ class SwitchMmu : public Object {
+    public:
+     static const unsigned qCnt = 8;    // Number of queues/priorities used
+     static const unsigned pCnt = 128;  // port 0 is not used so + 1	// Number of ports used
+-    static const unsigned MTU = 1048;  // 1000 + headers
++    static unsigned MTU;  // 1000 + headers
+ 
+     static TypeId GetTypeId(void);
+ 
+diff --git a/src/point-to-point/model/switch-node.cc b/src/point-to-point/model/switch-node.cc
+index e4d81e70886c32caa025e9198b368241a304eaa8..fb7da20260dda172a90bf517c69c16fa7a47a97f 100644
+--- a/src/point-to-point/model/switch-node.cc
++++ b/src/point-to-point/model/switch-node.cc
+@@ -90,6 +90,55 @@ uint32_t SwitchNode::DoLbFlowECMP(Ptr<const Packet> p, const CustomHeader& ch,
+     return nexthops[idx];
+ }
+ 
++uint32_t SwitchNode::RichEffectivePort(uint32_t sip,uint32_t dip,uint16_t sport,uint16_t dport) const {
++    auto table=m_rtTable.find(dip);
++    if (table==m_rtTable.end() || table->second.empty()) return (uint32_t)-1;
++    const auto &ports=table->second;
++    auto selected=m_jointPorts.find(std::make_tuple(sip,dip,sport,dport));
++    if (selected!=m_jointPorts.end() && std::find(ports.begin(),ports.end(),selected->second)!=ports.end())
++        return selected->second;
++    union { uint8_t bytes[12]; uint32_t words[3]; } buf;
++    buf.words[0]=sip; buf.words[1]=dip; buf.words[2]=sport|((uint32_t)dport<<16);
++    return ports[EcmpHash(buf.bytes,12,m_ecmpSeed)%ports.size()];
++}
++uint32_t SwitchNode::RichLastSelectedPort(uint32_t sip,uint32_t dip,uint16_t sport,uint16_t dport) {
++    auto entry=m_jointLastSelected.find(std::make_tuple(sip,dip,sport,dport));
++    return entry==m_jointLastSelected.end()?(uint32_t)-1:entry->second;
++}
++void SwitchNode::JointRecordOutput(const CustomHeader &ch,uint32_t port) {
++    if (!m_isToR || !m_isToR_hostIP.count(ch.sip) || ch.l3Prot!=0x11) return;
++    auto key=std::make_tuple(ch.sip,ch.dip,ch.udp.sport,ch.udp.dport);
++    auto it=m_jointLastSelected.find(key);
++    if (it==m_jointLastSelected.end()) ++m_jointFlowSelections;
++    else if (it->second!=port) ++m_jointPathChanges;
++    m_jointLastSelected[key]=port;
++}
++std::vector<int> SwitchNode::JointCandidates(uint32_t dip) {
++    auto entry=m_rtTable.find(dip);
++    return entry==m_rtTable.end()?std::vector<int>():entry->second;
++}
++uint32_t SwitchNode::JointPort(uint32_t sip, uint32_t dip, uint16_t sport, uint16_t dport) {
++    const auto ports = JointCandidates(dip);
++    if (ports.empty()) return (uint32_t)-1;
++    auto key = std::make_tuple(sip,dip,sport,dport);
++    auto it = m_jointPorts.find(key);
++    if (it != m_jointPorts.end() && std::find(ports.begin(),ports.end(),it->second)!=ports.end())
++        return it->second;
++    union { uint8_t bytes[12]; uint32_t words[3]; } buf;
++    buf.words[0]=sip; buf.words[1]=dip; buf.words[2]=sport|((uint32_t)dport<<16);
++    uint32_t port=ports[EcmpHash(buf.bytes,12,m_ecmpSeed)%ports.size()];
++    // Cache only explicit controller overrides, so HOLD reproduces author ECMP
++    // including its re-hashing when the live route set changes after failure.
++    if (it!=m_jointPorts.end()) m_jointPorts.erase(it);
++    return port;
++}
++bool SwitchNode::JointSetPort(uint32_t sip,uint32_t dip,uint16_t sport,uint16_t dport,uint32_t port) {
++    auto ports = JointCandidates(dip);
++    if (std::find(ports.begin(),ports.end(),port)==ports.end()) return false;
++    if (port>=m_devices.size() || !m_devices[port]->IsLinkUp()) return false;
++    m_jointPorts[std::make_tuple(sip,dip,sport,dport)]=port;
++    return true;
++}
+ /*-----------------CONGA-----------------*/
+ uint32_t SwitchNode::DoLbConga(Ptr<Packet> p, CustomHeader& ch, const std::vector<int>& nexthops) {
+     return DoLbFlowECMP(p, ch, nexthops);  // flow ECMP (dummy)
+@@ -238,6 +287,7 @@ void SwitchNode::SendToDev(Ptr<Packet> p, CustomHeader& ch) {
+ void SwitchNode::SendToDevContinue(Ptr<Packet> p, CustomHeader& ch) {
+     int idx = GetOutDev(p, ch);
+     if (idx >= 0) {
++        JointRecordOutput(ch,idx);
+         NS_ASSERT_MSG(m_devices[idx]->IsLinkUp(),
+                       "The routing table look up should return link that is up");
+ 
+@@ -281,6 +331,11 @@ int SwitchNode::GetOutDev(Ptr<Packet> p, CustomHeader& ch) {
+         return DoLbFlowECMP(p, ch, nexthops);     // ECMP routing path decision (4-tuple)
+     }
+ 
++    if (Settings::lb_mode == 11) {
++        if (m_isToR && m_isToR_hostIP.count(ch.sip) && ch.l3Prot == 0x11)
++            return JointPort(ch.sip,ch.dip,ch.udp.sport,ch.udp.dport);
++        return DoLbFlowECMP(p,ch,nexthops);
++    }
+     switch (Settings::lb_mode) {
+         case 2:
+             return DoLbDrill(p, ch, nexthops);
+@@ -302,6 +357,7 @@ int SwitchNode::GetOutDev(Ptr<Packet> p, CustomHeader& ch) {
+  * The (possible) callback point when conweave dequeues packets from buffer
+  */
+ void SwitchNode::DoSwitchSend(Ptr<Packet> p, CustomHeader& ch, uint32_t outDev, uint32_t qIndex) {
++    JointRecordOutput(ch,outDev);
+     // admission control
+     FlowIdTag t;
+     p->PeekPacketTag(t);
+diff --git a/src/point-to-point/model/switch-node.h b/src/point-to-point/model/switch-node.h
+index ac8d38d50f660559cc03336d32b16c8206f27210..9fdb69a5443fb9a774f832e6c0c7bab77676229b 100644
+--- a/src/point-to-point/model/switch-node.h
++++ b/src/point-to-point/model/switch-node.h
+@@ -5,6 +5,8 @@
+ 
+ #include <unordered_map>
+ #include <unordered_set>
++#include <tuple>
++#include <map>
+ 
+ #include "qbb-net-device.h"
+ #include "switch-mmu.h"
+@@ -22,6 +24,8 @@ class SwitchNode : public Node {
+     static const unsigned qCnt = 8;    // Number of queues/priorities used
+     static const unsigned pCnt = 128;  // port 0 is not used so + 1	// Number of ports used
+     uint32_t m_ecmpSeed;
++    std::map<std::tuple<uint32_t,uint32_t,uint16_t,uint16_t>,uint32_t> m_jointPorts;
++    std::map<std::tuple<uint32_t,uint32_t,uint16_t,uint16_t>,uint32_t> m_jointLastSelected;
+     std::unordered_map<uint32_t, std::vector<int> >
+         m_rtTable;  // map from ip address (u32) to possible ECMP port (index of dev)
+ 
+@@ -73,6 +77,13 @@ class SwitchNode : public Node {
+     static TypeId GetTypeId(void);
+     SwitchNode();
+     void SetEcmpSeed(uint32_t seed);
++    uint32_t JointPort(uint32_t sip, uint32_t dip, uint16_t sport, uint16_t dport);
++    bool JointSetPort(uint32_t sip, uint32_t dip, uint16_t sport, uint16_t dport, uint32_t port);
++    std::vector<int> JointCandidates(uint32_t dip);
++    void JointRecordOutput(const CustomHeader &ch, uint32_t port);
++    uint32_t RichLastSelectedPort(uint32_t sip,uint32_t dip,uint16_t sport,uint16_t dport);
++    uint32_t RichEffectivePort(uint32_t sip,uint32_t dip,uint16_t sport,uint16_t dport) const;
++    uint64_t m_jointPathChanges=0, m_jointFlowSelections=0;
+     void AddTableEntry(Ipv4Address& dstAddr, uint32_t intf_idx);
+     void ClearTable();
+     bool SwitchReceiveFromDevice(Ptr<NetDevice> device, Ptr<Packet> packet, CustomHeader& ch);

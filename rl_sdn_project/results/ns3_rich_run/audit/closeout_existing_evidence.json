@@ -1,0 +1,531 @@
+{
+  "scope": "User-requested closeout; no new simulations or additional evaluation performed",
+  "completed_training": {
+    "rl_models": 6,
+    "episodes": 1440,
+    "updates": 11520,
+    "real_transitions": 31844,
+    "teacher_episodes": 120,
+    "teacher_menus": 6480,
+    "bc_models": 3,
+    "bc_updates_total": 6000
+  },
+  "completed_validation": {
+    "runs": 240,
+    "distinct_fixed_cases": 8,
+    "model_seed_count": 6,
+    "checkpoints_per_model": 5
+  },
+  "validation_only_aggregates": [
+    {
+      "family": "scratch_ddqn",
+      "episode": 0,
+      "mean_capped_cct_ms": 50.9852544375,
+      "seed_values_ms": [
+        50.9852544375,
+        50.9852544375,
+        50.9852544375
+      ],
+      "unfinished_groups": 0,
+      "requests": 0
+    },
+    {
+      "family": "scratch_ddqn",
+      "episode": 60,
+      "mean_capped_cct_ms": 50.38183108333333,
+      "seed_values_ms": [
+        50.74902125,
+        50.555048265625004,
+        49.841423734375
+      ],
+      "unfinished_groups": 0,
+      "requests": 234
+    },
+    {
+      "family": "scratch_ddqn",
+      "episode": 120,
+      "mean_capped_cct_ms": 49.38007505729166,
+      "seed_values_ms": [
+        49.393863703125,
+        49.062229843749996,
+        49.684131625
+      ],
+      "unfinished_groups": 0,
+      "requests": 271
+    },
+    {
+      "family": "scratch_ddqn",
+      "episode": 180,
+      "mean_capped_cct_ms": 48.60104413020834,
+      "seed_values_ms": [
+        48.344363796875,
+        48.167971359375,
+        49.290797234375
+      ],
+      "unfinished_groups": 0,
+      "requests": 286
+    },
+    {
+      "family": "scratch_ddqn",
+      "episode": 240,
+      "mean_capped_cct_ms": 50.038896130208336,
+      "seed_values_ms": [
+        49.973069921875,
+        50.158295,
+        49.985323468749996
+      ],
+      "unfinished_groups": 0,
+      "requests": 319
+    },
+    {
+      "family": "bc_ddqn",
+      "episode": 0,
+      "mean_capped_cct_ms": 47.486426119791666,
+      "seed_values_ms": [
+        47.194299390625,
+        47.95351509375,
+        47.311463875
+      ],
+      "unfinished_groups": 0,
+      "requests": 101
+    },
+    {
+      "family": "bc_ddqn",
+      "episode": 60,
+      "mean_capped_cct_ms": 47.7390949375,
+      "seed_values_ms": [
+        47.79727875,
+        47.640472843750004,
+        47.779533218750004
+      ],
+      "unfinished_groups": 0,
+      "requests": 314
+    },
+    {
+      "family": "bc_ddqn",
+      "episode": 120,
+      "mean_capped_cct_ms": 48.47660335416667,
+      "seed_values_ms": [
+        48.651991796875,
+        48.76513053125,
+        48.012687734375
+      ],
+      "unfinished_groups": 0,
+      "requests": 305
+    },
+    {
+      "family": "bc_ddqn",
+      "episode": 180,
+      "mean_capped_cct_ms": 48.67271218229167,
+      "seed_values_ms": [
+        48.77874721875,
+        48.631275671875,
+        48.60811365625
+      ],
+      "unfinished_groups": 0,
+      "requests": 313
+    },
+    {
+      "family": "bc_ddqn",
+      "episode": 240,
+      "mean_capped_cct_ms": 48.70665313020833,
+      "seed_values_ms": [
+        49.44726521875,
+        49.130991875,
+        47.541702296875
+      ],
+      "unfinished_groups": 0,
+      "requests": 307
+    }
+  ],
+  "validation_only_per_seed": [
+    {
+      "family": "scratch_ddqn",
+      "seed": 7,
+      "episode": 0,
+      "mean_capped_cct_ms": 50.9852544375,
+      "unfinished_groups": 0,
+      "requests": 0
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 7,
+      "episode": 60,
+      "mean_capped_cct_ms": 50.74902125,
+      "unfinished_groups": 0,
+      "requests": 77
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 7,
+      "episode": 120,
+      "mean_capped_cct_ms": 49.393863703125,
+      "unfinished_groups": 0,
+      "requests": 89
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 7,
+      "episode": 180,
+      "mean_capped_cct_ms": 48.344363796875,
+      "unfinished_groups": 0,
+      "requests": 88
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 7,
+      "episode": 240,
+      "mean_capped_cct_ms": 49.973069921875,
+      "unfinished_groups": 0,
+      "requests": 105
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 13,
+      "episode": 0,
+      "mean_capped_cct_ms": 50.9852544375,
+      "unfinished_groups": 0,
+      "requests": 0
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 13,
+      "episode": 60,
+      "mean_capped_cct_ms": 50.555048265625004,
+      "unfinished_groups": 0,
+      "requests": 82
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 13,
+      "episode": 120,
+      "mean_capped_cct_ms": 49.062229843749996,
+      "unfinished_groups": 0,
+      "requests": 95
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 13,
+      "episode": 180,
+      "mean_capped_cct_ms": 48.167971359375,
+      "unfinished_groups": 0,
+      "requests": 100
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 13,
+      "episode": 240,
+      "mean_capped_cct_ms": 50.158295,
+      "unfinished_groups": 0,
+      "requests": 107
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 29,
+      "episode": 0,
+      "mean_capped_cct_ms": 50.9852544375,
+      "unfinished_groups": 0,
+      "requests": 0
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 29,
+      "episode": 60,
+      "mean_capped_cct_ms": 49.841423734375,
+      "unfinished_groups": 0,
+      "requests": 75
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 29,
+      "episode": 120,
+      "mean_capped_cct_ms": 49.684131625,
+      "unfinished_groups": 0,
+      "requests": 87
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 29,
+      "episode": 180,
+      "mean_capped_cct_ms": 49.290797234375,
+      "unfinished_groups": 0,
+      "requests": 98
+    },
+    {
+      "family": "scratch_ddqn",
+      "seed": 29,
+      "episode": 240,
+      "mean_capped_cct_ms": 49.985323468749996,
+      "unfinished_groups": 0,
+      "requests": 107
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 7,
+      "episode": 0,
+      "mean_capped_cct_ms": 47.194299390625,
+      "unfinished_groups": 0,
+      "requests": 33
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 7,
+      "episode": 60,
+      "mean_capped_cct_ms": 47.79727875,
+      "unfinished_groups": 0,
+      "requests": 106
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 7,
+      "episode": 120,
+      "mean_capped_cct_ms": 48.651991796875,
+      "unfinished_groups": 0,
+      "requests": 110
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 7,
+      "episode": 180,
+      "mean_capped_cct_ms": 48.77874721875,
+      "unfinished_groups": 0,
+      "requests": 105
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 7,
+      "episode": 240,
+      "mean_capped_cct_ms": 49.44726521875,
+      "unfinished_groups": 0,
+      "requests": 101
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 13,
+      "episode": 0,
+      "mean_capped_cct_ms": 47.95351509375,
+      "unfinished_groups": 0,
+      "requests": 33
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 13,
+      "episode": 60,
+      "mean_capped_cct_ms": 47.640472843750004,
+      "unfinished_groups": 0,
+      "requests": 108
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 13,
+      "episode": 120,
+      "mean_capped_cct_ms": 48.76513053125,
+      "unfinished_groups": 0,
+      "requests": 97
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 13,
+      "episode": 180,
+      "mean_capped_cct_ms": 48.631275671875,
+      "unfinished_groups": 0,
+      "requests": 99
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 13,
+      "episode": 240,
+      "mean_capped_cct_ms": 49.130991875,
+      "unfinished_groups": 0,
+      "requests": 103
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 29,
+      "episode": 0,
+      "mean_capped_cct_ms": 47.311463875,
+      "unfinished_groups": 0,
+      "requests": 35
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 29,
+      "episode": 60,
+      "mean_capped_cct_ms": 47.779533218750004,
+      "unfinished_groups": 0,
+      "requests": 100
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 29,
+      "episode": 120,
+      "mean_capped_cct_ms": 48.012687734375,
+      "unfinished_groups": 0,
+      "requests": 98
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 29,
+      "episode": 180,
+      "mean_capped_cct_ms": 48.60811365625,
+      "unfinished_groups": 0,
+      "requests": 109
+    },
+    {
+      "family": "bc_ddqn",
+      "seed": 29,
+      "episode": 240,
+      "mean_capped_cct_ms": 47.541702296875,
+      "unfinished_groups": 0,
+      "requests": 103
+    }
+  ],
+  "secondary_selection": {
+    "plan_exists": true,
+    "mechanically_reproduced": true,
+    "choices": [
+      {
+        "family": "scratch_ddqn",
+        "seed": 7,
+        "selected_epoch": 180,
+        "only_bc_no_rl": false
+      },
+      {
+        "family": "scratch_ddqn",
+        "seed": 13,
+        "selected_epoch": 180,
+        "only_bc_no_rl": false
+      },
+      {
+        "family": "scratch_ddqn",
+        "seed": 29,
+        "selected_epoch": 180,
+        "only_bc_no_rl": false
+      },
+      {
+        "family": "bc_ddqn",
+        "seed": 7,
+        "selected_epoch": 0,
+        "only_bc_no_rl": true
+      },
+      {
+        "family": "bc_ddqn",
+        "seed": 13,
+        "selected_epoch": 60,
+        "only_bc_no_rl": false
+      },
+      {
+        "family": "bc_ddqn",
+        "seed": 29,
+        "selected_epoch": 0,
+        "only_bc_no_rl": true
+      }
+    ],
+    "independently_observed_test_directory_absent": true,
+    "independently_observed_ood_directory_absent": true,
+    "warning": "Validation-only supplementary selection; no held-out confirmation. Epoch0 BC choices contain no RL optimization."
+  },
+  "incomplete_evaluation_files": {
+    "rule_validation_partial.json": 88,
+    "rule_validation_results.json": null,
+    "test_partial.json": null,
+    "test_results.json": null,
+    "ood_partial.json": null,
+    "ood_results.json": null
+  },
+  "completed_rule_validation": {
+    "actual_completed_runs": 104,
+    "expected_runs": 120,
+    "panels": [
+      {
+        "label": "fecmp",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 50.9852544375,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "legacy_b24_c3_g018",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.438679984375,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "legacy_b24_c3_g06",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 50.665281343749996,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "legacy_b2_c3_g018",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 49.118954453125,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "legacy_b6_c3_g018",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.900939234375,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "legacy_b6_c6_g035",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 48.598085828125,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b24_c3_t0",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.734934249999995,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b24_c3_t0p5",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.62275315625,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b24_c6_t0",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.734934249999995,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b2_c3_t0",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 49.323073453125,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b6_c3_t0",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.854066234375,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_b6_c6_t0p5",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.72720134375,
+        "unfinished_groups": 0
+      },
+      {
+        "label": "rich_rule_full_menu",
+        "completed_cases": 8,
+        "mean_capped_cct_ms": 47.233610875,
+        "unfinished_groups": 0
+      }
+    ],
+    "incomplete_directories": 8,
+    "note": "Partial index has88 main-grid rows; actual directories contain completed additional baselines too. All completed physical inputs and FCT outcomes checked."
+  },
+  "formal_rl_full_update_replay_report_exists": false,
+  "claim_limits": [
+    "No completed held-out ID/OOD comparison",
+    "No claim of outperforming strong rules or ProLet/SOTA",
+    "Validation curves are not held-out generalization evidence",
+    "Formal final RL weights were not fully recomputed after the interrupted audit",
+    "KEEP uses a candidate anchor; no GNN/global pooling",
+    "Only telemetry scopes actually measured are claimed"
+  ]
+}

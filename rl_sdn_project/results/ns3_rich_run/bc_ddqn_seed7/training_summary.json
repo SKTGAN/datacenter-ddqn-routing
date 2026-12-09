@@ -1,0 +1,13 @@
+{
+  "variant": "bc_ddqn",
+  "training_seed": 7,
+  "episodes": 240,
+  "updates": 1920,
+  "collected_transitions": 4684,
+  "checkpoint": "bc_ddqn_seed7/final_model.json",
+  "initial_checkpoint_sha256": "8c5b9cc66ef5dacaf73b50bfaff9d7a22370dec64ff55919dce5aa74b4ec4d49",
+  "initial_parameter_sha256": "4ae9a0cc83a6ad1b74b9e35c582d5a2675958d3c871fe8ea714a17e744d9a451",
+  "final_parameter_sha256": "f253e41b5f1964fa4afed025e181a24497933f9c281ed08135e0292a4e27ca9e",
+  "final_file_sha256": "6e1a1f0596d3f0549f5cc353118318e35a62fd19e0681b53c52801fe1ae6fc42",
+  "elapsed_seconds": 3792.0042127670004
+}

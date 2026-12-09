@@ -1,0 +1,69 @@
+{
+  "directory": "E:\\\u8ba1\u7b97\u673a\u7f51\u7edc\\rl_sdn_project\\results\\ns3_rich_smoke7794_50g",
+  "policy": "rich_rule",
+  "scenario": "migrating_hotspot",
+  "seed": 7794,
+  "passed": true,
+  "telemetry": {
+    "observations": 75,
+    "actual_observation_lag_ns": [
+      4000000
+    ],
+    "counts": {
+      "flow_samples": 1012,
+      "wire_differs_from_next_seq": 1012,
+      "unique_port_samples": 3872,
+      "nonzero_queue_port_samples": 198,
+      "nonzero_pfc_port_samples": 0,
+      "next_seq_rewinds": 0
+    },
+    "maxima": {
+      "tx_wire_bytes": 127757760,
+      "dcqcn_alpha": 1,
+      "queue_bytes": 425256,
+      "tx_dequeued_bytes": 344614997,
+      "pfc_rx_pause": 0,
+      "host_ecn_cumulative": 643
+    },
+    "scope": "Port samples are deduplicated per (node,port,sample); wire bytes include headers/retransmits; CNP is host receiver scope."
+  },
+  "observations_replayed": 75,
+  "candidates_rebuilt": 1717,
+  "max_feature_error": 2.220446049250313e-16,
+  "max_q_error": 0.0,
+  "independent_numpy_model": false,
+  "epsilon": 0,
+  "post_apply_candidates": 120,
+  "requests": 4,
+  "actuation_reason_counts": {
+    "applied": 4
+  },
+  "actual_apply_delays_ns": [
+    6000000
+  ],
+  "prediction_verification": {
+    "selected_move_forecasts": 4,
+    "received_future_flow_measurements": 4,
+    "received_future_queue_measurements": 4,
+    "missing_reasons": {
+      "measured": 4
+    },
+    "remaining_mae_bytes": 6423750.0,
+    "target_queue_mae_bytes": 2277.0,
+    "scope": "Conditioned on selected MOVE requests; missing QP and end-of-run forecasts are not silently given zero error."
+  },
+  "topology_sha256": "056f8b65ed7eef74346dcdbb8d10600c0ba4d00b01d228b5eb48aa9e93ce86bc",
+  "trace_sha256": "5fe6f7d5439ccd8196a5b40fc8a8501cd91608fcc0b8c49e6ae1744c89f6accf",
+  "model_sha256": null,
+  "python_source_sha256": {
+    "ns3_rich_episode.py": "79778812f4a269c86f77922ab6fb97758cce5a5d7cffc9c0f07d5888071fde36",
+    "ns3_rich_patch.py": "dd7f05f5de2224fd2ea57f61665d8966887f56b68695847f2aab7747204413dd",
+    "ns3_rich_observer.inc": "58ce9ce2d477769c95d198c05a48e18798100de9f5ea3d4d6a4114818c35c2e3",
+    "ns3_rich_controller.py": "a8364214808138b59ff589f4c9c1926cf92459691b1526eb5a1767b1943c9efa",
+    "ns3_rich_policy.py": "8c44ba4116918bbc7c0b3e59d42d7a4c0723338ebe206515923336360c254288",
+    "joint_policy.py": "256d0cebb28e8accff4f8c7064c86d68de66c98e0d59fcb00e4612706137e833",
+    "ns3_joint_adapter.py": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae",
+    "prolet_smoke.py": "9e8abef571e53bc7fba462b3a2d5d34af50ebaf9ddb3051e0fce47f23510887a"
+  },
+  "verifier_sha256": "d64187dd9f221883ba627d364e36e46f521717958aa6cd08d529f45401dfa2bb"
+}

@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "command": [
+    "python",
+    "coflow_joint_v2.py",
+    "--train",
+    "180",
+    "--test-count",
+    "20",
+    "--workers",
+    "3",
+    "--output-dir",
+    "results/joint_v2_run"
+  ],
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1"
+}

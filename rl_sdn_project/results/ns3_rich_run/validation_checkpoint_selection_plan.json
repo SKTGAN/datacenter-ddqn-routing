@@ -1,0 +1,481 @@
+{
+  "scope": "Secondary pre-test validation selection, added after observing validation curves; original primary protocol and final240 remain unchanged.",
+  "selection_unix": 1793794955.1752143,
+  "test_directory_absent": true,
+  "ood_directory_absent": true,
+  "criterion": [
+    "unfinished coflows",
+    "unfinished flows",
+    "mean capped CCT",
+    "requests",
+    "earlier epoch"
+  ],
+  "candidates": [
+    0,
+    60,
+    120,
+    180,
+    240
+  ],
+  "selection_uses": "Validation only, no test or OOD outcomes",
+  "all_training_seeds_retained": true,
+  "choices": [
+    {
+      "family": "scratch_ddqn",
+      "training_seed": 7,
+      "episode": 180,
+      "score": [
+        0,
+        0,
+        48.344363796875,
+        88,
+        180
+      ],
+      "checkpoint": "scratch_ddqn_seed7/checkpoints/episode180.json",
+      "sha256": "64ed8822e29a9d0b5d5aeb17d10929faa878a357644876a77e732b428d33f7c5",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            50.9852544375,
+            0,
+            0
+          ],
+          "checkpoint": "scratch_ddqn_seed7/checkpoints/episode000.json",
+          "sha256": "8c424af4ef2dff8b0e8bba05371e93b4f14a3ae66d31068148aa19186fbb15b1"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            50.74902125,
+            77,
+            60
+          ],
+          "checkpoint": "scratch_ddqn_seed7/checkpoints/episode060.json",
+          "sha256": "091a218a73010fd41eaef13fa53f9a91f0f2f7e495dba43e4a073da50f606ccb"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            49.393863703125,
+            89,
+            120
+          ],
+          "checkpoint": "scratch_ddqn_seed7/checkpoints/episode120.json",
+          "sha256": "f307f32d29d1c1b4929ed48985463729c296cb5a1f71726a8e76827a7d280a8a"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            48.344363796875,
+            88,
+            180
+          ],
+          "checkpoint": "scratch_ddqn_seed7/checkpoints/episode180.json",
+          "sha256": "64ed8822e29a9d0b5d5aeb17d10929faa878a357644876a77e732b428d33f7c5"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            49.973069921875,
+            105,
+            240
+          ],
+          "checkpoint": "scratch_ddqn_seed7/checkpoints/episode240.json",
+          "sha256": "31e7681851838f09a77fccedbbf5f5f6d3ddbbbe70f1b9d73f8503b7c1058f9c"
+        }
+      ]
+    },
+    {
+      "family": "scratch_ddqn",
+      "training_seed": 13,
+      "episode": 180,
+      "score": [
+        0,
+        0,
+        48.167971359375,
+        100,
+        180
+      ],
+      "checkpoint": "scratch_ddqn_seed13/checkpoints/episode180.json",
+      "sha256": "06c5eae03c75cf91457337e634615f59ecb2bfda26e5ce1cd0f069f207e537a4",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            50.9852544375,
+            0,
+            0
+          ],
+          "checkpoint": "scratch_ddqn_seed13/checkpoints/episode000.json",
+          "sha256": "0ed6422c7851d8b8f5e623b127be9ca630de7d46ae70d0d13fcb06e78780648c"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            50.555048265625004,
+            82,
+            60
+          ],
+          "checkpoint": "scratch_ddqn_seed13/checkpoints/episode060.json",
+          "sha256": "ca2b7c0078b88128be8150360f7665393a582e12c25933e297780afb3e469d2d"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            49.062229843749996,
+            95,
+            120
+          ],
+          "checkpoint": "scratch_ddqn_seed13/checkpoints/episode120.json",
+          "sha256": "40ca09abc602a90f5b90bcb11765b82de755eba217ef91de0449118718517d6b"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            48.167971359375,
+            100,
+            180
+          ],
+          "checkpoint": "scratch_ddqn_seed13/checkpoints/episode180.json",
+          "sha256": "06c5eae03c75cf91457337e634615f59ecb2bfda26e5ce1cd0f069f207e537a4"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            50.158295,
+            107,
+            240
+          ],
+          "checkpoint": "scratch_ddqn_seed13/checkpoints/episode240.json",
+          "sha256": "3b2b8c17a3c77ffc657bf6de1c9d22f3b2c45acb33498997e9e5c25a07d1c398"
+        }
+      ]
+    },
+    {
+      "family": "scratch_ddqn",
+      "training_seed": 29,
+      "episode": 180,
+      "score": [
+        0,
+        0,
+        49.290797234375,
+        98,
+        180
+      ],
+      "checkpoint": "scratch_ddqn_seed29/checkpoints/episode180.json",
+      "sha256": "4d127e8b5e5d1c7de9d6907c35abec0cd9039e711e3275dba33d8976d20eab41",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            50.9852544375,
+            0,
+            0
+          ],
+          "checkpoint": "scratch_ddqn_seed29/checkpoints/episode000.json",
+          "sha256": "18362eeebb2cf6149b697395092fb7949eb88b9e6984508e5837d46d38a68953"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            49.841423734375,
+            75,
+            60
+          ],
+          "checkpoint": "scratch_ddqn_seed29/checkpoints/episode060.json",
+          "sha256": "132f354b8f6f85c9f1cb157b3f462e8a4c803e5fd61b33df90e7e1532bd09aa6"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            49.684131625,
+            87,
+            120
+          ],
+          "checkpoint": "scratch_ddqn_seed29/checkpoints/episode120.json",
+          "sha256": "e691e2d68e1fd6c97a26a01bd01101e1eecf844ab45997c00333bfc629733b6f"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            49.290797234375,
+            98,
+            180
+          ],
+          "checkpoint": "scratch_ddqn_seed29/checkpoints/episode180.json",
+          "sha256": "4d127e8b5e5d1c7de9d6907c35abec0cd9039e711e3275dba33d8976d20eab41"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            49.985323468749996,
+            107,
+            240
+          ],
+          "checkpoint": "scratch_ddqn_seed29/checkpoints/episode240.json",
+          "sha256": "9ef88d51941a58e1502d9d0037cac14acb394173ad90125cd46f83e6e7a8a63f"
+        }
+      ]
+    },
+    {
+      "family": "bc_ddqn",
+      "training_seed": 7,
+      "episode": 0,
+      "score": [
+        0,
+        0,
+        47.194299390625,
+        33,
+        0
+      ],
+      "checkpoint": "bc_ddqn_seed7/checkpoints/episode000.json",
+      "sha256": "8c5b9cc66ef5dacaf73b50bfaff9d7a22370dec64ff55919dce5aa74b4ec4d49",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            47.194299390625,
+            33,
+            0
+          ],
+          "checkpoint": "bc_ddqn_seed7/checkpoints/episode000.json",
+          "sha256": "8c5b9cc66ef5dacaf73b50bfaff9d7a22370dec64ff55919dce5aa74b4ec4d49"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            47.79727875,
+            106,
+            60
+          ],
+          "checkpoint": "bc_ddqn_seed7/checkpoints/episode060.json",
+          "sha256": "d5496c79b3fec2fb9d0d7fb9162f63f08f5ef4540ebbb328edf4c4a1d4f8efe3"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            48.651991796875,
+            110,
+            120
+          ],
+          "checkpoint": "bc_ddqn_seed7/checkpoints/episode120.json",
+          "sha256": "91d74aa1d105062c387d0740974b36e2ff58d5355081e2fff0e623fa97d4478a"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            48.77874721875,
+            105,
+            180
+          ],
+          "checkpoint": "bc_ddqn_seed7/checkpoints/episode180.json",
+          "sha256": "3f4e2871ec20498b4fe3684f18d45357ba42365cbcd37538fab502f1cee14445"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            49.44726521875,
+            101,
+            240
+          ],
+          "checkpoint": "bc_ddqn_seed7/checkpoints/episode240.json",
+          "sha256": "db63c684d7151ca9dc04445edb87cfd65f5c80aa23c813f9dafd258bbc26cc63"
+        }
+      ]
+    },
+    {
+      "family": "bc_ddqn",
+      "training_seed": 13,
+      "episode": 60,
+      "score": [
+        0,
+        0,
+        47.640472843750004,
+        108,
+        60
+      ],
+      "checkpoint": "bc_ddqn_seed13/checkpoints/episode060.json",
+      "sha256": "ae1b20f1d2265ff9d21acb0e23b0436f13e4ae9644cc58808fe2c6e6832fa2d1",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            47.95351509375,
+            33,
+            0
+          ],
+          "checkpoint": "bc_ddqn_seed13/checkpoints/episode000.json",
+          "sha256": "d59c5db8e74b3cb79c14b9bf62b327743b8d6db8926c55100cbc8f15a41e7775"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            47.640472843750004,
+            108,
+            60
+          ],
+          "checkpoint": "bc_ddqn_seed13/checkpoints/episode060.json",
+          "sha256": "ae1b20f1d2265ff9d21acb0e23b0436f13e4ae9644cc58808fe2c6e6832fa2d1"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            48.76513053125,
+            97,
+            120
+          ],
+          "checkpoint": "bc_ddqn_seed13/checkpoints/episode120.json",
+          "sha256": "7abfd08810ab412c973997797a015187473c2d4a748163e3489e63a35aa4590b"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            48.631275671875,
+            99,
+            180
+          ],
+          "checkpoint": "bc_ddqn_seed13/checkpoints/episode180.json",
+          "sha256": "969e80ae0a8e7a1d03028f41faf9a41557b3c89df9b89176eeddb47e47fc028a"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            49.130991875,
+            103,
+            240
+          ],
+          "checkpoint": "bc_ddqn_seed13/checkpoints/episode240.json",
+          "sha256": "1ab22705cbf442f4dbcac682fa51f28605278c0653820c1786a5bc8b3f0e6714"
+        }
+      ]
+    },
+    {
+      "family": "bc_ddqn",
+      "training_seed": 29,
+      "episode": 0,
+      "score": [
+        0,
+        0,
+        47.311463875,
+        35,
+        0
+      ],
+      "checkpoint": "bc_ddqn_seed29/checkpoints/episode000.json",
+      "sha256": "a793491228599c5b1c56f9d1b0b8c016affb70ec60d1a66e70f1a3cffb6d67ea",
+      "all_validation_scores": [
+        {
+          "episode": 0,
+          "score": [
+            0,
+            0,
+            47.311463875,
+            35,
+            0
+          ],
+          "checkpoint": "bc_ddqn_seed29/checkpoints/episode000.json",
+          "sha256": "a793491228599c5b1c56f9d1b0b8c016affb70ec60d1a66e70f1a3cffb6d67ea"
+        },
+        {
+          "episode": 60,
+          "score": [
+            0,
+            0,
+            47.779533218750004,
+            100,
+            60
+          ],
+          "checkpoint": "bc_ddqn_seed29/checkpoints/episode060.json",
+          "sha256": "2cdd361547d9debc9149ffaa8f70eea5d25eb6da528305f0642227b8118138ef"
+        },
+        {
+          "episode": 120,
+          "score": [
+            0,
+            0,
+            48.012687734375,
+            98,
+            120
+          ],
+          "checkpoint": "bc_ddqn_seed29/checkpoints/episode120.json",
+          "sha256": "aa4332315bc2ab5b21982d2916648bfa2facfa55c0aedbde2f03693f5a4d3e95"
+        },
+        {
+          "episode": 180,
+          "score": [
+            0,
+            0,
+            48.60811365625,
+            109,
+            180
+          ],
+          "checkpoint": "bc_ddqn_seed29/checkpoints/episode180.json",
+          "sha256": "da5634813c9a3c69b6033def86e4f3e11dcb361334278b56f391da34d9048241"
+        },
+        {
+          "episode": 240,
+          "score": [
+            0,
+            0,
+            47.541702296875,
+            103,
+            240
+          ],
+          "checkpoint": "bc_ddqn_seed29/checkpoints/episode240.json",
+          "sha256": "767f9c8704407c5ca6f242fdb2fd663bc4d2784a6db9bc682fd59d6df558dacc"
+        }
+      ]
+    }
+  ],
+  "primary_protocol_sha256": "01cf4e4d5ed6904bbebba4919db63824e07fcc5dc3e0177e6e1410a0020148cd"
+}

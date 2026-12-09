@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "command": [
+    "rl_sdn_project/ns3_reward_aligned.py",
+    "--output",
+    "rl_sdn_project/results/ns3_reward_aligned_run",
+    "--phase",
+    "all",
+    "--workers",
+    "3"
+  ],
+  "frozen_protocol_sha256": "8022b98ae5367ff87a33ecb02a73c92be2a72e9616d0838bb0a2dbd192d98735",
+  "adapter_file_sha256": "2809e9e8296d54ee748a61d08af8ee6a01d58b1d9b8838bbb021ef4414f35eae"
+}

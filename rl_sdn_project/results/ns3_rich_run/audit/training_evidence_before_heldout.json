@@ -1,0 +1,77 @@
+{
+  "scope": "frozen final protocol",
+  "partial": true,
+  "split_sizes": {
+    "teacher_trace_seeds": 120,
+    "training_trace_seeds": 240,
+    "validation_trace_seeds": 8,
+    "test_trace_seeds": 24,
+    "ood_trace_seeds": 24
+  },
+  "frozen_source_count": 13,
+  "training": [
+    {
+      "variant": "scratch_ddqn",
+      "seed": 7,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 6139,
+      "batches": 80,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "scratch_ddqn",
+      "seed": 13,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 5339,
+      "batches": 80,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "scratch_ddqn",
+      "seed": 29,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 5949,
+      "batches": 80,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "bc_ddqn",
+      "seed": 7,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 4684,
+      "batches": 80,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "bc_ddqn",
+      "seed": 13,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 4942,
+      "batches": 80,
+      "max_reward_error": 0
+    },
+    {
+      "variant": "bc_ddqn",
+      "seed": 29,
+      "episodes": 240,
+      "updates": 1920,
+      "transitions": 4791,
+      "batches": 80,
+      "max_reward_error": 0
+    }
+  ],
+  "teacher": {
+    "episodes": 120,
+    "demonstration_menus_checked": 6480,
+    "transitions": 6480,
+    "max_reward_error": 0
+  },
+  "evaluation": {},
+  "passed": true,
+  "verifier_sha256": "5bedad85c8090fe92530c2b9cab89a7adb6b96118d0f02e2a8b9fb1b17681bfe"
+}

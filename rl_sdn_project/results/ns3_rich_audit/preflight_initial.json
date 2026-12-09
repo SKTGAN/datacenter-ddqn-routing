@@ -1,0 +1,68 @@
+{
+  "stage": "preflight only; no real episode verification claimed",
+  "hand_arithmetic": {
+    "fixture_sha256": "1f1300b7e18e114902d2aadf3cfb9683ac1cbb3b43f42fcdeb8b99b58237f415",
+    "arithmetic_cases": [
+      {
+        "name": "actual_port_wire_counter",
+        "value": 32000000000.0
+      },
+      {
+        "name": "unique_acked_bytes_rate",
+        "value": 16000000000.0
+      },
+      {
+        "name": "valid_unchanged_counter",
+        "value": 0.0
+      },
+      {
+        "name": "observation_age_plus_actuation_delay",
+        "value": 14000000.0
+      },
+      {
+        "name": "fresh_observation_actuation_only",
+        "value": 18000000.0
+      },
+      {
+        "name": "drained_flow_clamps_at_zero",
+        "value": 0.0
+      },
+      {
+        "name": "zero_observed_delivery_rate",
+        "value": 30000000.0
+      }
+    ],
+    "missing_zero_dt_and_reset_return_none": 4,
+    "invalid_prediction_inputs_rejected": 3
+  },
+  "group_externality": {
+    "actor_gain_ms": 2.0,
+    "total_group_gain_ms": -2.0000000000000018,
+    "queue_not_added_twice_eta_ms": [
+      2.0,
+      3.0
+    ]
+  },
+  "keep_and_prediction": {
+    "keep_features_checked": 56,
+    "predicted_flow_candidates": 2,
+    "prediction_bytes": 14000000.0,
+    "observed_queue_bytes": 2000000.0,
+    "application_remaining_bytes": 30000000.0
+  },
+  "network_and_bc": {
+    "feature_dimension": 56,
+    "parameter_count": 15617,
+    "max_forward_error": 0.0,
+    "bc_parameter_coordinates_checked": 41,
+    "max_bc_gradient_abs_error": 1.0106042391822001e-10,
+    "keep_tie_preferred": true
+  },
+  "source_sha256": {
+    "ns3_rich_controller.py": "6c782731684b126c021418d965b65edad16c0c71cfbd9680d081bbdd085a5f29",
+    "ns3_rich_policy.py": "7e1aa5a9d5c64803c48c958fdb3c9f6bdfe68b94ad0267e304ccd31031f6444a",
+    "ns3_rich_learning.py": "9fb1a8c4ceaf577172cf51a9d38b76b5ee94b10f579bc860f1213614bc547a6d"
+  },
+  "passed": true,
+  "verifier_sha256": "06f364344336c56259fc9506cf2eec63392df01b861005a07503703b84fb1381"
+}

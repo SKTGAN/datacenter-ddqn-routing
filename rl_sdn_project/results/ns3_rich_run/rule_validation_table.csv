@@ -1,0 +1,14 @@
+﻿label,completed_cases,expected_cases,full_validation_panel,mean_capped_cct_ms,unfinished_coflows,unfinished_flows
+fecmp,8,8,True,50.9852544375,0,0
+legacy_b24_c3_g018,8,8,True,47.438679984375,0,0
+legacy_b24_c3_g06,8,8,True,50.665281343749996,0,0
+legacy_b2_c3_g018,8,8,True,49.118954453125,0,0
+legacy_b6_c3_g018,8,8,True,47.900939234375,0,0
+legacy_b6_c6_g035,8,8,True,48.598085828125,0,0
+rich_b24_c3_t0,8,8,True,47.734934249999995,0,0
+rich_b24_c3_t0p5,8,8,True,47.62275315625,0,0
+rich_b24_c6_t0,8,8,True,47.734934249999995,0,0
+rich_b2_c3_t0,8,8,True,49.323073453125,0,0
+rich_b6_c3_t0,8,8,True,47.854066234375,0,0
+rich_b6_c6_t0p5,8,8,True,47.72720134375,0,0
+rich_rule_full_menu,8,8,True,47.233610875,0,0
